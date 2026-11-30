@@ -353,6 +353,7 @@ def main():
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-N5SNNFWXR4"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-N5SNNFWXR4');</script>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id=6778378550">
 <title>ライブ日程カレンダー - 推しミテ！ 応援うちわ文字作成アプリ</title>
 <meta name="description" content="アイドル・K-POP などのライブ／コンサート日程をカレンダーでまとめて確認。会場・日付をチェックして、推しミテ！で応援うちわを作ろう。">
 <link rel="canonical" href="{SITE}/schedules/">
