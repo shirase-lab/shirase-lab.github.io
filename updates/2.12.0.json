@@ -1,0 +1,54 @@
+{
+  "version": "2.12.0",
+  "date": "2026-12-07",
+  "title": "アップデート内容",
+  "highlights": [
+    "保存したうちわのギャラリーを、保存した日ごとに区切って表示するようにしました",
+    "参戦予定に「場所」を入れられるようにしました。ウィジェットの 3 行目に 公演名 / 場所 / 自由な文字 を選んで表示できます",
+    "ウィジェットの文字の位置と大きさを、小・中・大のサイズごとに設定できるようにしました",
+    "背景のスタンプ模様にも縁取りを付けられるようにしました",
+    "各種不具合を修正しました（ファイルを選ぶ画面を続けて開くと落ちることがある など）"
+  ],
+  "i18n": {
+    "en": {
+      "title": "What's New",
+      "highlights": [
+        "Your saved uchiwa gallery is now grouped by the date you saved them",
+        "You can now add a venue to your show plans, and choose the show name, venue, or your own text for the third line of the widget",
+        "Widget text position and size can now be set separately for small, medium, and large widgets",
+        "You can now add outlines to stamp patterns in the background",
+        "Fixed various issues (the app could close when opening the file picker twice in a row, and more)"
+      ]
+    },
+    "ko": {
+      "title": "업데이트 내용",
+      "highlights": [
+        "저장한 우치와 갤러리를 저장한 날짜별로 나누어 표시하도록 했어요",
+        "참전 예정에 「장소」를 넣을 수 있게 했어요. 위젯 3번째 줄에 공연명 / 장소 / 자유 문구 중에서 골라 표시할 수 있어요",
+        "위젯 글자의 위치와 크기를 소·중·대 사이즈별로 설정할 수 있게 했어요",
+        "배경의 스탬프 패턴에도 테두리를 넣을 수 있게 했어요",
+        "여러 버그를 수정했어요(파일 선택 화면을 연달아 열면 앱이 종료되는 경우 등)"
+      ]
+    },
+    "zh": {
+      "title": "更新内容",
+      "highlights": [
+        "已保存的应援扇图库会按保存日期分组显示了",
+        "参战计划可以填写「地点」了。小组件第 3 行可以选择显示 公演名 / 地点 / 自由文字",
+        "小组件文字的位置和大小可以按小·中·大尺寸分别设置了",
+        "背景的贴图图案也可以加描边了",
+        "修复了多处问题（连续打开文件选择画面时可能闪退等）"
+      ]
+    },
+    "zh_Hant": {
+      "title": "更新內容",
+      "highlights": [
+        "已儲存的應援扇圖庫會依儲存日期分組顯示了",
+        "參戰計畫可以填寫「地點」了。小工具第 3 行可以選擇顯示 公演名 / 地點 / 自由文字",
+        "小工具文字的位置和大小可以依小·中·大尺寸分別設定了",
+        "背景的貼圖圖案也可以加描邊了",
+        "修正了多處問題（連續開啟檔案選擇畫面時可能閃退等）"
+      ]
+    }
+  }
+}
