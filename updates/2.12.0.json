@@ -3,6 +3,7 @@
   "date": "2026-12-07",
   "title": "アップデート内容",
   "highlights": [
+    "編集画面に「シンプルモード」を追加しました。機能をタイルで大きく並べて、使いたいものだけを出します（設定の「編集」からいつでもプロと切り替えられます）",
     "保存したうちわのギャラリーを、保存した日ごとに区切って表示するようにしました",
     "参戦予定に「場所」を入れられるようにしました。ウィジェットの 3 行目に 公演名 / 場所 / 自由な文字 を選んで表示できます",
     "ウィジェットの文字の位置と大きさを、小・中・大のサイズごとに設定できるようにしました",
@@ -13,6 +14,7 @@
     "en": {
       "title": "What's New",
       "highlights": [
+        "Added Simple mode to the editor. Features are shown as large tiles, and only the one you pick is displayed (switch back to Pro anytime under Editing in Settings)",
         "Your saved uchiwa gallery is now grouped by the date you saved them",
         "You can now add a venue to your show plans, and choose the show name, venue, or your own text for the third line of the widget",
         "Widget text position and size can now be set separately for small, medium, and large widgets",
@@ -23,6 +25,7 @@
     "ko": {
       "title": "업데이트 내용",
       "highlights": [
+        "편집 화면에 「심플 모드」를 추가했어요. 기능을 큰 타일로 늘어놓고, 쓰고 싶은 것만 표시해요(설정의 「편집」에서 언제든지 프로로 바꿀 수 있어요)",
         "저장한 우치와 갤러리를 저장한 날짜별로 나누어 표시하도록 했어요",
         "참전 예정에 「장소」를 넣을 수 있게 했어요. 위젯 3번째 줄에 공연명 / 장소 / 자유 문구 중에서 골라 표시할 수 있어요",
         "위젯 글자의 위치와 크기를 소·중·대 사이즈별로 설정할 수 있게 했어요",
@@ -33,6 +36,7 @@
     "zh": {
       "title": "更新内容",
       "highlights": [
+        "编辑画面新增「简洁模式」。功能以大图块排列，只显示想用的功能（可随时在设置的「编辑」中切换回专业模式）",
         "已保存的应援扇图库会按保存日期分组显示了",
         "参战计划可以填写「地点」了。小组件第 3 行可以选择显示 公演名 / 地点 / 自由文字",
         "小组件文字的位置和大小可以按小·中·大尺寸分别设置了",
@@ -43,6 +47,7 @@
     "zh_Hant": {
       "title": "更新內容",
       "highlights": [
+        "編輯畫面新增「簡潔模式」。功能以大圖塊排列，只顯示想用的功能（可隨時在設定的「編輯」中切換回專業模式）",
         "已儲存的應援扇圖庫會依儲存日期分組顯示了",
         "參戰計畫可以填寫「地點」了。小工具第 3 行可以選擇顯示 公演名 / 地點 / 自由文字",
         "小工具文字的位置和大小可以依小·中·大尺寸分別設定了",
