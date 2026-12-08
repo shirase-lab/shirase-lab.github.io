@@ -193,7 +193,7 @@ GTAG = ('<!-- Google tag (gtag.js) -->'
         "gtag('js',new Date());gtag('config','G-N5SNNFWXR4');</script>")
 
 # iOS Safari の App Store スマートバナー（Web からアプリへの送客導線）。
-SMART_BANNER = '<meta name="apple-itunes-app" content="app-id=6778378550">'
+SMART_BANNER = '<meta name="apple-itunes-app" content="app-id=6778378550, pt=129012443, ct=web">'
 
 
 def head(title, desc, canonical, image):
