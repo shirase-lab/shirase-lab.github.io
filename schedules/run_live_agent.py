@@ -33,9 +33,23 @@ from claude_agent_sdk import (
 
 HERE = Path(__file__).resolve().parent          # <repo>/schedules
 REPO = HERE.parent                              # <repo>（oshimite.jp）
-# リポジトリ外の内部フル暗号ファイル（D:/ShiraseLab/oshimite.jp.live.internal.json）と
-# crypt.sh のパスフレーズ（<repo の親>/shirase-lab.github.io.passwd）を読み書きするため。
-EXTRA_DIRS = [REPO.parent, Path("D:/ShiraseLab")]
+# リポジトリ外の内部フル暗号ファイルと Chrome の場所。PC では既定値、GitHub Actions では
+# ランナー（ci_run.sh）が環境変数で渡す（内部フルは Firebase Storage から一時フォルダへ取ってくる）。
+INTERNAL = Path(os.environ.get("LIVE_INTERNAL_FILE") or "D:/ShiraseLab/oshimite.jp.live.internal.json")
+CHROME = os.environ.get("LIVE_CHROME") or "C:/Program Files/Google/Chrome/Application/chrome.exe"
+PASSWD = Path(os.environ.get("LIVE_PASSWD_FILE") or REPO.parent / "shirase-lab.github.io.passwd")
+# 内部フルと crypt.sh のパスフレーズを読み書きするため。
+EXTRA_DIRS = list(dict.fromkeys([REPO.parent, INTERNAL.parent, PASSWD.parent]))
+
+
+def build_spec() -> str:
+    """daily_update.md の先頭に、この環境での <INTERNAL> / <CHROME> の実際のパスを足す。"""
+    head = (
+        "## 実行環境\n\n"
+        f"- `<INTERNAL>` = `{INTERNAL.as_posix()}`\n"
+        f"- `<CHROME>` = `{CHROME}`\n\n"
+    )
+    return head + (HERE / "daily_update.md").read_text(encoding="utf-8")
 
 
 async def run(model: str | None, max_budget_usd: float) -> int:
@@ -50,7 +64,7 @@ async def run(model: str | None, max_budget_usd: float) -> int:
     if workspace:
         env["ANTHROPIC_CUSTOM_HEADERS"] = f"anthropic-workspace-id: {workspace}"
 
-    spec = (HERE / "daily_update.md").read_text(encoding="utf-8")
+    spec = build_spec()
     options = ClaudeAgentOptions(
         # claude -p と同じ振る舞い（Claude Code の既定プロンプト・設定ファイル）にそろえる。
         system_prompt={"type": "preset", "preset": "claude_code"},

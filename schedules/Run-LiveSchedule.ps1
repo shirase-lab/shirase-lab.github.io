@@ -89,7 +89,9 @@ try {
     Log ("agent-sdk exit=$claudeExit")
   } else {
     Log 'WARN: OSHIMITE_ANTHROPIC_API_KEY が未設定（または SDK 未導入）のため claude -p（Max の利用枠）で実行します。'
-    $spec = Get-Content (Join-Path $here 'daily_update.md') -Raw -Encoding UTF8
+    # daily_update.md の <INTERNAL> / <CHROME> は先頭の「実行環境」で実際のパスを渡す（run_live_agent.py と同じ）。
+    $specHead = "## 実行環境`n`n- ``<INTERNAL>`` = ``D:/ShiraseLab/oshimite.jp.live.internal.json```n- ``<CHROME>`` = ``C:/Program Files/Google/Chrome/Application/chrome.exe```n`n"
+    $spec = $specHead + (Get-Content (Join-Path $here 'daily_update.md') -Raw -Encoding UTF8)
     $claudeArgs = @('-p', '--output-format', 'text', '--add-dir', $repo, '--dangerously-skip-permissions')
     if ($Model) { $claudeArgs += @('--model', $Model) }
     Log ("claude {0}" -f ($claudeArgs -join ' '))

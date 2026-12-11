@@ -1,0 +1,62 @@
+# 推しミテ！ライブ日程の週次更新（月・木 9:00 JST）。中身は schedules/ci_run.sh。
+# 以前は PC のタスクスケジューラ（\ShiraseLab-LiveSchedule → Run-LiveSchedule.ps1）で動かしていた。
+#
+# シークレット:
+#   OSHIMITE_ANTHROPIC_API_KEY  Agent SDK 用の API キー（月次 API クレジットの組織）
+#   OSHIMITE_ANTHROPIC_WORKSPACE_ID  （任意）組織のキーのときのワークスペース ID
+#   LIVE_PASSPHRASE             crypt.sh のパスフレーズ
+#   FIREBASE_SA_KEY             内部フル（RTDB の internal/live）を読み書きするサービスアカウントの鍵（JSON）
+name: live-schedule
+
+on:
+  schedule:
+    - cron: '0 0 * * 1,4'   # 月・木 00:00 UTC = 9:00 JST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'RTDB への書き戻しと push をしない'
+        type: boolean
+        default: false
+      max_budget_usd:
+        description: '1 回の上限金額（USD）'
+        default: '5'
+      model:
+        description: 'モデル（空＝既定）'
+        default: ''
+
+concurrency:
+  group: live-schedule
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Agent SDK を入れる
+        run: pip install claude-agent-sdk==0.2.174 google-auth requests
+
+      - name: git の作者
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898283+github-actions[bot]@users.noreply.github.com'
+
+      - name: 週次更新
+        env:
+          OSHIMITE_ANTHROPIC_API_KEY: ${{ secrets.OSHIMITE_ANTHROPIC_API_KEY }}
+          OSHIMITE_ANTHROPIC_WORKSPACE_ID: ${{ secrets.OSHIMITE_ANTHROPIC_WORKSPACE_ID }}
+          LIVE_PASSPHRASE: ${{ secrets.LIVE_PASSPHRASE }}
+          FIREBASE_SA_KEY: ${{ secrets.FIREBASE_SA_KEY }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+          MAX_BUDGET_USD: ${{ inputs.max_budget_usd || '5' }}
+          MODEL: ${{ inputs.model }}
+        run: bash schedules/ci_run.sh

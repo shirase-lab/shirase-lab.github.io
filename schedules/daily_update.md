@@ -11,14 +11,16 @@
   公開Web（`schedules/index.html`）を更新するところまで**で止めてください。
 
 作業ディレクトリはこのリポジトリ（`oshimite.jp`）の直下。`<TEMP>` は OS の
-一時ディレクトリ（リポジトリ外）。`<INTERNAL>` は **`D:/ShiraseLab/oshimite.jp.live.internal.json`**
-（**リポジトリ外**の内部フル暗号ファイル。公開リポジトリには絶対に置かない）。
+一時ディレクトリ（リポジトリ外）。`<INTERNAL>` は**リポジトリ外**の内部フル暗号ファイル（公開リポジトリには絶対に置かない）、
+`<CHROME>` は headless で使う Chrome の実行ファイル。どちらも実際のパスはこの仕様の先頭の「実行環境」に書いてある
+（PC＝`D:/ShiraseLab/oshimite.jp.live.internal.json`／GitHub Actions＝ランナーの一時フォルダ。Actions では
+ランナーが Firebase Storage から取ってきて、終わったら書き戻す）。
 
 ## データファイル（2ファイル運用）
 
 ライブ日程は **暗号化された2ファイル** で持つ。**必ず両方を更新する**。置き場所を取り違えないこと。
 
-- **`<INTERNAL>`＝`D:/ShiraseLab/oshimite.jp.live.internal.json`（内部フル・リポジトリ外）** …
+- **`<INTERNAL>`（内部フル・リポジトリ外）** …
   `uchiwa_demand`/`sns_priority`/`fan_service_culture`/`verified`/`notes`/`lineup_note` を含む全項目。
   **SNS施策用の本体データ＝次回の base はこれ**。⚠ **公開リポジトリ（`schedules/`）には置かない**
   （アプリが復号パスフレーズを同梱しているため、公開ホストに同じ鍵の暗号ファイルを置くと誰でも復号できる）。
@@ -37,7 +39,7 @@
    bash schedules/crypt.sh dec schedules/seed_list.json  <TEMP>/seed_list.plain.json
    bash schedules/crypt.sh dec <INTERNAL>                <TEMP>/live.prev.json
    ```
-   ※ **base は `<INTERNAL>`（＝`D:/ShiraseLab/oshimite.jp.live.internal.json`・内部フル・リポジトリ外）**。
+   ※ **base は `<INTERNAL>`（内部フル・リポジトリ外）**。
    `schedules/live.json` は内部項目を削った公開版なので base に使わない（使うと施策データが消える）。
    `monitor_priority=high`（starto_jr / tobe / sakamichi / sashihara / kpop / battle_fes）から
    優先で、各 `source`（公式サイト/X）と主要ニュースを WebSearch/WebFetch で巡回。
@@ -60,7 +62,7 @@
      （`prefecture` は既存どおり `ソウル(韓国)` `台北(台湾)` の「都市(国)」形式）。
      公演ページの日程表は JavaScript で描かれるので WebFetch では読めない。Bash で描画後の HTML を取る:
      ```
-     "C:/Program Files/Google/Chrome/Application/chrome.exe" --headless=new --disable-gpu --virtual-time-budget=8000 --dump-dom "https://starto.jp/s/p/live/<番号>" > <TEMP>/starto_<番号>.html
+     "<CHROME>" --headless=new --disable-gpu --virtual-time-budget=8000 --dump-dom "https://starto.jp/s/p/live/<番号>" > <TEMP>/starto_<番号>.html
      ```
      （`[都道府県] 会場` の見出しの下に `2026.11.21（土）` 形式で公演日と開演時間が並ぶ。読んだら一時ファイルは消す。）
      （2026-11-03 実例: 木村拓哉 Checkpoint・Hey! Say! JUMP ドーム『Juliet』・なにわ男子ドーム『ND⁵⁺』・
@@ -133,7 +135,7 @@
    # ③ 公開Webページ schedules/index.html を live.json（公開版）から再生成
    python schedules/_gen_schedules.py
    ```
-   `crypt.sh` はパスフレーズを `../shirase-lab.github.io.passwd`（リポジトリ外）から読む。
+   `crypt.sh` はパスフレーズを `../shirase-lab.github.io.passwd`（リポジトリ外。環境変数 `LIVE_PASSWD_FILE` があればそちら）から読む。
    - **`live.json`（アプリ／公開Webの取得先）には内部項目を絶対に出さない。** `make_public.py` が
      `uchiwa_demand / sns_priority / fan_service_culture / verified / notes / lineup_note` を除去し、
      `meta` を `report_week / generated_at` のみにする。**両ファイル（`<INTERNAL>`＋public）を必ず出すこと**
