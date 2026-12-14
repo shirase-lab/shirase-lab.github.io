@@ -1,0 +1,39 @@
+{
+  "version": "2.13.1",
+  "date": "2026-12-14",
+  "title": "アップデート内容",
+  "highlights": [
+    "すっきりモードの 2 本指の拡大・縮小に「ダイレクト」を追加しました。選んだものに指を 1 本でも置いてピンチすると、そのまま拡大・縮小・回転できます（設定の「編集」で「ボタン」に戻せます）",
+    "配信ギャラリーのグループの一覧で、参戦予定に入っているグループを日付の近い順に先頭に出すようにしました"
+  ],
+  "i18n": {
+    "en": {
+      "title": "What's New",
+      "highlights": [
+        "Added \"Direct\" two-finger resize to Clean mode: pinch with at least one finger on the selected item to resize or rotate it right away (switch back to \"Button\" under Editing in Settings)",
+        "In the online gallery's group list, groups in your show plans now appear first, soonest date first"
+      ]
+    },
+    "ko": {
+      "title": "업데이트 내용",
+      "highlights": [
+        "깔끔 모드의 두 손가락 확대·축소에 「다이렉트」를 추가했어요. 선택한 것 위에 손가락을 하나라도 두고 핀치하면 바로 확대·축소·회전할 수 있어요(설정의 「편집」에서 「버튼」으로 되돌릴 수 있어요)",
+        "배포 갤러리의 그룹 목록에서 참전 예정에 있는 그룹을 날짜가 가까운 순으로 맨 앞에 보여 주도록 했어요"
+      ]
+    },
+    "zh": {
+      "title": "更新内容",
+      "highlights": [
+        "清爽模式的双指缩放新增「直接」方式。至少一根手指放在所选对象上捏合，即可直接缩放或旋转（可在设置的「编辑」中改回「按钮」）",
+        "在线素材库的团体列表中，参战计划里的团体会按日期由近到远排在最前面"
+      ]
+    },
+    "zh_Hant": {
+      "title": "更新內容",
+      "highlights": [
+        "清爽模式的雙指縮放新增「直接」方式。至少一根手指放在所選物件上捏合，即可直接縮放或旋轉（可在設定的「編輯」中改回「按鈕」）",
+        "線上素材庫的團體清單中，參戰計畫裡的團體會依日期由近到遠排在最前面"
+      ]
+    }
+  }
+}
