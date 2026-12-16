@@ -29,9 +29,9 @@
 <link rel="stylesheet" href="/templates/tpl.css">
 <style>
   .lede{max-width:720px;margin:0 auto}
-  .video{max-width:360px;margin:26px auto 0;border-radius:20px;overflow:hidden;
+  .video{max-width:480px;margin:26px auto 0;border-radius:20px;overflow:hidden;
     border:2px solid #ffd9e6;box-shadow:0 10px 28px rgba(255,92,138,.18);background:#111}
-  .video div{position:relative;width:100%;padding-top:177.78%}
+  .video div{position:relative;width:100%;padding-top:100%}
   .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
   .steps{counter-reset:step;list-style:none;max-width:720px;margin:28px auto 0;padding:0}
   .steps li{counter-increment:step;position:relative;background:var(--white);border:2px solid #ffd9e6;
@@ -65,25 +65,13 @@
 <nav class="crumb"><a href="/">推しミテ！</a> › コンビニ印刷のやり方</nav>
 <main>
 
-  <!-- VIDEO:START ここに解説動画を入れる。手順の長尺版ができたら下の2ブロックを差し替える。
-       ショート（T-Y3wCxdg6k）は尺が詰まっていて手順解説には向かないので使わない。
-
-       (1) この行の下の <div class="video"> …（コメントを外す）
-       (2) あわせて </body> の直前の VideoObject JSON-LD もコメントを外し、
-           動画ID・uploadDate・時間（PT4M30S 等）を実際の値に直す。
-           ページに動画が無い状態で VideoObject を置くと構造化データの違反になるので、
-           必ず (1) と (2) はセットで有効にする。
-
+  <!-- 解説動画（長尺・1:1）。差し替えるときは下の iframe と </body> 直前の VideoObject JSON-LD をセットで直す。 -->
   <div class="video">
-    <div><iframe src="https://www.youtube.com/embed/【動画ID】"
+    <div><iframe src="https://www.youtube.com/embed/1e2byfE-PhI"
       title="うちわ文字をコンビニでA3実寸印刷するやり方"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
       referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
   </div>
-
-       縦型（9:16）前提の CSS になっている。横型（16:9）を入れるときは
-       .video div の padding-top を 177.78% → 56.25%、max-width を 360px → 640px に変える。
-  VIDEO:END -->
 
   <ol class="steps">
     <li>
@@ -148,18 +136,15 @@
 <footer>
   <p>© 白瀬ラボ / 推しミテ！ ・ <a href="/">トップ</a> ・ <a href="/templates/">テンプレート集</a> ・ <a href="/help-2.12.0.html">使い方</a></p>
 </footer>
-<!-- 動画を入れたら、上の VIDEO:START と一緒にこれもコメントを外す。
-     ページに動画が無いのにこれだけ置くと構造化データの違反になる。
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"VideoObject",
  "name":"うちわ文字をコンビニでA3実寸印刷するやり方",
  "description":"スマホでうちわ文字を作って、コンビニのコピー機でA3実寸のまま印刷する手順。",
- "thumbnailUrl":"https://i.ytimg.com/vi/【動画ID】/maxresdefault.jpg",
- "uploadDate":"2026-00-00",
- "duration":"PT0M00S",
- "embedUrl":"https://www.youtube.com/embed/【動画ID】",
+ "thumbnailUrl":"https://i.ytimg.com/vi/1e2byfE-PhI/hqdefault.jpg",
+ "uploadDate":"2026-12-16",
+ "duration":"PT4M26S",
+ "embedUrl":"https://www.youtube.com/embed/1e2byfE-PhI",
  "publisher":{"@type":"Organization","name":"白瀬ラボ"}}
 </script>
--->
 </body>
 </html>
