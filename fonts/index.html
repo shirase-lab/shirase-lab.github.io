@@ -37,6 +37,10 @@
   .lic{font-size:11px;color:var(--ink-soft);align-self:center}
   .get{margin-top:auto;text-align:center;text-decoration:none;font-weight:800;font-size:14px;color:#fff;background:linear-gradient(135deg,var(--pink),var(--pink-deep));border-radius:12px;padding:10px}
   footer{margin-top:30px;font-size:12px;color:var(--ink-soft)}
+  .video{max-width:480px;margin:0 auto 30px;border-radius:20px;overflow:hidden;
+    border:2px solid var(--bg2);box-shadow:0 10px 28px rgba(255,92,138,.18);background:#111}
+  .video div{position:relative;width:100%;padding-top:100%}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style>
 </head>
 <body>
@@ -45,6 +49,14 @@
   <h1>うちわ向けおすすめフォント</h1>
   <p class="lead">応援うちわは「遠くから見やすい」が命。太くて視認性の高いフォントを中心に集めました。</p>
   <div class="note">すべて<strong>無料・商用利用OK</strong>のフォントです（各配布元の利用規約に従ってください）。見本は「推しミテ！／OSHIMITE!／오시미테!／应援!」で表示。ダウンロードしたフォントは<strong>推しミテ！アプリの「フォント管理 → フォントを追加」</strong>から取り込めます。</div>
+
+  <!-- 解説動画（長尺・1:1）。差し替えるときは下の iframe と </body> 直前の VideoObject JSON-LD をセットで直す。 -->
+  <div class="video">
+    <div><iframe src="https://www.youtube.com/embed/r1z9l91DGLc"
+      title="推しうちわのフォントの変え方・追加のしかた"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+  </div>
   <section class="grp">
     <h2>日本語<span class="smp">見本: 推しミテ！</span></h2>
     <div class="fgrid"><div class="fcard">
@@ -323,5 +335,15 @@
 
   <footer>© 白瀬ラボ / 推しミテ！ ・ フォント名・見本は各制作者の著作物です。</footer>
 </div>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject",
+ "name":"推しうちわのフォントの変え方・追加のしかた",
+ "description":"推しミテ！でうちわ文字のフォントを変える方法と、おすすめフォントのインストール、TTF・OTF・ZIPのフォントを追加する手順。",
+ "thumbnailUrl":"https://i.ytimg.com/vi/r1z9l91DGLc/hqdefault.jpg",
+ "uploadDate":"2026-12-17",
+ "duration":"PT3M6S",
+ "embedUrl":"https://www.youtube.com/embed/r1z9l91DGLc",
+ "publisher":{"@type":"Organization","name":"白瀬ラボ"}}
+</script>
 </body>
 </html>
