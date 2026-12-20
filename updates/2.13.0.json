@@ -1,0 +1,39 @@
+{
+  "version": "2.13.0",
+  "date": "2026-12-20",
+  "title": "アップデート内容",
+  "highlights": [
+    "画像の「加工」に「背景の色」と「縁取り」を追加しました。背景を消したところやクロップで広げた枠の外など、透明なところを単色・グラデーションで塗れ、切り抜いた形に沿ってフチも付けられます",
+    "「印刷データを共有」の名前を「コンビニ印刷」に変えました"
+  ],
+  "i18n": {
+    "en": {
+      "title": "What's New",
+      "highlights": [
+        "Added \"Background color\" and \"Outline\" to Edit for images: fill transparent areas (removed backgrounds, a crop frame extended beyond the image) with a solid color or gradient, and add a border along the cut-out shape",
+        "Renamed \"Share print data\" to \"Convenience store print\""
+      ]
+    },
+    "ko": {
+      "title": "업데이트 내용",
+      "highlights": [
+        "이미지의 「가공」에 「배경 색」과 「테두리」를 추가했어요. 배경을 지운 곳이나 크롭으로 넓힌 테두리 바깥 등 투명한 부분을 단색・그라데이션으로 칠하고, 잘라낸 모양을 따라 테두리도 넣을 수 있어요",
+        "「인쇄 데이터 공유」의 이름을 「편의점 인쇄」로 바꿨어요"
+      ]
+    },
+    "zh": {
+      "title": "更新内容",
+      "highlights": [
+        "图片的「加工」新增「背景颜色」和「外框」。去除背景处、裁切时延伸到图片外的外框等透明部分可用单色或渐变填色，也能沿裁切的形状加上边框",
+        "「分享打印资料」更名为「超商打印」"
+      ]
+    },
+    "zh_Hant": {
+      "title": "更新內容",
+      "highlights": [
+        "圖片的「加工」新增「背景顏色」和「外框」。去除背景處、裁切時延伸到圖片外的外框等透明部分可用單色或漸層填色，也能沿裁切的形狀加上邊框",
+        "「分享列印資料」更名為「超商列印」"
+      ]
+    }
+  }
+}
