@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N5SNNFWXR4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-N5SNNFWXR4');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-itunes-app" content="app-id=6778378550, pt=129012443, ct=noad1224_web">
+<title>12/24〜12/31 推しミテ！が広告なし｜うちわ文字作成アプリ</title>
+<meta name="description" content="12/24〜12/31の1週間、うちわ文字作成アプリ「推しミテ！」が広告なしで使えます（バージョン2.13.0から）。黄色地のテンプレを選ぶだけで文字の配置も決まっていて、A3サイズでコンビニ印刷。全機能無料・サブスクなし。">
+<link rel="canonical" href="https://oshimite.jp/noad/">
+<meta property="og:title" content="12/24〜12/31 推しミテ！が広告なし">
+<meta property="og:description" content="うちわ文字作成アプリ「推しミテ！」が1週間広告なし（バージョン2.13.0から）。全機能無料・サブスクなし。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://oshimite.jp/noad/">
+<meta property="og:image" content="https://oshimite.jp/templates/thumb/tpl-f63d2e2a8f.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://oshimite.jp/templates/thumb/tpl-f63d2e2a8f.png">
+<link rel="icon" href="/oshimite-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/templates/tpl.css">
+<style>
+  .period{display:inline-block;margin-top:14px;background:#E8002D;color:#fff;border-radius:14px;
+    padding:10px 20px 8px;line-height:1.35;box-shadow:0 6px 16px rgba(232,0,45,.28)}
+  .period b{display:block;font-family:var(--display);font-size:clamp(1.2rem,4.4vw,1.7rem);font-weight:400}
+  .period small{display:block;font-size:.88rem;font-weight:700;opacity:.95}
+  .status{display:block;width:fit-content;margin:14px auto 0;padding:5px 14px;border-radius:999px;
+    font-weight:700;font-size:.9rem;background:#fff;border:2px solid #FFC9DD;color:var(--pink-deep)}
+  .status[data-state="on"]{background:var(--pink-deep);border-color:var(--pink-deep);color:#fff}
+  .status[data-state="ended"]{color:var(--ink-soft);border-color:#eecad8}
+  .lede{max-width:640px;margin:16px auto 0;color:var(--ink-soft)}
+  .lede b{color:var(--ink)}
+  .stores{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:20px}
+  .stores a{display:inline-flex;transition:transform .15s ease}
+  .stores a:hover{transform:translateY(-3px)}
+  .stores img{height:48px;width:auto;display:block}
+  .stores-note{text-align:center;margin-top:10px;font-size:.88rem;color:var(--ink-soft)}
+  .free{text-align:center;margin-top:6px;font-weight:700;color:var(--pink-deep)}
+  .frame-wrap{max-width:420px;margin:26px auto 0}
+  .frame-wrap .frame{background:#111;border-radius:20px;overflow:hidden;border:2px solid #ffd9e6;
+    box-shadow:0 10px 28px rgba(255,92,138,.18);aspect-ratio:1/1}
+  .frame-wrap img{width:100%;height:100%;object-fit:contain;display:block}
+  .frame-wrap p{text-align:center;font-size:.85rem;color:var(--ink-soft);margin-top:8px}
+  .frame-wrap p a{color:var(--pink-deep);text-decoration:underline}
+  .video{max-width:480px;margin:26px auto 0;border-radius:20px;overflow:hidden;
+    border:2px solid #ffd9e6;box-shadow:0 10px 28px rgba(255,92,138,.18);background:#111}
+  .video div{position:relative;width:100%;padding-top:100%}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  h2.sec{font-family:var(--display);font-size:1.25rem;color:var(--pink-deep);text-align:center;margin:40px 0 16px}
+  .steps{counter-reset:step;list-style:none;max-width:720px;margin:0 auto;padding:0}
+  .steps li{counter-increment:step;position:relative;background:var(--white);border:2px solid #ffd9e6;
+    border-radius:20px;padding:20px 22px 20px 70px;margin-bottom:16px;
+    box-shadow:0 8px 24px rgba(255,92,138,.12)}
+  .steps li::before{content:counter(step);position:absolute;left:18px;top:20px;
+    width:36px;height:36px;border-radius:50%;background:var(--pink-deep);color:#fff;
+    font-family:var(--display);display:flex;align-items:center;justify-content:center}
+  .steps h3{font-family:var(--display);font-size:1.05rem;color:var(--ink);margin-bottom:6px;font-weight:400}
+  .steps p{color:var(--ink-soft);font-size:.95rem}
+  .steps b{color:var(--pink-deep)}
+  .steps a{color:var(--pink-deep);text-decoration:underline}
+  .faq{max-width:720px;margin:0 auto}
+  .faq details{background:var(--white);border:2px solid #ffd9e6;border-radius:16px;
+    padding:14px 18px;margin-bottom:12px}
+  .faq summary{font-weight:700;cursor:pointer}
+  .faq p{margin-top:8px;color:var(--ink-soft);font-size:.95rem}
+  .end{text-align:center;margin-top:38px}
+  .end .catch{font-family:var(--display);color:var(--pink-deep);font-size:1.1rem}
+</style>
+</head>
+<body>
+<header>
+  <a class="home" href="/">← 推しミテ！トップ</a>
+  <h1>推しミテ！が<br>1週間 広告なし！</h1>
+  <div class="period"><b>12/24〜12/31 広告なし</b><small>※バージョン2.13.0から</small></div>
+  <span class="status" id="status" data-state="before">12/24（木）からスタート</span>
+  <p class="lede">カウコンや年末のライブの準備に。アプリを<b>バージョン2.13.0以降</b>にすれば、期間中は<b>うちわを作っている途中も広告が出ません</b>。</p>
+</header>
+<nav class="crumb"><a href="/">推しミテ！</a> › 広告なしキャンペーン</nav>
+<main>
+
+  <div class="stores">
+    <a class="store" data-store="ios" href="https://apps.apple.com/app/apple-store/id6778378550?pt=129012443&ct=noad1224_web&mt=8">
+      <img src="/assets/badges/appstore-ja.svg" alt="App Storeでダウンロード"></a>
+    <a class="store" data-store="android" href="https://play.google.com/store/apps/details?id=com.shiraselab.uchiwa_tukool&referrer=utm_source%3Dweb%26utm_medium%3Dsocial%26utm_campaign%3Dnoad1224">
+      <img src="/assets/badges/googleplay-ja.svg" alt="Google Playで手に入れよう"></a>
+  </div>
+  <p class="stores-note">入れている人は、ストアで「アップデート」を押してください。</p>
+  <p class="free">全機能無料・サブスクなし</p>
+
+  <!-- 24日のキャンペーン動画（1:1）。YouTube に上げたら、下の hidden を外して embed の動画IDを入れる。 -->
+  <div class="video" id="campaign-video" hidden>
+    <div><iframe src="https://www.youtube.com/embed/VIDEO_ID"
+      title="推しミテ！12/24〜12/31 広告なし"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+  </div>
+
+  <div class="frame-wrap">
+    <div class="frame"><img src="/templates/thumb/tpl-f63d2e2a8f.png" alt="黄色地のうちわテンプレート「推しくん指さして」" width="640" height="640"></div>
+    <p>テンプレート「<a href="/templates/t/tpl-f63d2e2a8f.html">推しくん指さして</a>」</p>
+  </div>
+
+  <h2 class="sec">うちわができるまで</h2>
+  <ol class="steps">
+    <li>
+      <h3>アプリをバージョン2.13.0以降にする</h3>
+      <p>広告なしの対象は<b>バージョン2.13.0から</b>です。すでに入れている人は、App Store / Google Playでアップデートしてください。</p>
+    </li>
+    <li>
+      <h3>黄色地のテンプレを選ぶ</h3>
+      <p>テンプレを選ぶだけで、<b>文字の配置も最初から決まっています</b>。文字を打ち替えれば形になります。<a href="/templates/">テンプレート集</a>からも探せます。</p>
+    </li>
+    <li>
+      <h3>3Dプレビューで遠くからの見え方をチェック</h3>
+      <p>距離を「遠い」にして、ステージから見たときに読めるかを確かめられます。</p>
+    </li>
+    <li>
+      <h3>A3サイズで保存して、コンビニで印刷</h3>
+      <p>「コンビニ印刷」からコンビニのプリントアプリへ送って、コピー機で<b>A3・縮小なし</b>で印刷するだけ。くわしくは<a href="/print/">コンビニ印刷のやり方</a>へ。</p>
+    </li>
+  </ol>
+
+  <h2 class="sec">よくある質問</h2>
+  <div class="faq">
+    <details>
+      <summary>広告なしになるのはいつからいつまで？</summary>
+      <p>2026年12月24日（木）から12月31日（木）までです。</p>
+    </details>
+    <details>
+      <summary>広告が出ます</summary>
+      <p>アプリが<b>バージョン2.13.0以降</b>か確かめてください。それより前のバージョンでは、期間中でも広告が出ます。アップデートしたあとは、アプリを一度閉じてから開き直してください。広告の設定はアプリを開いたときに読み込みます。</p>
+    </details>
+    <details>
+      <summary>お金はかかりますか</summary>
+      <p>アプリは無料で、うちわ作りの機能はすべて使えます。サブスクもありません。コンビニのコピー代は各社の料金になります。</p>
+    </details>
+  </div>
+
+  <div class="end">
+    <p class="catch">＼サブスクのお金を推しに！／</p>
+    <div class="stores">
+      <a class="store" data-store="ios" href="https://apps.apple.com/app/apple-store/id6778378550?pt=129012443&ct=noad1224_web&mt=8">
+        <img src="/assets/badges/appstore-ja.svg" alt="App Storeでダウンロード"></a>
+      <a class="store" data-store="android" href="https://play.google.com/store/apps/details?id=com.shiraselab.uchiwa_tukool&referrer=utm_source%3Dweb%26utm_medium%3Dsocial%26utm_campaign%3Dnoad1224">
+        <img src="/assets/badges/googleplay-ja.svg" alt="Google Playで手に入れよう"></a>
+    </div>
+  </div>
+
+</main>
+<footer>
+  <p>© 白瀬ラボ / 推しミテ！ ・ <a href="/">トップ</a> ・ <a href="/templates/">テンプレート集</a> ・ <a href="/print/">コンビニ印刷のやり方</a></p>
+</footer>
+<script>
+(function () {
+  // 流入元: ?from=x|tiktok|instagram|youtube（それ以外・なしは web）。
+  // iOS は App Store のキャンペーンリンク ct=noad1224_<from>、Android は Play の referrer に同じ流入元。
+  var m = /[?&]from=([a-z]+)/.exec(location.search);
+  var from = (m && /^(x|tiktok|instagram|youtube)$/.test(m[1])) ? m[1] : 'web';
+  var ios = 'https://apps.apple.com/app/apple-store/id6778378550?pt=129012443&ct=noad1224_' + from + '&mt=8';
+  var android = 'https://play.google.com/store/apps/details?id=com.shiraselab.uchiwa_tukool&referrer='
+      + encodeURIComponent('utm_source=' + from + '&utm_medium=social&utm_campaign=noad1224');
+  var links = document.querySelectorAll('a.store');
+  for (var i = 0; i < links.length; i++) {
+    links[i].href = links[i].getAttribute('data-store') === 'ios' ? ios : android;
+  }
+
+  // 期間の表示（日本時間）。開始 12/24 0:00、終了 1/1 0:00。
+  var now = Date.now();
+  var start = Date.parse('2026-12-24T00:00:00+09:00');
+  var end = Date.parse('2027-01-01T00:00:00+09:00');
+  var el = document.getElementById('status');
+  if (now >= end) {
+    el.setAttribute('data-state', 'ended');
+    el.textContent = 'このキャンペーンは終了しました';
+  } else if (now >= start) {
+    el.setAttribute('data-state', 'on');
+    el.textContent = 'ただいま広告なし（12/31まで）';
+  }
+})();
+</script>
+</body>
+</html>
