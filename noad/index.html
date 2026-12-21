@@ -38,6 +38,9 @@
   .status[data-state="ended"]{color:var(--ink-soft);border-color:#eecad8}
   .lede{max-width:640px;margin:16px auto 0;color:var(--ink-soft)}
   .lede b{color:var(--ink)}
+  .stops{list-style:none;max-width:420px;margin:12px auto 0;padding:0;text-align:left}
+  .stops li{position:relative;padding:4px 0 4px 26px;font-weight:700;color:var(--ink)}
+  .stops li::before{content:"✕";position:absolute;left:4px;color:var(--pink-deep)}
   .stores{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:20px}
   .stores a{display:inline-flex;transition:transform .15s ease}
   .stores a:hover{transform:translateY(-3px)}
@@ -81,7 +84,13 @@
   <h1>推しミテ！が<br>1週間 広告なし！</h1>
   <div class="period"><b>12/24〜12/31 広告なし</b><small>※バージョン2.13.0から</small></div>
   <span class="status" id="status" data-state="before">12/24（木）からスタート</span>
-  <p class="lede">カウコンや年末のライブの準備に。アプリを<b>バージョン2.13.0以降</b>にすれば、期間中は<b>うちわを作っている途中も広告が出ません</b>。</p>
+  <p class="lede">カウコンや年末のライブの準備に。アプリを<b>バージョン2.13.0以降</b>にすれば、期間中は次の広告が出ません。</p>
+  <ul class="stops">
+    <li>保存や書き出しのあとの全画面広告</li>
+    <li>アプリに戻ったときの全画面広告</li>
+    <li>画像の保存や印刷のときの動画広告</li>
+    <li>画面下と、しばらく操作しないと出るバナー広告</li>
+  </ul>
 </header>
 <nav class="crumb"><a href="/">推しミテ！</a> › 広告なしキャンペーン</nav>
 <main>
