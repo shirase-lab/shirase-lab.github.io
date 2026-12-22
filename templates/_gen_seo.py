@@ -265,8 +265,8 @@ for tag in qualifying_tags:
     matches = tpls_for_tag(tag)
     canonical = f"{SITE}/templates/tag/{slug}.html"
     img = f"{SITE}/templates/{matches[0]['thumbUrl']}" if matches else f"{SITE}/oshimite-icon.png"
-    desc = (f"「{tag}」の応援うちわテンプレート一覧（{len(matches)}件）。推しミテ！アプリで"
-            f"編集してコンビニでA3実寸プリント。全機能無料。")
+    desc = (f"「{tag}」のうちわテンプレート{len(matches)}種を無料で。推しミテ！アプリで"
+            f"名前や色を変えて、コンビニでA3実寸プリント。スマホだけで完成。")
     cards = "\n".join(card_html(t, "") for t in matches)
     ld = {
         "@context": "https://schema.org",
@@ -275,7 +275,7 @@ for tag in qualifying_tags:
         "url": canonical,
         "inLanguage": "ja",
     }
-    body = f"""{page_head(f"「{tag}」のうちわテンプレート集 - 推しミテ！", desc, canonical, img, "/templates/tpl.css")}
+    body = f"""{page_head(f"「{tag}」うちわテンプレート{len(matches)}種｜無料・コンビニ印刷 - 推しミテ！", desc, canonical, img, "/templates/tpl.css")}
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <header>
   <a class="home" href="/templates/">← うちわテンプレート集</a>
