@@ -122,6 +122,15 @@
   .badge-link:active{transform:translateY(2px)}
   .badge{height:44px;width:auto;max-width:100%;display:block}
   .freenote{font-size:13px;font-weight:700;color:var(--ink-soft)}
+  /* 広告なしキャンペーン（12/24 0:00〜1/1 0:00 JST だけ表示。期間外は hidden のまま） */
+  .campaign{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:2px auto 0;padding:10px 20px;border-radius:999px;background:linear-gradient(90deg,#E21240,#FF2E6E);color:#fff;font-weight:800;font-size:clamp(13px,1.8vw,16px);line-height:1.4;text-align:center;text-decoration:none;box-shadow:0 6px 14px rgba(226,18,64,.28);position:relative;z-index:3;max-width:780px;transition:transform .15s ease}
+  .campaign:hover{transform:translateY(-2px);text-decoration:none;color:#fff}
+  .campaign[hidden],.seal[hidden]{display:none}
+  .campaign .tag{background:#168048;border:2px solid #fff;border-radius:999px;padding:2px 12px;font-size:.88em;white-space:nowrap}
+  .campaign .go{font-size:1.2em;line-height:1}
+  .seal{position:absolute;right:-4%;top:-2%;z-index:3;width:clamp(92px,11vw,120px);aspect-ratio:1/1;border-radius:50%;background:#E21240;color:#fff;border:4px solid #fff;box-shadow:0 6px 14px rgba(120,10,40,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:var(--display);line-height:1.15;transform:rotate(12deg)}
+  .seal small{font-size:clamp(12px,1.4vw,15px)}
+  .seal b{font-size:clamp(18px,2.2vw,24px);font-weight:400}
 
   /* uchiwa */
   .stage{display:flex;justify-content:center;align-items:center}
@@ -300,6 +309,8 @@
     </div>
   </nav>
 
+  <a class="campaign" href="/noad/" hidden data-campaign><span class="tag" data-i18n="camp.tag">クリスマス・カウコンキャンペーン</span><span data-i18n="camp.text">12/24〜12/31 推しミテ！が1週間広告なし（2.13.0から）</span><span class="go" aria-hidden="true">›</span></a>
+
   <header class="hero">
     <div class="hero-copy">
       <div class="hero-title">
@@ -319,12 +330,24 @@
     </div>
     <div class="stage">
       <div class="uchiwa">
+        <div class="seal" hidden data-campaign aria-hidden="true"><small data-i18n="camp.sealTop">12/31まで</small><b data-i18n="camp.sealMain">広告なし！</b></div>
         <div class="fan" role="img" aria-label="推しミテ！で作った応援うちわ" data-i18n-aria="hero.fanAlt"></div>
         <div class="handle"></div>
       </div>
     </div>
   </header>
 </div>
+<script>
+/* 広告なしキャンペーンの案内は、日本時間 12/24 0:00〜1/1 0:00 の間だけ出す（期間外は hidden のまま）。 */
+(function(){
+  var start = Date.parse('2026-12-24T00:00:00+09:00');
+  var end = Date.parse('2027-01-01T00:00:00+09:00');
+  var now = Date.now();
+  if(now < start || now >= end) return;
+  var els = document.querySelectorAll('[data-campaign]');
+  for(var i=0;i<els.length;i++) els[i].hidden = false;
+})();
+</script>
 
 <div class="wrap">
   <section>
@@ -515,6 +538,10 @@
       "hero.eyebrow":"Oshi Uchiwa Lettering App",
       "hero.lede":"Make a cheering uchiwa to get noticed by your oshi — with just your phone. Design the lettering and <b>print it at full size at a convenience store</b>.",
       "hero.free":"All features free · No subscription",
+      "camp.tag":"Christmas &amp; Countdown Campaign",
+      "camp.text":"Dec 24–31: 推しミテ！ is ad-free for a week (from v2.13.0)",
+      "camp.sealTop":"Until 12/31",
+      "camp.sealMain":"No ads!",
       "hero.fanAlt":"A cheering uchiwa made with 推しミテ！",
       "deco.h2":"Decorate your uchiwa with <em>stamps, stickers, templates & fonts</em>",
       "deco.p":"Pick and place deco. You can also freely use images from other sites or your own.",
@@ -598,6 +625,10 @@
       "hero.eyebrow":"应援扇文字制作 App",
       "hero.lede":"只用一部手机，就能做出让你的推注意到你的应援扇。设计文字，<b>到便利店按实际尺寸打印</b>。",
       "hero.free":"全部功能免费 · 无订阅",
+      "camp.tag":"圣诞·跨年活动",
+      "camp.text":"12/24〜12/31 推しミテ！一周无广告（2.13.0 起）",
+      "camp.sealTop":"12/31 前",
+      "camp.sealMain":"无广告！",
       "hero.fanAlt":"用 推しミテ！ 制作的应援扇",
       "and.h2":"Android 版 <em>正式上线！</em>",
       "and.p":"「推しミテ！」现已可在 Google Play 下载。iPhone / iPad 依然可在 App Store 获取。",
@@ -681,6 +712,10 @@
       "hero.eyebrow":"應援扇文字製作 App",
       "hero.lede":"只用一部手機，就能做出讓你的推注意到你的應援扇。設計文字，<b>到便利店按實際尺寸列印</b>。",
       "hero.free":"全部功能免費 · 無訂閱",
+      "camp.tag":"聖誕・跨年活動",
+      "camp.text":"12/24〜12/31 推しミテ！一週無廣告（2.13.0 起）",
+      "camp.sealTop":"12/31 前",
+      "camp.sealMain":"無廣告！",
       "hero.fanAlt":"用 推しミテ！ 製作的應援扇",
       "and.h2":"Android 版 <em>正式上線！</em>",
       "and.p":"「推しミテ！」現已可在 Google Play 下載。iPhone / iPad 依然可在 App Store 獲取。",
@@ -764,6 +799,10 @@
       "hero.eyebrow":"응원 부채 문자 제작 앱",
       "hero.lede":"스마트폰 하나로, 최애가 알아봐 줄 응원 부채를 뚝딱. 문자를 디자인하고 <b>편의점에서 실물 크기로 인쇄</b>하세요.",
       "hero.free":"모든 기능 무료 · 구독 없음",
+      "camp.tag":"크리스마스·카운트다운 캠페인",
+      "camp.text":"12/24〜12/31 推しミテ！ 일주일 광고 없음 (2.13.0부터)",
+      "camp.sealTop":"12/31까지",
+      "camp.sealMain":"광고 없음!",
       "hero.fanAlt":"推しミテ！로 만든 응원 부채",
       "and.h2":"Android 버전 <em>출시 완료!</em>",
       "and.p":"「推しミテ！」를 이제 Google Play에서 다운로드할 수 있습니다. iPhone / iPad는 기존과 같이 App Store에서 받으세요.",
