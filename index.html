@@ -162,7 +162,9 @@
   .sec-head{text-align:center;margin-bottom:34px}
   .sec-head .tag{display:inline-block;font-weight:700;font-size:12px;color:var(--pink-deep);background:#fff;border:2px solid #FFC9DD;padding:4px 13px;border-radius:999px;margin-bottom:12px}
   .sec-head h2{font-family:var(--display);font-size:clamp(24px,3.8vw,34px);color:var(--ink);margin-bottom:8px}
-  .sec-head h2 em{font-style:normal;color:var(--pink-deep)}
+  /* 見出しの強調（em）はひとまとまりで折り返す。日本語は <wbr> の所と句読点の後だけで折り返し、語の途中で切らない（はみ出す時だけどこでも折る） */
+  .sec-head h2 em{font-style:normal;color:var(--pink-deep);display:inline-block}
+  .sec-head h2:lang(ja){word-break:keep-all;overflow-wrap:anywhere}
   .sec-head p{color:var(--ink-soft);font-weight:500}
 
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:64px}
@@ -356,7 +358,7 @@
 <div class="wrap">
   <section>
     <div class="sec-head">
-      <h2 data-i18n="deco.h2">スタンプ・ステッカー・テンプレート・フォントで、<em>うちわをデコる</em></h2>
+      <h2 data-i18n="deco.h2">スタンプ・<wbr>ステッカー・<wbr>テンプレート・<wbr>フォントで、<em>うちわをデコる</em></h2>
       <p data-i18n="deco.p">デコ素材を、選んで貼るだけ。他サイトや自作の画像も自由に使えます。</p>
     </div>
     <div class="linkcards">
@@ -415,7 +417,7 @@
 <div class="wrap">
   <section>
     <div class="sec-head">
-      <h2 data-i18n="steps.h2">動画で見る、かんたん４ステップ<em>推しミテ！</em></h2>
+      <h2 data-i18n="steps.h2">動画で見る、<wbr>かんたん４ステップ<em>推しミテ！</em></h2>
       <p data-i18n="steps.p">はじめてでも、うちわが完成します</p>
       <div class="howto-video">
         <iframe src="https://www.youtube-nocookie.com/embed/JVktsqm3Fwc" title="作り方を動画で見る（推しミテ！）"
