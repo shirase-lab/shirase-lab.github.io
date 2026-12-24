@@ -80,6 +80,10 @@
     -webkit-font-synthesis:none;
   }
   .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  /* 日本語は文節の区切り（本文に入れた <wbr>）と空白の所だけで折り返し、単語の途中で切らない。
+     Safari でも効く keep-all＋<wbr> の組み合わせ。入りきらない時だけ折る（break-word は最小幅を変えない）。
+     英・中・韓に切り替えると lang が変わるので効かない（訳文は従来どおり） */
+  html:lang(ja) body{word-break:keep-all;overflow-wrap:break-word}
 
   /* sparkles */
   .sky{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
@@ -162,9 +166,8 @@
   .sec-head{text-align:center;margin-bottom:34px}
   .sec-head .tag{display:inline-block;font-weight:700;font-size:12px;color:var(--pink-deep);background:#fff;border:2px solid #FFC9DD;padding:4px 13px;border-radius:999px;margin-bottom:12px}
   .sec-head h2{font-family:var(--display);font-size:clamp(24px,3.8vw,34px);color:var(--ink);margin-bottom:8px}
-  /* 見出しの強調（em）はひとまとまりで折り返す。日本語は <wbr> の所と句読点の後だけで折り返し、語の途中で切らない（はみ出す時だけどこでも折る） */
+  /* 見出しの強調（em）はひとまとまりで折り返す */
   .sec-head h2 em{font-style:normal;color:var(--pink-deep);display:inline-block}
-  .sec-head h2:lang(ja){word-break:keep-all;overflow-wrap:anywhere}
   .sec-head p{color:var(--ink-soft);font-weight:500}
 
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:64px}
@@ -300,7 +303,7 @@
 
 <div class="wrap">
   <nav>
-    <div class="brand"><img src="oshimite-icon.png" alt="推しミテ！">推しミテ！<span data-i18n="nav.brandBy">by 白瀬ラボ</span></div>
+    <div class="brand"><img src="oshimite-icon.png" alt="推しミテ！">推しミテ！<span data-i18n="nav.brandBy"><wbr>by 白瀬ラボ</span></div>
     <style>.nav-right{display:flex;align-items:center;gap:13px;flex-wrap:wrap;justify-content:flex-end}.nav-sns{display:flex;align-items:center;gap:11px}.nav-sns a{display:inline-flex;align-items:center;color:var(--ink-soft);opacity:.75;transition:opacity .15s ease,transform .15s ease}.nav-sns a:hover{opacity:1;transform:translateY(-1px)}a.nav-help-btn{display:inline-flex;align-items:center;border:1.6px solid var(--pink-deep);color:var(--pink-deep);background:#fff;border-radius:999px;padding:7px 15px;font-weight:700;font-size:14px;line-height:1;white-space:nowrap;transition:background .15s ease,color .15s ease}a.nav-help-btn:hover{background:var(--pink-deep);color:#fff;text-decoration:none}@media (max-width:760px){nav{flex-wrap:wrap;gap:8px}.nav-help-btn .ver{display:none}}</style>
     <div class="nav-right">
       <div class="nav-sns" aria-label="公式SNS">
@@ -314,7 +317,7 @@
     </div>
   </nav>
 
-  <a class="campaign" href="/noad/" hidden data-campaign><span class="tag" data-i18n="camp.tag">クリスマス・カウコンキャンペーン</span><span data-i18n="camp.text">12/24〜12/31 推しミテ！が1週間広告なし（2.13.0から）</span><span class="go" aria-hidden="true">›</span></a>
+  <a class="campaign" href="/noad/" hidden data-campaign><span class="tag" data-i18n="camp.tag">クリスマス・<wbr>カウコンキャンペーン</span><span data-i18n="camp.text">12/24〜12/31 推しミテ！が<wbr>1週間広告なし<wbr>（2.13.0から）</span><span class="go" aria-hidden="true"><wbr>›</span></a>
 
   <header class="hero">
     <div class="hero-copy">
@@ -322,7 +325,7 @@
         <span class="eyebrow" data-i18n="hero.eyebrow">ファンサうちわ文字作成アプリ</span>
         <h1>推しミテ！</h1>
       </div>
-      <p class="lede" data-i18n="hero.lede">推しに見つけてもらう応援うちわを、スマホひとつで。<br>文字をデザインして、<b>コンビニで実寸プリント</b>。</p>
+      <p class="lede" data-i18n="hero.lede">推しに<wbr>見つけて<wbr>もらう<wbr>応援うちわを、<wbr>スマホひとつで。<br>文字を<wbr>デザインして、<b><wbr>コンビニで<wbr>実寸プリント</b>。</p>
       <div class="btns">
         <a class="badge-link" href="https://apps.apple.com/app/id6778378550">
           <img class="badge" data-badge="appstore" src="assets/badges/appstore-ja.svg" alt="App Storeでダウンロード">
@@ -335,7 +338,7 @@
     </div>
     <div class="stage">
       <div class="uchiwa">
-        <div class="seal" hidden data-campaign aria-hidden="true"><small data-i18n="camp.sealTop">12/31まで</small><b data-i18n="camp.sealMain">広告なし！</b></div>
+        <div class="seal" hidden data-campaign aria-hidden="true"><small data-i18n="camp.sealTop">12/31まで</small><b data-i18n="camp.sealMain"><wbr>広告なし！</b></div>
         <div class="fan" role="img" aria-label="推しミテ！で作った応援うちわ" data-i18n-aria="hero.fanAlt"></div>
         <div class="handle"></div>
       </div>
@@ -359,7 +362,7 @@
   <section>
     <div class="sec-head">
       <h2 data-i18n="deco.h2">スタンプ・<wbr>ステッカー・<wbr>テンプレート・<wbr>フォントで、<em>うちわをデコる</em></h2>
-      <p data-i18n="deco.p">デコ素材を、選んで貼るだけ。他サイトや自作の画像も自由に使えます。</p>
+      <p data-i18n="deco.p">デコ素材を、<wbr>選んで<wbr>貼るだけ。<wbr>他サイトや<wbr>自作の<wbr>画像も<wbr>自由に<wbr>使えます。</p>
     </div>
     <div class="linkcards">
       <a class="lcard" href="/stamps/">
@@ -369,8 +372,8 @@
           <span><img src="stamps/oshimite_ribbon_bow.svg" alt="" loading="lazy"></span>
         </div>
         <h3 data-i18n="deco.c1t">配信スタンプ</h3>
-        <p data-i18n="deco.c1p">推しのメンバーカラーに色を変えられる。王冠・指ハート・リボン・きらきらなど。</p>
-        <span class="go" data-i18n="deco.go">一覧を見る</span>
+        <p data-i18n="deco.c1p">推しの<wbr>メンバーカラーに<wbr>色を<wbr>変えられる。<wbr>王冠・<wbr>指ハート・<wbr>リボン・<wbr>きらきらなど。</p>
+        <span class="go" data-i18n="deco.go">一覧を<wbr>見る</span>
       </a>
       <a class="lcard" href="/stickers/">
         <div class="shots">
@@ -379,8 +382,8 @@
           <span><img src="stickers/sticker_027.png" alt="" loading="lazy"></span>
         </div>
         <h3 data-i18n="deco.c2t">配信ステッカー</h3>
-        <p data-i18n="deco.c2p">貼るだけで決まる、色塗り不要のデコ素材。ご当地グルメや動物など、80種類以上を配信中。</p>
-        <span class="go" data-i18n="deco.go">一覧を見る</span>
+        <p data-i18n="deco.c2p">貼るだけで<wbr>決まる、<wbr>色塗り<wbr>不要の<wbr>デコ素材。<wbr>ご当地グルメや<wbr>動物など、<wbr>80種類以上を<wbr>配信中。</p>
+        <span class="go" data-i18n="deco.go">一覧を<wbr>見る</span>
       </a>
       <a class="lcard" href="/templates/">
         <div class="shots">
@@ -389,8 +392,8 @@
           <span><img src="templates/thumb/yubiheart.webp" alt="" loading="lazy"></span>
         </div>
         <h3 data-i18n="deco.c3t">うちわテンプレート集</h3>
-        <p data-i18n="deco.c3p">定番の文字デザインをそのまま開いて編集。名前を変えるだけで完成します。</p>
-        <span class="go" data-i18n="deco.go">一覧を見る</span>
+        <p data-i18n="deco.c3p">定番の<wbr>文字デザインを<wbr>そのまま<wbr>開いて<wbr>編集。<wbr>名前を<wbr>変えるだけで<wbr>完成します。</p>
+        <span class="go" data-i18n="deco.go">一覧を<wbr>見る</span>
       </a>
       <a class="lcard" href="/fonts/">
         <div class="shots">
@@ -399,8 +402,8 @@
           <span><img src="fonts/preview/do_hyeon.png" alt="" loading="lazy"></span>
         </div>
         <h3 data-i18n="deco.c4t">おすすめフォント</h3>
-        <p data-i18n="deco.c4p">うちわ映えする無料フォントを厳選。日本語・韓国語・英語など、アプリに直接追加できます。</p>
-        <span class="go" data-i18n="deco.go">一覧を見る</span>
+        <p data-i18n="deco.c4p">うちわ映えする<wbr>無料フォントを<wbr>厳選。<wbr>日本語・<wbr>韓国語・<wbr>英語など、<wbr>アプリに<wbr>直接追加できます。</p>
+        <span class="go" data-i18n="deco.go">一覧を<wbr>見る</span>
       </a>
     </div>
   </section>
@@ -408,17 +411,17 @@
 
 <div class="wrap">
   <div class="band">
-    <p data-i18n="band.p">サブスクのお金を、推しに！</p>
-    <small data-i18n="band.small">うちわ作りに必要な機能は、ぜんぶ無料。サブスクも機能ロックもありません。<br>他アプリが月額でロックする機能も、サブスクなし・機能ロックなしで開放しています。</small>
+    <p data-i18n="band.p">サブスクの<wbr>お金を、<wbr>推しに！</p>
+    <small data-i18n="band.small">うちわ作りに<wbr>必要な<wbr>機能は、<wbr>ぜんぶ<wbr>無料。<wbr>サブスクも<wbr>機能ロックも<wbr>ありません。<br>他アプリが<wbr>月額で<wbr>ロックする<wbr>機能も、<wbr>サブスクなし・<wbr>機能ロックなしで<wbr>開放しています。</small>
   </div>
-  <p class="buyout" data-i18n="band.buyout">広告が気になる人は、<b>買い切り¥1,980</b>で完全オフ。月額じゃない、一度きり。</p>
+  <p class="buyout" data-i18n="band.buyout">広告が<wbr>気に<wbr>なる<wbr>人は、<b><wbr>買い切り¥1,980</b>で<wbr>完全オフ。<wbr>月額じゃない、<wbr>一度きり。</p>
 </div>
 
 <div class="wrap">
   <section>
     <div class="sec-head">
-      <h2 data-i18n="steps.h2">動画で見る、<wbr>かんたん４ステップ<em>推しミテ！</em></h2>
-      <p data-i18n="steps.p">はじめてでも、うちわが完成します</p>
+      <h2 data-i18n="steps.h2">動画で<wbr>見る、<wbr>かんたん４ステップ<em>推しミテ！</em></h2>
+      <p data-i18n="steps.p">はじめてでも、<wbr>うちわが<wbr>完成します</p>
       <div class="howto-video">
         <iframe src="https://www.youtube-nocookie.com/embed/JVktsqm3Fwc" title="作り方を動画で見る（推しミテ！）"
           loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
@@ -427,78 +430,78 @@
       </div>
     </div>
     <ol class="steps">
-      <li><h3 data-i18n="step1.h3">パーツを置く</h3><p data-i18n="step1.p">ツールバーの「スタンプ」「画像」「ペン」などで配置。文字は、キャンバスの何もない所をタップすると追加できます。テンプレから定番デザインを選んでもOK。</p></li>
-      <li><h3 data-i18n="step2.h3">色・装飾を整える</h3><p data-i18n="step2.p">要素をタップすると下に編集パネルが自動で開きます（「サイズ」／「フォント」または「色」／「加工」を左右スワイプで切替）。色・縁取り・効果（ぷくぷく／きらきら／ネオン）を調整。推しカラーはドラッグ＆ドロップやタップで配色。</p></li>
-      <li><h3 data-i18n="step3.h3">仕上がりを確認</h3><p data-i18n="step3.p">ツールバーの「3D」で、持ち手付きの立体イメージで仕上がりを確認できます。</p></li>
-      <li><h3 data-i18n="step4.h3">印刷する</h3><p data-i18n="step4.p">「共有」→「コンビニ印刷」で、A3の印刷データをコンビニのプリントアプリ（セブン→かんたんnetprint／ローソン・ファミマ→PrintSmash）へ直接送れます。送る前に印刷場所と台紙を選ぶと実寸に自動補正。コピー機はA3・縮小なしで印刷、家庭用プリンタは「印刷」から直接（大きいうちわはA4×2分割も）。</p></li>
+      <li><h3 data-i18n="step1.h3">パーツを<wbr>置く</h3><p data-i18n="step1.p">ツールバーの<wbr>「スタンプ」<wbr>「画像」<wbr>「ペン」などで<wbr>配置。<wbr>文字は、<wbr>キャンバスの<wbr>何も<wbr>ない<wbr>所を<wbr>タップすると<wbr>追加できます。<wbr>テンプレから<wbr>定番デザインを<wbr>選んでも<wbr>OK。</p></li>
+      <li><h3 data-i18n="step2.h3">色・<wbr>装飾を<wbr>整える</h3><p data-i18n="step2.p">要素を<wbr>タップすると<wbr>下に<wbr>編集パネルが<wbr>自動で<wbr>開きます<wbr>（<wbr>「サイズ」<wbr>／<wbr>「フォント」または<wbr>「色」<wbr>／<wbr>「加工」を<wbr>左右スワイプで<wbr>切替）。<wbr>色・<wbr>縁取り・<wbr>効果<wbr>（ぷくぷく<wbr>／<wbr>きらきら<wbr>／<wbr>ネオン）を<wbr>調整。<wbr>推しカラーは<wbr>ドラッグ＆ドロップや<wbr>タップで<wbr>配色。</p></li>
+      <li><h3 data-i18n="step3.h3">仕上がりを<wbr>確認</h3><p data-i18n="step3.p">ツールバーの<wbr>「3D」で、<wbr>持ち手付きの<wbr>立体イメージで<wbr>仕上がりを<wbr>確認できます。</p></li>
+      <li><h3 data-i18n="step4.h3">印刷する</h3><p data-i18n="step4.p">「共有」<wbr>→<wbr>「コンビニ印刷」で、<wbr>A3の<wbr>印刷データを<wbr>コンビニの<wbr>プリントアプリ<wbr>（セブン→<wbr>かんたんnetprint／<wbr>ローソン・<wbr>ファミマ→PrintSmash）<wbr>へ<wbr>直接送れます。<wbr>送る<wbr>前に<wbr>印刷場所と<wbr>台紙を<wbr>選ぶと<wbr>実寸に<wbr>自動補正。<wbr>コピー機は<wbr>A3・<wbr>縮小なしで<wbr>印刷、<wbr>家庭用プリンタは<wbr>「印刷」から<wbr>直接<wbr>（大きいうちわは<wbr>A4×2分割も）。</p></li>
     </ol>
   </section>
 
   <section>
     <div class="sec-head">
       <h2 data-i18n="feat.h2">つくれるのは、<em>自分だけの一枚</em></h2>
-      <p data-i18n="feat.p">盛れる文字と装飾を、ぜんぶ無料で。</p>
+      <p data-i18n="feat.p">盛れる<wbr>文字と<wbr>装飾を、<wbr>ぜんぶ<wbr>無料で。</p>
     </div>
     <div class="grid">
-      <div class="card"><span class="ico">🫧</span><h3 data-i18n="card1.h3">ぷくぷく文字</h3><p data-i18n="card1.p">グリッター・ネオン・グラデーション。縁取りは何重でも、思いのまま。立体「ぷくぷく」と「きらきら」も同時に。</p>
+      <div class="card"><span class="ico">🫧</span><h3 data-i18n="card1.h3">ぷくぷく<wbr>文字</h3><p data-i18n="card1.p">グリッター・<wbr>ネオン・<wbr>グラデーション。<wbr>縁取りは<wbr>何重でも、<wbr>思いのまま。<wbr>立体<wbr>「ぷくぷく」と<wbr>「きらきら」も<wbr>同時に。</p>
         <div class="demo"><video src="feature_puffy.mp4" controls playsinline preload="metadata" poster="feature_puffy_poster.jpg"></video></div></div>
-      <div class="card"><span class="ico">🎨</span><h3 data-i18n="card2.h3">推しカラーをドラッグ配色</h3><p data-i18n="card2.p">担当カラーを文字や装飾へドラッグ＆ドロップ、またはタップで配色。色ごとの一括変更も思いのまま。</p>
+      <div class="card"><span class="ico">🎨</span><h3 data-i18n="card2.h3">推しカラーを<wbr>ドラッグ配色</h3><p data-i18n="card2.p">担当カラーを<wbr>文字や<wbr>装飾へ<wbr>ドラッグ＆ドロップ、<wbr>または<wbr>タップで<wbr>配色。<wbr>色ごとの<wbr>一括変更も<wbr>思いのまま。</p>
         <div class="demo"><video src="feature_color.mp4" controls playsinline preload="metadata" poster="feature_color_poster.jpg"></video></div></div>
-      <div class="card"><span class="ico">🌏</span><h3 data-i18n="card3.h3">多言語フォント</h3><p data-i18n="card3.p">日本語・韓国語・中国語・英語に対応。推しの言語で応援できる。</p>
+      <div class="card"><span class="ico">🌏</span><h3 data-i18n="card3.h3">多言語フォント</h3><p data-i18n="card3.p">日本語・<wbr>韓国語・<wbr>中国語・<wbr>英語に<wbr>対応。<wbr>推しの<wbr>言語で<wbr>応援できる。</p>
         <div class="demo"><video src="feature_lang.mp4" controls playsinline preload="metadata" poster="feature_lang_poster.jpg"></video></div></div>
-      <div class="card"><span class="ico">🖼️</span><h3 data-i18n="card4.h3">画像＆スタンプ</h3><p data-i18n="card4.p">手持ち画像の取り込みも無料。取り込んだSVGは色を自由に着せ替え。ハートや手描きペンで自由にデコ。</p>
+      <div class="card"><span class="ico">🖼️</span><h3 data-i18n="card4.h3">画像＆スタンプ</h3><p data-i18n="card4.p">手持ち画像の<wbr>取り込みも<wbr>無料。<wbr>取り込んだ<wbr>SVGは<wbr>色を<wbr>自由に<wbr>着せ替え。<wbr>ハートや<wbr>手描きペンで<wbr>自由に<wbr>デコ。</p>
         <div class="demo"><video src="feature_image.mp4" controls playsinline preload="metadata" poster="feature_image_poster.jpg"></video></div></div>
-      <div class="card"><span class="ico">📐</span><h3 data-i18n="card5.h3">フォント追加</h3><p data-i18n="card5.p">お手持ちの TTF / OTF を読み込んで、好きな書体で作れる。</p>
+      <div class="card"><span class="ico">📐</span><h3 data-i18n="card5.h3">フォント追加</h3><p data-i18n="card5.p">お手持ちの TTF / OTF を<wbr>読み込んで、<wbr>好きな<wbr>書体で<wbr>作れる。</p>
         <div class="demo"><video src="feature_font.mp4" controls playsinline preload="metadata" poster="feature_font_poster.jpg"></video></div></div>
-      <div class="card"><span class="ico">👀</span><h3 data-i18n="card6.h3">3Dプレビュー</h3><p data-i18n="card6.p">刷る前に、持ち手付きの立体で仕上がりを確認。</p>
+      <div class="card"><span class="ico">👀</span><h3 data-i18n="card6.h3">3Dプレビュー</h3><p data-i18n="card6.p">刷る<wbr>前に、<wbr>持ち手付きの<wbr>立体で<wbr>仕上がりを<wbr>確認。</p>
         <div class="demo"><video src="feature_3d.mp4" controls playsinline preload="metadata" poster="feature_3d_poster.jpg"></video></div></div>
-      <div class="card"><span class="ico">📱</span><h3 data-i18n="card7.h3">タブレットでも広々</h3><p data-i18n="card7.p">スマホもタブレットも一級対応。大画面なら細かい調整までラク。</p>
+      <div class="card"><span class="ico">📱</span><h3 data-i18n="card7.h3">タブレットでも<wbr>広々</h3><p data-i18n="card7.p">スマホも<wbr>タブレットも<wbr>一級対応。<wbr>大画面なら<wbr>細かい<wbr>調整まで<wbr>ラク。</p>
         <div class="demo landscape"><video src="feature_tablet.mp4" controls playsinline preload="metadata" poster="feature_tablet_poster.jpg"></video></div></div>
     </div>
   </section>
 
   <section class="print">
     <div>
-      <h2 data-i18n="print.h2">「ちゃんと<em>実寸</em>で刷れる」に<br>こだわりました</h2>
+      <h2 data-i18n="print.h2">「ちゃんと<em><wbr>実寸</em>で<wbr>刷れる」に<br>こだわりました</h2>
       <ul>
-        <li data-i18n="print.li1">A3コンビニ印刷用データをそのまま出力</li>
-        <li data-i18n="print.li2">100均のジャンボうちわに合わせた実測ガイド表示</li>
-        <li data-i18n="print.li3">仕上がり線と安全エリアが見えるから、貼ってから後悔しない</li>
-        <li data-i18n="print.li4">編集は自動保存。作りかけが消えません</li>
+        <li data-i18n="print.li1">A3コンビニ印刷用データを<wbr>そのまま<wbr>出力</li>
+        <li data-i18n="print.li2">100均の<wbr>ジャンボうちわに<wbr>合わせた<wbr>実測ガイド表示</li>
+        <li data-i18n="print.li3">仕上がり線と<wbr>安全エリアが<wbr>見えるから、<wbr>貼ってから<wbr>後悔しない</li>
+        <li data-i18n="print.li4">編集は<wbr>自動保存。<wbr>作りかけが<wbr>消えません</li>
       </ul>
     </div>
     <div class="store-pair">
-      <div class="chip"><span>🏪</span><div><span data-i18n="print.chipName">セブン-イレブン</span><small data-i18n="print.chipSub">かんたんnetprint で A3 を実寸プリント</small></div></div>
-      <div class="chip"><span>🏪</span><div><span data-i18n="print.chipName2">ローソン・ファミマ</span><small data-i18n="print.chipSub2">PrintSmash で A3 を実寸プリント</small></div></div>
+      <div class="chip"><span>🏪</span><div><span data-i18n="print.chipName">セブン-イレブン</span><small data-i18n="print.chipSub">かんたんnetprint で A3 を<wbr>実寸プリント</small></div></div>
+      <div class="chip"><span>🏪</span><div><span data-i18n="print.chipName2">ローソン・<wbr>ファミマ</span><small data-i18n="print.chipSub2">PrintSmash で A3 を<wbr>実寸プリント</small></div></div>
     </div>
   </section>
 
   <section>
     <div class="notice" style="border-color:var(--pink);text-align:center">
-      <h3 data-i18n="pataclo.h3">🧵 姉妹アプリ「パタクロ！」のテスター募集中</h3>
-      <p style="font-size:14px;font-weight:500;color:var(--ink-soft);line-height:1.8;margin:0 0 16px" data-i18n="pataclo.p">推しぬいの服の型紙をつくれるアプリ「パタクロ！」を、白瀬ラボで開発中です。<br>iPhone・iPad・Android・Mac で、12月末までに型紙を1つ作って感想を送ってくださる方を募集しています。</p>
-      <a class="nav-help-btn" href="https://forms.gle/2NktwhDQ5Ro8vybn6" target="_blank" rel="noopener" data-i18n="pataclo.cta">テスターに応募する（Google フォーム）</a>
+      <h3 data-i18n="pataclo.h3">🧵 姉妹アプリ<wbr>「パタクロ！」の<wbr>テスター募集中</h3>
+      <p style="font-size:14px;font-weight:500;color:var(--ink-soft);line-height:1.8;margin:0 0 16px" data-i18n="pataclo.p">推しぬいの<wbr>服の<wbr>型紙を<wbr>つくれる<wbr>アプリ<wbr>「パタクロ！」を、<wbr>白瀬ラボで<wbr>開発中です。<br>iPhone・<wbr>iPad・<wbr>Android・<wbr>Mac で、<wbr>12月末までに<wbr>型紙を<wbr>1つ<wbr>作って<wbr>感想を<wbr>送ってくださる<wbr>方を<wbr>募集しています。</p>
+      <a class="nav-help-btn" href="https://forms.gle/2NktwhDQ5Ro8vybn6" target="_blank" rel="noopener" data-i18n="pataclo.cta">テスターに<wbr>応募する<wbr>（Google フォーム）</a>
     </div>
   </section>
 
   <section>
     <div class="notice">
-      <h3 data-i18n="notice1.h3">ご利用上の注意</h3>
+      <h3 data-i18n="notice1.h3">ご利用上の<wbr>注意</h3>
       <ul>
-        <li data-i18n="notice1.li1">公式画像・ロゴの無断使用は著作権・肖像権の侵害になり得ます。文字＋フリー素材中心の制作をおすすめします。</li>
-        <li data-i18n="notice1.li2">会場によっては写真付き・大型ボードの持ち込みが禁止されています。各会場のルールをご確認ください。</li>
-        <li data-i18n="notice1.li3">ジャンボうちわのサイズ（約28.5×29.5cm）が会場持ち込み上限の目安です。</li>
+        <li data-i18n="notice1.li1">公式画像・<wbr>ロゴの<wbr>無断使用は<wbr>著作権・<wbr>肖像権の<wbr>侵害に<wbr>なり得ます。<wbr>文字＋フリー素材中心の<wbr>制作を<wbr>おすすめします。</li>
+        <li data-i18n="notice1.li2">会場に<wbr>よっては<wbr>写真付き・<wbr>大型ボードの<wbr>持ち込みが<wbr>禁止されています。<wbr>各会場の<wbr>ルールを<wbr>ご確認ください。</li>
+        <li data-i18n="notice1.li3">ジャンボうちわの<wbr>サイズ<wbr>（約28.5×29.5cm）が<wbr>会場持ち込み上限の<wbr>目安です。</li>
       </ul>
     </div>
   </section>
 
   <section>
     <div class="notice">
-      <h3 data-i18n="notice2.h3">アプリのバージョン確認方法</h3>
+      <h3 data-i18n="notice2.h3">アプリの<wbr>バージョン確認方法</h3>
       <ul>
-        <li data-i18n="notice2.li1">使い方ガイドはアプリのバージョンごとに用意しています（このページのリンクは <b>ver:2.13.0</b> 向け）。</li>
-        <li data-i18n="notice2.li2">お使いのバージョンは、アプリのツールバー（縦画面では画面下）の「設定」→ 下の方の「情報」→「推しミテ！」の「<b>版 X.Y.Z（ビルド番号）</b>」で確認できます。</li>
-        <li data-i18n="notice2.li3">バージョンが古いときは、App Store / Google Play で最新版にアップデートしてからご利用ください。</li>
+        <li data-i18n="notice2.li1">使い方ガイドは<wbr>アプリの<wbr>バージョンごとに<wbr>用意しています<wbr>（この<wbr>ページの<wbr>リンクは <b>ver:2.13.0</b> 向け）。</li>
+        <li data-i18n="notice2.li2">お使いの<wbr>バージョンは、<wbr>アプリの<wbr>ツールバー<wbr>（縦画面では<wbr>画面下）の<wbr>「設定」<wbr>→ 下の<wbr>方の<wbr>「情報」<wbr>→<wbr>「推しミテ！」の<wbr>「<b>版 X.Y.Z<wbr>（ビルド番号）</b>」で<wbr>確認できます。</li>
+        <li data-i18n="notice2.li3">バージョンが<wbr>古いときは、<wbr>App Store / Google Play で<wbr>最新版に<wbr>アップデートしてから<wbr>ご利用ください。</li>
       </ul>
     </div>
   </section>
@@ -507,7 +510,7 @@
 <footer>
   <div class="wrap">
     <div class="foot">
-      <div class="lab">推しミテ！<small>運営：白瀬ラボ / ShiraseLab</small></div>
+      <div class="lab">推しミテ！<small><wbr>運営：白瀬ラボ / ShiraseLab</small></div>
       <nav>
         <a href="help-2.13.0.html" data-i18n="foot.help">使い方ガイド</a>
         <a href="/updates/">更新履歴</a>
@@ -516,14 +519,14 @@
         <a href="/stickers/">配信ステッカー</a>
         <a href="/fonts/">おすすめフォント</a>
         <a href="/schedules/">ライブ日程</a>
-        <a href="https://apps.apple.com/app/id6778378550" data-i18n="cta.dlAS">App Storeでダウンロード</a>
-        <a href="https://play.google.com/store/apps/details?id=com.shiraselab.uchiwa_tukool" data-i18n="cta.dlGP">Google Playでダウンロード</a>
+        <a href="https://apps.apple.com/app/id6778378550" data-i18n="cta.dlAS">App Storeで<wbr>ダウンロード</a>
+        <a href="https://play.google.com/store/apps/details?id=com.shiraselab.uchiwa_tukool" data-i18n="cta.dlGP">Google Playで<wbr>ダウンロード</a>
         <a href="https://github.com/shirase-lab/PrivacyPolicies/blob/main/UchiwaTuKool/PRIVACY_POLICY.md" data-i18n="foot.privacy">プライバシーポリシー</a>
         <a href="https://github.com/shirase-lab/PrivacyPolicies/blob/main/UchiwaTuKool/TERMS_OF_USE.md" data-i18n="foot.terms">利用規約</a>
-        <a href="mailto:uchiwa.tu.kool@gmail.com" data-i18n="foot.contact">お問い合わせ（uchiwa.tu.kool@gmail.com）</a>
+        <a href="mailto:uchiwa.tu.kool@gmail.com" data-i18n="foot.contact">お問い合わせ<wbr>（uchiwa.tu.kool@gmail.com）</a>
       </nav>
     </div>
-    <div class="copy" data-i18n="foot.copy">© 2026 ShiraseLab. 『推し見て』を、かなえるうちわを。</div>
+    <div class="copy" data-i18n="foot.copy">© 2026 ShiraseLab. 『推し見て』を、かなえる<wbr>うちわを。</div>
   </div>
 </footer>
 
