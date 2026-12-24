@@ -131,7 +131,9 @@
   .seal{--s:calc(var(--f) * .40);position:absolute;right:calc(var(--f) * -.144);top:calc(var(--f) * -.089);z-index:3;width:var(--s);white-space:nowrap;aspect-ratio:1/1;border-radius:50%;background:#E21240;color:#fff;border:4px solid #fff;box-shadow:0 6px 14px rgba(120,10,40,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:var(--display);line-height:1.15;transform:rotate(12deg)}
   .seal small{font-size:calc(var(--s) * .12)}
   .seal b{font-size:calc(var(--s) * .17);font-weight:400;letter-spacing:-.02em}
-  @media (max-width:760px){.campaign{border-radius:18px;gap:6px 10px}.campaign .tag{font-size:.82em}}
+  /* 表示中だけ、帯とうちわの間を広げる（シールが揺れて一番高く上がっても帯と10px以上あける）。期間外は付かない */
+  .camp-on .hero{padding-top:52px}
+  @media (max-width:760px){.campaign{border-radius:18px;gap:6px 10px}.campaign .tag{font-size:.82em}.camp-on .hero{padding-top:48px}}
 
   /* uchiwa */
   .stage{display:flex;justify-content:center;align-items:center}
@@ -347,6 +349,7 @@
   if(now < start || now >= end) return;
   var els = document.querySelectorAll('[data-campaign]');
   for(var i=0;i<els.length;i++) els[i].hidden = false;
+  document.documentElement.classList.add('camp-on');
 })();
 </script>
 
