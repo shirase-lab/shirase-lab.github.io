@@ -19,11 +19,14 @@
 <meta property="og:description" content="推しうちわ・ファンサうちわの文字をスマホで作れる無料アプリ。180種以上のテンプレートから名前を変えるだけ。コンビニでA3実寸プリント。サブスクなし。Android/iOSで配信中。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://oshimite.jp/">
-<meta property="og:image" content="https://oshimite.jp/oshimite-fan.png">
+<meta property="og:image" content="https://oshimite.jp/assets/screens/oshimite-app.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="無料のうちわ文字作成アプリ「推しミテ！」の文字編集と3Dプレビューの画面">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="うちわ文字作成アプリ「推しミテ！」無料テンプレート・コンビニ印刷">
 <meta name="twitter:description" content="推しうちわ・ファンサうちわの文字をスマホで作れる無料アプリ。180種以上のテンプレートから名前を変えるだけ。コンビニでA3実寸プリント。サブスクなし。">
-<meta name="twitter:image" content="https://oshimite.jp/oshimite-fan.png">
+<meta name="twitter:image" content="https://oshimite.jp/assets/screens/oshimite-app.png">
 <link rel="icon" href="oshimite-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -143,8 +146,7 @@
   .stage{display:flex;justify-content:center;align-items:center}
   .uchiwa{--f:clamp(240px,34vw,340px);position:relative;animation:bob 5s ease-in-out infinite}
   @keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-14px) rotate(3deg)}}
-  .fan{width:var(--f);aspect-ratio:1/1;
-       background:url('oshimite-fan.png') center/contain no-repeat;
+  .fan{display:block;width:var(--f);height:auto;aspect-ratio:1/1;object-fit:contain;
        filter:drop-shadow(0 16px 24px rgba(60,20,50,.32));
        position:relative;z-index:2}
   .handle{width:14px;height:80px;margin:-48px auto 0;border-radius:0 0 8px 8px;
@@ -339,7 +341,7 @@
     <div class="stage">
       <div class="uchiwa">
         <div class="seal" hidden data-campaign aria-hidden="true"><small data-i18n="camp.sealTop">12/31まで</small><b data-i18n="camp.sealMain"><wbr>広告なし！</b></div>
-        <div class="fan" role="img" aria-label="推しミテ！で作った応援うちわ" data-i18n-aria="hero.fanAlt"></div>
+        <img class="fan" src="oshimite-fan.png" width="900" height="900" alt="うちわ文字作成アプリ「推しミテ！」で作った応援うちわ" data-i18n-aria="hero.fanAlt">
         <div class="handle"></div>
       </div>
     </div>
