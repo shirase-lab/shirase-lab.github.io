@@ -46,6 +46,23 @@
   tbody th{font-weight:700;min-width:9.5em}
   tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
   tr.me{background:#FFF7FB}
+  /* スマホ幅では表を縦に積む（横にはみ出した「特徴」が隠れないように） */
+  @media (max-width:640px){
+    .tblwrap{overflow:visible}
+    table{min-width:0}
+    table,tbody,tr,tbody th,td{display:block}
+    thead{display:none}
+    tbody tr{padding:14px 16px;border-bottom:2px solid #ffd9e6}
+    tbody tr:last-child{border-bottom:0}
+    tr.me{border-radius:14px 14px 0 0}
+    td,tbody th{border:0;padding:0;min-width:0}
+    tbody th{color:var(--pink-deep);font-size:1.02rem;margin-bottom:4px}
+    td+td{margin-top:4px}
+    td::before{font-weight:700}
+    td:nth-of-type(1)::before{content:"料金: "}
+    td:nth-of-type(2)::before{content:"対応: "}
+    td:nth-of-type(3)::before{content:"特徴: "}
+  }
   .faq details{background:var(--white);border:2px solid #ffd9e6;border-radius:16px;padding:14px 18px;margin-bottom:12px}
   .faq summary{font-weight:700;cursor:pointer}
   .faq details p{margin:8px 0 0;color:var(--ink-soft);font-size:.95rem}
