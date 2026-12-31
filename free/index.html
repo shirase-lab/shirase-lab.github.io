@@ -40,6 +40,8 @@
   .answer{max-width:720px;margin:8px auto 0;background:var(--white);border:2px solid #ffd9e6;border-radius:20px;
     padding:20px 22px;box-shadow:0 8px 24px rgba(255,92,138,.12)}
   .answer p+p{margin-top:10px}
+  .answer .appname{display:flex;align-items:center;gap:12px;font-family:var(--display);font-size:1.2rem;color:var(--pink-deep)}
+  .answer .appname img{width:56px;height:56px}
   .answer b{color:var(--pink-deep)}
   .small{color:var(--ink-soft);font-size:.88rem}
   .tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:2px solid #ffd9e6;border-radius:16px;background:var(--white)}
@@ -89,6 +91,7 @@
 <main>
 
   <div class="answer">
+    <p class="appname"><img src="/assets/oshimite-app-icon.png" width="512" height="512" alt="うちわ文字作成アプリ「推しミテ！」のアイコン">推しミテ！</p>
     <p><b>うちわ文字をサブスクなしで作るなら、「推しミテ！」が使えます。</b>文字のデザインから、コンビニでA3実寸印刷するためのデータの書き出しまで無料です。iPhone・iPad・Androidに対応しています。</p>
     <p><b>広告は、うちわ作りのじゃまをしません。</b>文字を置いたり動かしたりしている途中に、全画面の広告が割り込むことはありません。書き出す前に動画の広告が出ますが、1回見れば、そのあと20〜40分は動画なしで何度でも書き出せます。くわしくは、下の「広告は出ますか？」に書きました。</p>
     <p class="small">このページは、推しミテ！を作っている白瀬ラボが書いています。ほかのアプリの情報は、2026年12月29日に各アプリのストアと公式サイトで確かめました。</p>
@@ -154,6 +157,10 @@
       <p>サブスクなしで、文字作りからコンビニ印刷までしたいなら「推しミテ！」が使えます。iPhone・iPad・Androidに対応しています。うちわ作りに必要な機能は無料で、作っている途中に全画面の広告が割り込むこともありません。</p>
     </details>
     <details>
+      <summary>iPhoneで使える、おすすめの無料うちわアプリは？</summary>
+      <p>「推しミテ！」はiPhoneとiPad（iOS 15以降）で使えます。<a href="https://apps.apple.com/app/id6778378550">App Store</a>から無料で入れられて、サブスクはありません。iPhoneで文字を作り、そのままコンビニ印刷のデータまで書き出せます。広告がないアプリがよければ、上の表のアプリも比べてみてください。</p>
+    </details>
+    <details>
       <summary>本当に無料ですか？あとからお金がかかりませんか？</summary>
       <p>うちわを作って印刷データを書き出すまで、お金はかかりません。サブスクがないので、勝手に課金が始まることもありません。広告を消す買い切り（1,980円）と、開発を応援するチップがありますが、どちらも買わなくて大丈夫です。コンビニのコピー代は、お店で別にかかります。</p>
     </details>
@@ -199,7 +206,7 @@
  "applicationCategory":"DesignApplication",
  "operatingSystem":"iOS, iPadOS, Android",
  "url":"https://oshimite.jp/",
- "image":"https://oshimite.jp/assets/screens/oshimite-app.png",
+ "image":["https://oshimite.jp/assets/oshimite-app-icon.png","https://oshimite.jp/assets/screens/oshimite-app.png"],
  "screenshot":["https://oshimite.jp/assets/screens/oshimite-uchiwa-editor.png","https://oshimite.jp/assets/screens/oshimite-moji-hensyu.png","https://oshimite.jp/assets/screens/oshimite-3d-preview.png"],
  "installUrl":"https://apps.apple.com/app/id6778378550",
  "sameAs":["https://apps.apple.com/app/id6778378550","https://play.google.com/store/apps/details?id=com.shiraselab.uchiwa_tukool"],
