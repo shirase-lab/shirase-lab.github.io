@@ -1,0 +1,69 @@
+{
+  "version": "2.14.0",
+  "date": "2026-12-31",
+  "title": "アップデート内容",
+  "highlights": [
+    "ぷくぷくに「触感」を追加しました。テカテカ・スポンジ・風船・クッション・もこもこ・メタル・ラメ・クリームから、絵のボタンで選べます（膨張や光の向きのつまみはなくなり、触感を選ぶだけになりました）",
+    "背景のぷくぷくに「ふくらむ柄」を追加しました。キルティング・ケーキ・ハート・くも・お花・チェックから選べます",
+    "背景パターンの模様も、1個ずつふくらませられるようになりました（「パターンにぷくぷくを追加」をオンにします）",
+    "切り文字うちわ用のカッティングデータ（SVG・DXF）を、買い切りを購入しなくても書き出せるようにしました（型紙PDFと同じく、広告の動画が入ることがあります）",
+    "3Dプレビューの会場で、周りのうちわが本物のうちわの形になりました",
+    "これまでに作ったぷくぷくのうちわは「スポンジ」の触感で開き、色が前よりはっきり出ます。背景パターンもいっしょに使っていたうちわは、模様もふくらみます",
+    "新しい触感や柄を使ったうちわは、2.13.0以前のアプリでは開けません。友だちに送るときは、相手のアプリもアップデートしてもらってください",
+    "各種不具合を修正しました（編集中に背景のぷくぷくや模様が消えることがある など）"
+  ],
+  "i18n": {
+    "en": {
+      "title": "What's New",
+      "highlights": [
+        "Puffy now has textures: tap a picture to choose Glossy, Sponge, Balloon, Cushion, Fluffy, Metallic, Glitter or Cream (the sliders for inflation and light direction are gone; just pick a texture)",
+        "Added \"Puffy patterns\" for the background: quilted, cake, hearts, clouds, flowers and checks",
+        "Background patterns can now puff up shape by shape (turn on \"Add puffy to pattern\")",
+        "Cut-letter cutting data (SVG / DXF) can now be exported without buying the ad removal (as with the stencil PDF, a video ad may play first)",
+        "In the 3D preview venue, the uchiwa around yours now have a real uchiwa shape",
+        "Puffy fans you made before open with the Sponge texture, and their colors look a little stronger. If they also use a background pattern, its shapes puff up too",
+        "Fans that use the new textures or patterns can't be opened in version 2.13.0 or earlier. If you send one to a friend, ask them to update too",
+        "Fixed various issues (such as the background puffy or pattern disappearing while editing)"
+      ]
+    },
+    "ko": {
+      "title": "업데이트 내용",
+      "highlights": [
+        "뽀글뽀글에 「질감」을 추가했어요. 반들반들・스펀지・풍선・쿠션・복슬복슬・메탈・글리터・크림을 그림 버튼으로 고를 수 있어요(부풀림이나 빛 방향 슬라이더는 없어지고, 질감만 고르면 돼요)",
+        "배경 뽀글뽀글에 「볼록한 무늬」를 추가했어요. 퀼팅・케이크・하트・구름・꽃・체크 중에서 고를 수 있어요",
+        "배경 패턴의 무늬도 하나씩 볼록하게 만들 수 있어요(「패턴에 뽀글뽀글 추가」를 켜세요)",
+        "커팅 문자 우치와용 커팅 데이터(SVG・DXF)를 광고 제거를 구매하지 않아도 내보낼 수 있어요(도안 PDF처럼 광고 영상이 나올 수 있어요)",
+        "3D 미리보기의 공연장에서 주변 응원 부채가 실제 부채 모양이 되었어요",
+        "지금까지 만든 뽀글뽀글 응원 부채는 「스펀지」 질감으로 열리고, 색이 전보다 또렷하게 나와요. 배경 패턴도 함께 쓴 응원 부채는 무늬도 볼록해져요",
+        "새 질감이나 무늬를 쓴 응원 부채는 2.13.0 이하 버전의 앱에서는 열 수 없어요. 친구에게 보낼 때는 상대방의 앱도 업데이트해 달라고 해 주세요",
+        "여러 버그를 수정했어요(편집 중에 배경의 뽀글뽀글이나 무늬가 사라지는 문제 등)"
+      ]
+    },
+    "zh": {
+      "title": "更新内容",
+      "highlights": [
+        "立体贴纸感新增「质感」，可用图片按钮选择亮光、海绵、气球、软垫、毛绒、金属、闪粉、奶油（膨胀、光线方向等滑块已取消，只要选质感即可）",
+        "背景立体贴纸感新增「立体图案」，可选绗缝、蛋糕、爱心、云朵、花朵、格子",
+        "背景图案也可以一个一个鼓起来了（打开「为图案加上立体贴纸感」）",
+        "切割文字应援扇用的切割数据（SVG・DXF），现在不购买「移除广告」也能导出（与纸型 PDF 一样，可能会播放视频广告）",
+        "3D 预览的会场中，周围的应援扇变成了真实的扇子形状",
+        "以前制作的立体贴纸感应援扇会以「海绵」质感打开，颜色比以前更鲜明。同时使用了背景图案的应援扇，图案也会鼓起来",
+        "使用了新质感或新图案的应援扇，无法在 2.13.0 及更早版本的 App 中打开。发送给朋友时，请对方也更新 App",
+        "修复了多处问题（编辑时背景的立体贴纸感或图案有时会消失等）"
+      ]
+    },
+    "zh_Hant": {
+      "title": "更新內容",
+      "highlights": [
+        "立體貼紙感新增「質感」，可用圖片按鈕選擇亮光、海綿、氣球、軟墊、毛絨、金屬、閃粉、奶油（膨脹、光線方向等滑桿已取消，只要選質感即可）",
+        "背景立體貼紙感新增「立體圖案」，可選絎縫、蛋糕、愛心、雲朵、花朵、格子",
+        "背景圖案也可以一個一個鼓起來了（開啟「為圖案加上立體貼紙感」）",
+        "切割文字應援扇用的切割資料（SVG・DXF），現在不購買「移除廣告」也能匯出（與紙型 PDF 一樣，可能會播放影片廣告）",
+        "3D 預覽的會場中，周圍的應援扇變成了真實的扇子形狀",
+        "以前製作的立體貼紙感應援扇會以「海綿」質感開啟，顏色比以前更鮮明。同時使用了背景圖案的應援扇，圖案也會鼓起來",
+        "使用了新質感或新圖案的應援扇，無法在 2.13.0 及更早版本的 App 中開啟。傳送給朋友時，請對方也更新 App",
+        "修正了多處問題（編輯時背景的立體貼紙感或圖案有時會消失等）"
+      ]
+    }
+  }
+}
