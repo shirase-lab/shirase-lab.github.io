@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2027-01-01",
   "note": "うちわつくーる 配信テンプレのマニフェスト。thumbUrl / fileUrl は index.json からの相対 URL。アプリは minAppVersion で非対応エントリを除外する。作者制作のみ・投稿機能なし。filters はアプリの絞り込みドロップダウン用（タグのレイヤー分け＝グループ/地域）＝各値の tags のいずれかを持つ item が該当。Web の SEO には影響しない。",
   "filters": [
     {
@@ -3386,6 +3386,342 @@
         "ありがとう",
         "感謝",
         "雪の結晶"
+      ]
+    },
+    {
+      "id": "tpl-fb76147ec5",
+      "title": "岩本照 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-fb76147ec5.png",
+      "fileUrl": "tpl-fb76147ec5.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "岩本照",
+        "ひかる",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "黄"
+      ]
+    },
+    {
+      "id": "tpl-fdc0c7237f",
+      "title": "深澤辰哉 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-fdc0c7237f.png",
+      "fileUrl": "tpl-fdc0c7237f.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "深澤辰哉",
+        "深沢辰哉",
+        "ふっか",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-e944f228f0",
+      "title": "ラウール ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-e944f228f0.png",
+      "fileUrl": "tpl-e944f228f0.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "ラウール",
+        "ラウ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "白"
+      ]
+    },
+    {
+      "id": "tpl-2b227df5e5",
+      "title": "渡辺翔太 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2b227df5e5.png",
+      "fileUrl": "tpl-2b227df5e5.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "渡辺翔太",
+        "しょっぴー",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "青"
+      ]
+    },
+    {
+      "id": "tpl-bd517ef417",
+      "title": "向井康二 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-bd517ef417.png",
+      "fileUrl": "tpl-bd517ef417.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "向井康二",
+        "こうじ",
+        "こじ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "オレンジ"
+      ]
+    },
+    {
+      "id": "tpl-2bb414df46",
+      "title": "阿部亮平 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2bb414df46.png",
+      "fileUrl": "tpl-2bb414df46.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "阿部亮平",
+        "あべちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "緑"
+      ]
+    },
+    {
+      "id": "tpl-2b2c2dd1ac",
+      "title": "目黒蓮 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2b2c2dd1ac.png",
+      "fileUrl": "tpl-2b2c2dd1ac.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "目黒蓮",
+        "めめ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "黒"
+      ]
+    },
+    {
+      "id": "tpl-3c98ff9084",
+      "title": "宮舘涼太 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-3c98ff9084.png",
+      "fileUrl": "tpl-3c98ff9084.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "宮舘涼太",
+        "宮館涼太",
+        "だて様",
+        "だて",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "赤"
+      ]
+    },
+    {
+      "id": "tpl-61446a7453",
+      "title": "佐久間大介 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-61446a7453.png",
+      "fileUrl": "tpl-61446a7453.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "佐久間大介",
+        "さっくん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "ピンク"
+      ]
+    },
+    {
+      "id": "tpl-1df754486d",
+      "title": "川島如恵留 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-1df754486d.png",
+      "fileUrl": "tpl-1df754486d.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "川島如恵留",
+        "のえる",
+        "ノエ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "白",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-aac0fd7479",
+      "title": "七五三掛龍也 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-aac0fd7479.png",
+      "fileUrl": "tpl-aac0fd7479.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "七五三掛龍也",
+        "しめ",
+        "りゅうや",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "ピンク",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-b1894f94f5",
+      "title": "吉澤閑也 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b1894f94f5.png",
+      "fileUrl": "tpl-b1894f94f5.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "吉澤閑也",
+        "しずや",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "黄",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-3273a67f9e",
+      "title": "中村海人 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-3273a67f9e.png",
+      "fileUrl": "tpl-3273a67f9e.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "中村海人",
+        "ウミ",
+        "うみ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "緑",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-ab7f3ac7e1",
+      "title": "宮近海斗 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-ab7f3ac7e1.png",
+      "fileUrl": "tpl-ab7f3ac7e1.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "宮近海斗",
+        "ちゃか",
+        "チャカ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "赤",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-d386b09a16",
+      "title": "松倉海斗 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-d386b09a16.png",
+      "fileUrl": "tpl-d386b09a16.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "松倉海斗",
+        "マチュ",
+        "まつく",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "オレンジ",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-793be2c740",
+      "title": "松田元太 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-793be2c740.png",
+      "fileUrl": "tpl-793be2c740.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "松田元太",
+        "げんた",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "青",
+        "紫"
       ]
     }
   ]
