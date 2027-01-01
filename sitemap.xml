@@ -2299,6 +2299,30 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://oshimite.jp/templates/t/tpl-a812a8ff99.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://oshimite.jp/templates/t/tpl-ea3c9e2029.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://oshimite.jp/templates/t/tpl-922dc1c983.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://oshimite.jp/templates/t/tpl-2adb67a849.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://oshimite.jp/templates/tag/%E3%81%8A%E3%81%AD%E3%81%A0%E3%82%8A.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -3349,6 +3373,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://oshimite.jp/templates/tag/%E9%BB%92.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://oshimite.jp/templates/tag/%E8%B5%A4.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -3710,6 +3740,42 @@
   </url>
   <url>
     <loc>https://oshimite.jp/templates/tag/%E3%83%AD%E3%83%BC%E3%82%B8%E3%83%BC.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://oshimite.jp/templates/tag/%E6%9D%B1%E5%B1%B1%E7%B4%80%E4%B9%8B.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://oshimite.jp/templates/tag/%E3%83%92%E3%82%AC%E3%82%B7.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://oshimite.jp/templates/tag/%E3%81%B2%E3%81%8C%E3%81%97%E3%82%84%E3%81%BE%E3%81%AE%E3%82%8A%E3%82%86%E3%81%8D.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://oshimite.jp/templates/tag/%E3%81%B2%E3%81%8C%E3%81%97%E3%82%84%E3%81%BE.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://oshimite.jp/templates/tag/%E3%81%B2%E3%81%8C%E3%81%97.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://oshimite.jp/templates/tag/%E5%B0%91%E5%B9%B4%E9%9A%8A.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>

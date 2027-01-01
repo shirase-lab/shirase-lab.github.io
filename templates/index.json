@@ -138,6 +138,20 @@
           "section": "STARTO"
         },
         {
+          "name": "東山紀之",
+          "tags": [
+            "東山紀之",
+            "ヒガシ"
+          ],
+          "nameI18n": {
+            "en": "Noriyuki Higashiyama",
+            "ko": "히가시야마 노리유키",
+            "zh": "东山纪之",
+            "zh_Hant": "東山紀之"
+          },
+          "section": "STARTO"
+        },
+        {
           "name": "King & Prince",
           "tags": [
             "King & Prince",
@@ -8155,6 +8169,96 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-a812a8ff99",
+      "title": "ヒガシ（東山紀之） お名前うちわ",
+      "thumbUrl": "thumb/tpl-a812a8ff99.webp",
+      "fileUrl": "tpl-a812a8ff99.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "東山紀之",
+        "ヒガシ",
+        "ひがしやまのりゆき",
+        "ひがしやま",
+        "ひがし",
+        "少年隊",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "黒"
+      ]
+    },
+    {
+      "id": "tpl-ea3c9e2029",
+      "title": "ヒガシ（東山紀之） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-ea3c9e2029.webp",
+      "fileUrl": "tpl-ea3c9e2029.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "東山紀之",
+        "ヒガシ",
+        "ひがしやまのりゆき",
+        "ひがしやま",
+        "ひがし",
+        "少年隊",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "黒"
+      ]
+    },
+    {
+      "id": "tpl-922dc1c983",
+      "title": "東山紀之 お名前うちわ",
+      "thumbUrl": "thumb/tpl-922dc1c983.webp",
+      "fileUrl": "tpl-922dc1c983.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "東山紀之",
+        "ヒガシ",
+        "ひがしやまのりゆき",
+        "ひがしやま",
+        "ひがし",
+        "少年隊",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "黒"
+      ]
+    },
+    {
+      "id": "tpl-2adb67a849",
+      "title": "東山紀之 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2adb67a849.webp",
+      "fileUrl": "tpl-2adb67a849.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "東山紀之",
+        "ヒガシ",
+        "ひがしやまのりゆき",
+        "ひがしやま",
+        "ひがし",
+        "少年隊",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "黒"
       ]
     }
   ]
