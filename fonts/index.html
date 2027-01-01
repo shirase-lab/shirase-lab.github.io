@@ -1,43 +1,113 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta name="apple-itunes-app" content="app-id=6778378550, pt=129012443, ct=web">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>うちわ向けおすすめフォント | 推しミテ！</title>
-<meta name="description" content="応援うちわ文字におすすめの無料フォント（日本語・英語・中国語・韓国語）。遠くから見やすい高視認フォントを中心に、全て商用利用OK。推しミテ！のフォント管理でも表示。">
+<title>うちわ向けおすすめフォント37種｜推しの名前で試せる | 推しミテ！</title>
+<meta name="apple-itunes-app" content="app-id=6778378550, pt=129012443, ct=web">
 <link rel="canonical" href="https://oshimite.jp/fonts/">
+<meta property="og:title" content="うちわ向けおすすめフォント37種｜推しの名前で試せる">
+<meta property="og:description" content="推しの名前を入れて、うちわの形で見比べられます。名前の漢字が無いフォントも分かります。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://oshimite.jp/fonts/">
+<meta property="og:image" content="https://oshimite.jp/assets/screens/oshimite-app.png">
+<meta name="description" content="推しの名前やファンサの言葉を入れると、うちわ向けフォントの見え方をその場で比べられます。名前の漢字が無いフォントも分かります。日本語・英語・韓国語・中国語の37種と、フチなし・1重・2重の比較。">
 <link rel="icon" href="/oshimite-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap" rel="stylesheet">
+<script>if(window.FontFace&&window.IntersectionObserver)document.documentElement.classList.add('js')</script>
 <style>
-  :root{--pink:#ff5c8a;--pink-deep:#e6357a;--ink:#3c1a32;--ink-soft:#8a6b7d;--bg:#fff2f6;--bg2:#ffe4ee}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:"M PLUS Rounded 1c",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  :root{--pink:#ff5c8a;--pink-deep:#e6357a;--ink:#3c1a32;--ink-soft:#8a6b7d;--bg:#fff2f6;--bg2:#ffe4ee;color-scheme:light}
+  *{box-sizing:border-box;min-width:0}
+  [hidden]{display:none!important}
+  body{margin:0;font-family:"M PLUS Rounded 1c",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;line-break:strict}
   .wrap{max-width:1080px;margin:0 auto;padding:20px 16px 60px}
   a{color:inherit}
   header.top a.home{font-weight:700;font-size:14px;color:var(--ink-soft);text-decoration:none}
-  h1{font-size:clamp(22px,4vw,30px);margin:10px 0 6px}
-  .lead{color:var(--ink-soft);font-weight:500;margin:0 0 8px}
-  .note{font-size:12px;color:var(--ink-soft);background:var(--bg2);border-radius:12px;padding:10px 14px;margin:14px 0 24px}
-  .grp{margin:0 0 34px}
-  .grp h2{font-size:18px;margin:0 0 12px;border-left:6px solid var(--pink);padding-left:10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-  .grp h2 .smp{font-size:12px;color:var(--ink-soft);font-weight:500}
-  .fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  h1{font-size:clamp(22px,4vw,30px);margin:10px 0 6px;line-height:1.35}
+  .lead{color:var(--ink-soft);font-weight:500;margin:0 0 14px}
+  button,textarea{font:inherit;color:inherit}
+  :focus-visible{outline:3px solid var(--pink-deep);outline-offset:2px}
+
+  .tester{scroll-margin-top:170px;background:#fff;border:2px solid var(--bg2);border-radius:22px;padding:14px 12px;box-shadow:0 8px 22px rgba(255,92,138,.12)}
+  .hero{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:720px;margin:0 auto}
+  .hero label{position:relative;display:block;text-align:center;border-radius:16px;padding:8px 4px 6px;cursor:pointer;border:3px solid transparent}
+  .hero label:has(:checked){border-color:var(--pink);background:var(--bg)}
+  .hero input,.pill input,.sw input{position:absolute;opacity:0;width:1px;height:1px}
+  .hero label:has(:focus-visible),.pill:has(:focus-visible) span{outline:3px solid var(--pink-deep);outline-offset:2px}
+  .hero b{font-size:14px}
+  .uc{display:block;width:100%;aspect-ratio:1/1.12}
+  .uc svg,.pv svg{display:block;width:100%;height:100%;overflow:hidden}
+  .hname{text-align:center;font-size:14px;font-weight:700;margin:4px 0 8px}
+  .ctl{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:center}
+  .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .lb{font-size:13px;color:var(--ink-soft);font-weight:700}
+  .pill{position:relative;cursor:pointer}
+  .pill span{display:block;padding:9px 18px;border-radius:999px;border:2px solid var(--bg2);font-weight:700;font-size:14px;background:#fff}
+  .pill :checked+span{background:var(--pink-deep);border-color:var(--pink-deep);color:#fff}
+  .sw{display:flex;flex-wrap:wrap}
+  .sw label{position:relative;padding:9px 5px;cursor:pointer}
+  .sw i{display:block;width:26px;height:26px;border-radius:50%;border:2px solid #d9c3cf}
+  .sw :checked+i{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--pink-deep)}
+  .sw :focus-visible+i{outline:3px solid var(--ink);outline-offset:6px}
+
+  .bar{position:sticky;top:0;z-index:5;margin:0 -16px;padding:10px 16px 6px;background:var(--bg);border-bottom:2px solid var(--bg2)}
+  .inp{position:relative}
+  .inp textarea{display:block;width:100%;height:52px;resize:none;border:3px solid var(--pink);border-radius:16px;background:#fff;padding:9px 48px 9px 14px;font-size:18px;font-weight:700;line-height:1.5;overflow:hidden}
+  .inp textarea:focus{outline:0;border-color:var(--pink-deep)}
+  .inp textarea::placeholder{color:#b194a4;font-weight:500}
+  #clr{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;background:none;font-size:24px;line-height:1;color:var(--ink-soft);cursor:pointer}
+  .quick{display:flex;gap:6px;overflow-x:auto;margin:0 -16px;padding:8px 16px 12px;scrollbar-width:none}
+  .quick button{flex:none;border:2px solid #ffc9dd;background:#fff;color:var(--pink-deep);font-weight:700;font-size:14px;border-radius:999px;padding:7px 14px;cursor:pointer}
+  .sum{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px;font-size:13px;font-weight:700}
+  .sum p{margin:0;padding:4px 0;flex:1 1 220px}
+  .only{display:flex;align-items:center;gap:8px;min-height:36px;cursor:pointer}
+  .only input{width:22px;height:22px;accent-color:var(--pink-deep);margin:0}
+  .priv{font-size:13px;color:var(--ink-soft);margin:12px 0 26px}
+
+  .grp{margin:0 0 34px;scroll-margin-top:170px}
+  .grp h2,.cta h2{font-size:18px;margin:0 0 12px;border-left:6px solid var(--pink);padding-left:10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .grp h2 .smp{font-size:13px;color:var(--ink-soft);font-weight:500}
+  .none{margin:0;font-size:14px;color:var(--ink-soft)}
+  .fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  @media(min-width:760px){.fgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.bar,.quick{margin-inline:0;padding-inline:0}}
   .fcard{background:#fff;border:2px solid var(--bg2);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 22px rgba(255,92,138,.12)}
-  .pv{background:#f8eef3;min-height:96px;display:flex;align-items:center;justify-content:center;padding:14px}
-  .pv img{max-width:100%;max-height:72px;width:auto;height:auto;display:block}
-  .pv.noimg{flex-direction:column;gap:4px;color:var(--ink)}
-  .pv.noimg span{font-size:22px;font-weight:800}
-  .pv.noimg small{font-size:11px;color:var(--ink-soft)}
-  .fbody{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
-  .fbody h3{margin:0;font-size:15px}
-  .tags{display:flex;flex-wrap:wrap;gap:6px}
-  .cat{font-size:11px;font-weight:700;background:var(--bg2);color:var(--pink-deep);border-radius:999px;padding:3px 9px}
-  .lic{font-size:11px;color:var(--ink-soft);align-self:center}
-  .get{margin-top:auto;text-align:center;text-decoration:none;font-weight:800;font-size:14px;color:#fff;background:linear-gradient(135deg,var(--pink),var(--pink-deep));border-radius:12px;padding:10px}
+  .pv{aspect-ratio:1/1.12;margin:8px 8px 0;display:grid;place-items:center;position:relative}
+  .pv svg{position:absolute;inset:0}
+  .pv img{position:relative;max-width:78%;max-height:72px;width:auto;height:auto;display:block;margin-bottom:18%}
+  .js .pv img:not(.on){display:none}
+  .pv.k img{filter:brightness(0) invert(1)}
+  .pv.dim img{opacity:.3}
+  .pv .noimg{position:relative;font-size:13px;color:var(--ink-soft);margin-bottom:18%}
+  .pv.k .noimg{color:#fff}
+  .load{position:relative;margin-bottom:18%;border:0;border-radius:12px;background:var(--bg2);color:var(--pink-deep);font-weight:800;font-size:13px;line-height:1.4;padding:10px 12px;cursor:pointer}
+  .load:disabled{opacity:.6}
+  .fbody{padding:8px 12px 12px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .fbody h3{text-wrap:balance;margin:0;font-size:15px;line-height:1.4}
+  .ms{margin:0;font-size:13px;font-weight:700;line-height:1.5;color:#b3173f;background:#ffeef2;border-radius:10px;padding:6px 9px}
+  h1,h2,.lead,.ms,summary,.cta li{word-break:auto-phrase}
+  .fbody h3{word-break:keep-all;overflow-wrap:anywhere}
+  .nb{white-space:nowrap}
+  .ms.off{color:var(--ink-soft);background:#f8f1f4;font-weight:500}
+  .tags{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+  .cat{font-size:12px;font-weight:700;background:var(--bg2);color:#c01f62;border-radius:999px;padding:2px 9px}
+  .lic{font-size:12px;color:#765767;line-height:1.45}
+  .acts{margin-top:auto;display:grid;gap:7px}
+  .get,.cmp{display:block;width:100%;text-align:center;text-decoration:none;font-weight:800;font-size:14px;border-radius:12px;padding:10px 6px;cursor:pointer}
+  .get{color:#fff;background:linear-gradient(135deg,var(--pink),var(--pink-deep))}
+  .cmp{border:2px solid #ffc9dd;background:#fff;color:var(--pink-deep);padding:8px 4px}
+
+  .cta{background:#fff;border:2px solid #ffc9dd;border-radius:22px;padding:20px 18px;margin:0 0 34px}
+  .cta ol{margin:0 0 16px;padding-left:1.4em}
+  .cta li{margin-bottom:6px}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .badges img{display:block;height:54px;width:auto}
+  .faq details{background:#fff;border:2px solid var(--bg2);border-radius:16px;padding:4px 16px;margin-bottom:10px}
+  .faq summary{font-weight:700;cursor:pointer;padding:10px 0}
+  .faq details p{margin:0 0 12px;font-size:15px}
+  .note{font-size:13px;color:var(--ink-soft);background:var(--bg2);border-radius:12px;padding:10px 14px;margin:14px 0 24px}
   footer{margin-top:30px;font-size:12px;color:var(--ink-soft)}
-  .video{max-width:480px;margin:0 auto 30px;border-radius:20px;overflow:hidden;
+  .video{max-width:480px;margin:0 auto 34px;border-radius:20px;overflow:hidden;
     border:2px solid var(--bg2);box-shadow:0 10px 28px rgba(255,92,138,.18);background:#111}
   .video div{position:relative;width:100%;padding-top:100%}
   .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -47,8 +117,357 @@
 <div class="wrap">
   <header class="top"><a class="home" href="/">← 推しミテ！トップ</a></header>
   <h1>うちわ向けおすすめフォント</h1>
-  <p class="lead">応援うちわは「遠くから見やすい」が命。太くて視認性の高いフォントを中心に集めました。</p>
-  <div class="note">すべて<strong>無料・商用利用OK</strong>のフォントです（各配布元の利用規約に従ってください）。見本は「推しミテ！／OSHIMITE!／오시미테!／应援!」で表示。ダウンロードしたフォントは<strong>推しミテ！アプリの「フォント管理 → フォントを追加」</strong>から取り込めます。</div>
+  <p class="lead">推しの名前を入れると、うちわの形で見比べられます。名前の漢字が無いフォントも分かります。</p>
+
+  <div class="bar" id="bar">
+    <div class="inp"><textarea id="t" rows="1" maxlength="24" placeholder="推しの名前・ファンサの言葉" aria-label="試したい文字" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea><button type="button" id="clr" aria-label="文字を消す" hidden>×</button></div>
+    <div class="sum"><p id="sum" aria-live="polite">改行すると2行になります。</p><label class="only" id="onlyw" hidden><input type="checkbox" id="only"><span>全部の字があるフォントだけ</span></label></div>
+  </div>
+  <div class="quick" id="quick"></div>
+
+  <div class="tester" id="tester">
+    <div class="hero" role="radiogroup" aria-label="フチ">
+      <label><input type="radio" name="edge" value="0"><span class="uc"></span><b>フチなし</b></label>
+      <label><input type="radio" name="edge" value="1"><span class="uc"></span><b>1重</b></label>
+      <label><input type="radio" name="edge" value="2" checked><span class="uc"></span><b>2重</b></label>
+    </div>
+    <p class="hname" id="hname"></p>
+    <div class="ctl">
+      <div class="row" role="radiogroup" aria-label="うちわの地の色"><span class="lb">地の色</span>
+        <label class="pill"><input type="radio" name="bg" value="k" checked><span>黒</span></label>
+        <label class="pill"><input type="radio" name="bg" value="y"><span>黄色</span></label></div>
+      <div class="row" role="radiogroup" aria-label="文字の色"><span class="lb">文字の色</span><span class="sw" id="sw"></span></div>
+    </div>
+  </div>
+
+  <p class="priv">入れた文字は、お使いのスマホやパソコンの中だけで使います。送信も保存もしません。</p>
+
+  <section class="grp" id="ja" data-s="推し&#10;ミテ！">
+    <h2>日本語<span class="smp">20種</span></h2>
+    <p class="none" hidden></p>
+    <div class="fgrid"><div class="fcard" data-f="genei_kiwami_go" data-tap="1.3">
+      <div class="pv"><img src="preview/genei_kiwami_go.png" alt="源暎きわみゴシックで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>源暎きわみ<wbr>ゴシック</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://okoneya.jp/font/" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="genei_mgothic" data-tap="2.6">
+      <div class="pv"><img src="preview/genei_mgothic.png" alt="源暎エムゴで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>源暎エムゴ</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://okoneya.jp/font/" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="genei_pople" data-tap="1.5">
+      <div class="pv"><img src="preview/genei_pople.png" alt="源暎ぽっぷるで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>源暎ぽっぷる</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">ポップ</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://okoneya.jp/font/" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="reggae_one">
+      <div class="pv"><img src="preview/reggae_one.png" alt="Reggae Oneで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Reggae One</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Reggae+One" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="rocknroll_one">
+      <div class="pv"><img src="preview/rocknroll_one.png" alt="RocknRoll Oneで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>RocknRoll One</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/RocknRoll+One" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="rampart_one">
+      <div class="pv"><img src="preview/rampart_one.png" alt="Rampart Oneで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Rampart One</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">立体・変わり種</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Rampart+One" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="nicomoji_plus">
+      <div class="pv"><img src="preview/nicomoji_plus.png" alt="ニコモジ＋で「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>ニコモジ＋</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認・丸文字</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://nicofont.pupu.jp/nicomoji-plus.html" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="corporate_logo_rounded">
+      <div class="pv"><img src="preview/corporate_logo_rounded.png" alt="コーポレート・ロゴ（ラウンド）で「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>コーポレート・ロゴ<wbr>（ラウンド）</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認・丸ゴ</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://logotype.jp/font-corpmaru-old-v2.html" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="851_makapop">
+      <div class="pv"><img src="preview/851_makapop.png" alt="851マカポップで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>851マカポップ</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">手書きポップ</span><span class="lic">無料・商用OK（作者の規約）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://pm85122.onamae.jp/851mkpop.html" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="gochikakutto_851">
+      <div class="pv"><img src="preview/gochikakutto_851.png" alt="851ゴチカクットで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>851ゴチカクット</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認</span><span class="lic">無料・商用OK（作者の規約）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://pm85122.onamae.jp/851Gkktt.html" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="lanobe_pop_v2">
+      <div class="pv"><img src="preview/lanobe_pop_v2.png" alt="ラノベPOP V2で「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>ラノベPOP V2</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">ポップ</span><span class="lic">無料・商用OK（M+ ライセンス）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://booth.pm/ja/items/2328262" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="biz_udgothic">
+      <div class="pv"><img src="preview/biz_udgothic.png" alt="BIZ UDゴシックで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>BIZ UDゴシック</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/BIZ+UDGothic" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="mochiy_pop">
+      <div class="pv"><img src="preview/mochiy_pop.png" alt="モッチーポップで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>モッチーポップ</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">ポップ</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fontdasu.com/1750" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="check_and_ufo">
+      <div class="pv"><img src="preview/check_and_ufo.png" alt="チェックアンドU-Foフォントで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>チェックアンド<wbr>U-Foフォント</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">ポップ</span><span class="lic">無料・商用OK（ロゴの商標登録は不可）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://yokutobanaitori.web.fc2.com/quizfont.html" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="otoma_kanji_v2">
+      <div class="pv"><img src="preview/otoma_kanji_v2.png" alt="オとマの漢字V2で「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>オとマの<wbr>漢字V2</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">ポップ</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://booth.pm/ja/items/7769691" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="tanugo_kaku" data-tap="1.0">
+      <div class="pv"><img src="preview/tanugo_kaku.png" alt="たぬゴ角で「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>たぬゴ角</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">手書きポップ</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://tanukifont.com/tanugo/" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="jiyucho">
+      <div class="pv"><img src="preview/jiyucho.png" alt="じゆうちょうフォントで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>じゆうちょう<wbr>フォント</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">手書き</span><span class="lic">無料・商用OK（ロゴの商標登録は不可）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://yokutobanaitori.web.fc2.com/tegakifont.html" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="tanuki_permanent_marker" data-tap="4.3">
+      <div class="pv"><img src="preview/tanuki_permanent_marker.png" alt="たぬき油性マジックで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>たぬき<wbr>油性マジック</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">手書き</span><span class="lic">無料・商用OK（作者の規約）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://tanukifont.com/tanuki-permanent-marker/" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard">
+      <div class="pv"><img src="preview/riipop_kaku.png" alt="りいポップ角で「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>りいポップ角</h3>
+        <p class="ms" hidden></p><p class="ms off">ここでは名前を試せません。</p>
+        <div class="tags"><span class="cat">ポップ</span><span class="lic">商用OK・再配布と改変は不可</span></div>
+        <div class="acts"><a class="get" href="https://aoirii.babyblue.jp/font/riipopkk/" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard">
+      <div class="pv"><img src="preview/makimaru_hand.png" alt="マキ丸ハンドで「推しミテ！」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>マキ丸ハンド</h3>
+        <p class="ms" hidden></p><p class="ms off">ここでは名前を試せません。</p>
+        <div class="tags"><span class="cat">手書き</span><span class="lic">決まりは配布元で確認</span></div>
+        <div class="acts"><a class="get" href="https://www.ac-font.com/" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div></div>
+  </section>
+<section class="grp" id="en" data-s="OSHI&#10;MITE!">
+    <h2>英語<span class="smp">7種</span></h2>
+    <p class="none" hidden></p>
+    <div class="fgrid"><div class="fcard" data-f="bungee">
+      <div class="pv"><img src="preview/bungee.png" alt="Bungeeで「OSHIMITE!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Bungee</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Bungee" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="titan_one">
+      <div class="pv"><img src="preview/titan_one.png" alt="Titan Oneで「OSHIMITE!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Titan One</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Titan+One" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="lilita_one">
+      <div class="pv"><img src="preview/lilita_one.png" alt="Lilita Oneで「OSHIMITE!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Lilita One</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Lilita+One" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="bebas_neue">
+      <div class="pv"><img src="preview/bebas_neue.png" alt="Bebas Neueで「OSHIMITE!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Bebas Neue</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Bebas+Neue" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="bangers">
+      <div class="pv"><img src="preview/bangers.png" alt="Bangersで「OSHIMITE!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Bangers</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">コミック</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Bangers" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="creepster">
+      <div class="pv"><img src="preview/creepster.png" alt="Creepsterで「OSHIMITE!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Creepster</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">怖い系・変わり種</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Creepster" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="nosifer">
+      <div class="pv"><img src="preview/nosifer.png" alt="Nosiferで「OSHIMITE!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Nosifer</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">血だれ・変わり種</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Nosifer" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div></div>
+  </section>
+<section class="grp" id="ko" data-s="오시&#10;미테!">
+    <h2>韓国語<span class="smp">8種</span></h2>
+    <p class="none" hidden></p>
+    <div class="fgrid"><div class="fcard" data-f="do_hyeon">
+      <div class="pv"><img src="preview/do_hyeon.png" alt="Do Hyeonで「오시미테!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Do Hyeon</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Do+Hyeon" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="bagel_fat_one">
+      <div class="pv"><img src="preview/bagel_fat_one.png" alt="Bagel Fat Oneで「오시미테!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Bagel Fat One</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Bagel+Fat+One" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="gugi">
+      <div class="pv"><img src="preview/gugi.png" alt="Gugiで「오시미테!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Gugi</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">変わり種</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Gugi" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="kcc_ganpan" data-tap="1.8">
+      <div class="pv"><img src="preview/kcc_ganpan.png" alt="KCC Ganpanで「오시미테!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>KCC Ganpan</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認・看板</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13333397&amp;menuNo=200023" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="bm_kiranghaerang" data-tap="0.5">
+      <div class="pv"><img src="preview/bm_kiranghaerang.png" alt="BM Kiranghaerangで「오시미테!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>BM Kiranghaerang</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">手書きポップ</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://www.woowahan.com/fonts" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="single_day">
+      <div class="pv"><img src="preview/single_day.png" alt="Single Dayで「오시미테!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Single Day</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">手書き</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Single+Day" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard">
+      <div class="pv"><span class="noimg">見本は配布元で</span></div>
+      <div class="fbody">
+        <h3>Nelna Lizzy</h3>
+        <p class="ms" hidden></p><p class="ms off">ここでは名前を試せません。</p>
+        <div class="tags"><span class="cat">手書き</span><span class="lic">無料・再配布と改変は不可</span></div>
+        <div class="acts"><a class="get" href="https://nelna.shop/shop_view/?idx=835" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard">
+      <div class="pv"><span class="noimg">見本は配布元で</span></div>
+      <div class="fbody">
+        <h3>Andong Katuri</h3>
+        <p class="ms" hidden></p><p class="ms off">ここでは名前を試せません。</p>
+        <div class="tags"><span class="cat">手書き・キャラ</span><span class="lic">無料（配布元に記載）</span></div>
+        <div class="acts"><a class="get" href="https://www.andong.go.kr/portal/contents.do?mId=0301030500" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div></div>
+  </section>
+<section class="grp" id="zh" data-s="应援!">
+    <h2>中国語<span class="smp">2種</span></h2>
+    <p class="none" hidden></p>
+    <div class="fgrid"><div class="fcard" data-f="zcool_qingke_huangyou">
+      <div class="pv"><img src="preview/zcool_qingke_huangyou.png" alt="ZCOOL QingKe HuangYouで「应援!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>ZCOOL QingKe HuangYou</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">高視認</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div><div class="fcard" data-f="ma_shan_zheng">
+      <div class="pv"><img src="preview/ma_shan_zheng.png" alt="Ma Shan Zhengで「应援!」" loading="lazy"></div>
+      <div class="fbody">
+        <h3>Ma Shan Zheng</h3>
+        <p class="ms" hidden></p>
+        <div class="tags"><span class="cat">毛筆・変わり種</span><span class="lic">無料・商用OK（SIL OFL 1.1）</span></div>
+        <div class="acts"><button type="button" class="cmp">フチを比べる</button><a class="get" href="https://fonts.google.com/specimen/Ma+Shan+Zheng" target="_blank" rel="noopener">入手する ↗</a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="cta">
+    <h2>気に入ったフォントで、うちわを作る</h2>
+    <ol>
+      <li>推しミテ！で文字を選び、<b>「フォント」→「フォント設定」</b>を開く</li>
+      <li><b>「おすすめフォント」</b>で<b>「インストール」</b>を押す</li>
+      <li>「入手する」と出るフォントは、配布元でダウンロードして<b>「フォントを追加」</b>から入れる</li>
+    </ol>
+    <div class="badges"><a href="https://apps.apple.com/app/id6778378550"><img src="/assets/badges/appstore-ja.svg" alt="App Storeでダウンロード" width="147" height="54" loading="lazy"></a><a href="https://play.google.com/store/apps/details?id=com.shiraselab.uchiwa_tukool"><img src="/assets/badges/googleplay-ja.svg" alt="Google Playでダウンロード" width="182" height="54" loading="lazy"></a></div>
+  </section>
 
   <!-- 解説動画（長尺・1:1）。差し替えるときは下の iframe と </body> 直前の VideoObject JSON-LD をセットで直す。 -->
   <div class="video">
@@ -57,282 +476,13 @@
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
       referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
   </div>
-  <section class="grp">
-    <h2>日本語<span class="smp">見本: 推しミテ！</span></h2>
-    <div class="fgrid"><div class="fcard">
-      <div class="pv"><img src="preview/genei_kiwami_go.png" alt="源暎きわみゴシックで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>源暎きわみゴシック</h3>
-        <div class="tags"><span class="cat">高視認</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://okoneya.jp/font/" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/genei_mgothic.png" alt="源暎エムゴで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>源暎エムゴ</h3>
-        <div class="tags"><span class="cat">高視認</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://okoneya.jp/font/" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/genei_pople.png" alt="源暎ぽっぷるで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>源暎ぽっぷる</h3>
-        <div class="tags"><span class="cat">ポップ</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://okoneya.jp/font/" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/reggae_one.png" alt="Reggae Oneで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Reggae One</h3>
-        <div class="tags"><span class="cat">高視認</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Reggae+One" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/rocknroll_one.png" alt="RocknRoll Oneで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>RocknRoll One</h3>
-        <div class="tags"><span class="cat">高視認</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/RocknRoll+One" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/rampart_one.png" alt="Rampart Oneで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Rampart One</h3>
-        <div class="tags"><span class="cat">立体・変わり種</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Rampart+One" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/nicomoji_plus.png" alt="ニコモジ＋で「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>ニコモジ＋</h3>
-        <div class="tags"><span class="cat">高視認・丸文字</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://nicofont.pupu.jp/nicomoji-plus.html" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/corporate_logo_rounded.png" alt="コーポレート・ロゴ（ラウンド）で「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>コーポレート・ロゴ（ラウンド）</h3>
-        <div class="tags"><span class="cat">高視認・丸ゴ</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://logotype.jp/font-corpmaru-old-v2.html" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/851_makapop.png" alt="851マカポップで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>851マカポップ</h3>
-        <div class="tags"><span class="cat">手書きポップ</span><span class="lic">フリー（商用可・再配布可）</span></div>
-        <a class="get" href="https://pm85122.onamae.jp/851mkpop.html" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/gochikakutto_851.png" alt="851ゴチカクットで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>851ゴチカクット</h3>
-        <div class="tags"><span class="cat">高視認</span><span class="lic">フリー（商用可・再配布可）</span></div>
-        <a class="get" href="https://pm85122.onamae.jp/851Gkktt.html" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/lanobe_pop_v2.png" alt="ラノベPOP V2で「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>ラノベPOP V2</h3>
-        <div class="tags"><span class="cat">ポップ</span><span class="lic">フリー（商用・非商用可）</span></div>
-        <a class="get" href="https://booth.pm/ja/items/2328262" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/biz_udgothic.png" alt="BIZ UDゴシックで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>BIZ UDゴシック</h3>
-        <div class="tags"><span class="cat">高視認</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/BIZ+UDGothic" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/mochiy_pop.png" alt="モッチーポップで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>モッチーポップ</h3>
-        <div class="tags"><span class="cat">ポップ</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fontdasu.com/1750" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/check_and_ufo.png" alt="チェックアンドU-Foフォントで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>チェックアンドU-Foフォント</h3>
-        <div class="tags"><span class="cat">ポップ</span><span class="lic">フリー（商用可・再配布可）</span></div>
-        <a class="get" href="https://yokutobanaitori.web.fc2.com/quizfont.html" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/otoma_kanji_v2.png" alt="オとマの漢字V2で「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>オとマの漢字V2</h3>
-        <div class="tags"><span class="cat">ポップ</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://booth.pm/ja/items/7769691" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/tanugo_kaku.png" alt="たぬゴ角で「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>たぬゴ角</h3>
-        <div class="tags"><span class="cat">手書きポップ</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://tanukifont.com/tanugo/" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/jiyucho.png" alt="じゆうちょうフォントで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>じゆうちょうフォント</h3>
-        <div class="tags"><span class="cat">手書き</span><span class="lic">フリー（商用可・再配布可）</span></div>
-        <a class="get" href="https://yokutobanaitori.web.fc2.com/tegakifont.html" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/tanuki_permanent_marker.png" alt="たぬき油性マジックで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>たぬき油性マジック</h3>
-        <div class="tags"><span class="cat">手書き</span><span class="lic">フリー（商用可）</span></div>
-        <a class="get" href="https://tanukifont.com/tanuki-permanent-marker/" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/riipop_kaku.png" alt="りいポップ角で「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>りいポップ角</h3>
-        <div class="tags"><span class="cat">ポップ</span><span class="lic">フリー（商用可・再配布不可）</span></div>
-        <a class="get" href="https://aoirii.babyblue.jp/font/riipopkk/" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/makimaru_hand.png" alt="マキ丸ハンドで「推しミテ！」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>マキ丸ハンド</h3>
-        <div class="tags"><span class="cat">手書き</span><span class="lic">無料（商用可・再配布不可）</span></div>
-        <a class="get" href="https://www.ac-font.com/" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div></div>
-  </section>
-<section class="grp">
-    <h2>英語<span class="smp">見本: OSHIMITE!</span></h2>
-    <div class="fgrid"><div class="fcard">
-      <div class="pv"><img src="preview/bungee.png" alt="Bungeeで「OSHIMITE!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Bungee</h3>
-        <div class="tags"><span class="cat">高視認</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Bungee" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/titan_one.png" alt="Titan Oneで「OSHIMITE!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Titan One</h3>
-        <div class="tags"><span class="cat">高視認</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Titan+One" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/lilita_one.png" alt="Lilita Oneで「OSHIMITE!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Lilita One</h3>
-        <div class="tags"><span class="cat">高視認</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Lilita+One" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/bebas_neue.png" alt="Bebas Neueで「OSHIMITE!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Bebas Neue</h3>
-        <div class="tags"><span class="cat">高視認</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Bebas+Neue" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/bangers.png" alt="Bangersで「OSHIMITE!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Bangers</h3>
-        <div class="tags"><span class="cat">コミック</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Bangers" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/creepster.png" alt="Creepsterで「OSHIMITE!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Creepster</h3>
-        <div class="tags"><span class="cat">怖い系・変わり種</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Creepster" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/nosifer.png" alt="Nosiferで「OSHIMITE!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Nosifer</h3>
-        <div class="tags"><span class="cat">血だれ・変わり種</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Nosifer" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div></div>
-  </section>
-<section class="grp">
-    <h2>韓国語<span class="smp">見本: 오시미테!</span></h2>
-    <div class="fgrid"><div class="fcard">
-      <div class="pv"><img src="preview/do_hyeon.png" alt="Do Hyeonで「오시미테!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Do Hyeon</h3>
-        <div class="tags"><span class="cat">高視認</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Do+Hyeon" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/bagel_fat_one.png" alt="Bagel Fat Oneで「오시미테!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Bagel Fat One</h3>
-        <div class="tags"><span class="cat">高視認</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Bagel+Fat+One" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/gugi.png" alt="Gugiで「오시미테!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Gugi</h3>
-        <div class="tags"><span class="cat">変わり種</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Gugi" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/kcc_ganpan.png" alt="KCC Ganpanで「오시미테!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>KCC Ganpan</h3>
-        <div class="tags"><span class="cat">高視認・看板</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13333397&menuNo=200023" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/bm_kiranghaerang.png" alt="BM Kiranghaerangで「오시미테!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>BM Kiranghaerang</h3>
-        <div class="tags"><span class="cat">手書きポップ</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://www.woowahan.com/fonts" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/single_day.png" alt="Single Dayで「오시미테!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Single Day</h3>
-        <div class="tags"><span class="cat">手書き</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Single+Day" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><div style="text-align:center"><div style="font-weight:800;font-size:16px;color:var(--pink-deep)">Nelna Lizzy</div><div style="font-size:11px;color:var(--ink-soft)">見本は配布元で</div></div></div>
-      <div class="fbody">
-        <h3>Nelna Lizzy</h3>
-        <div class="tags"><span class="cat">手書き</span><span class="lic">無料 (商用可・再配布不可)</span></div>
-        <a class="get" href="https://nelna.shop/shop_view/?idx=835" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><div style="text-align:center"><div style="font-weight:800;font-size:16px;color:var(--pink-deep)">Andong Katuri</div><div style="font-size:11px;color:var(--ink-soft)">見本は配布元で</div></div></div>
-      <div class="fbody">
-        <h3>Andong Katuri</h3>
-        <div class="tags"><span class="cat">手書き・キャラ</span><span class="lic">KOGL Type1 (出典表示)</span></div>
-        <a class="get" href="https://www.andong.go.kr/portal/contents.do?mId=0301030500" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div></div>
-  </section>
-<section class="grp">
-    <h2>中国語<span class="smp">見本: 应援!</span></h2>
-    <div class="fgrid"><div class="fcard">
-      <div class="pv"><img src="preview/zcool_qingke_huangyou.png" alt="ZCOOL QingKe HuangYouで「应援!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>ZCOOL QingKe HuangYou</h3>
-        <div class="tags"><span class="cat">高視認</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div><div class="fcard">
-      <div class="pv"><img src="preview/ma_shan_zheng.png" alt="Ma Shan Zhengで「应援!」" loading="lazy"></div>
-      <div class="fbody">
-        <h3>Ma Shan Zheng</h3>
-        <div class="tags"><span class="cat">毛筆・変わり種</span><span class="lic">SIL OFL 1.1</span></div>
-        <a class="get" href="https://fonts.google.com/specimen/Ma+Shan+Zheng" target="_blank" rel="noopener">入手する ↗</a>
-      </div>
-    </div></div>
+
+  <section class="grp faq" id="faq">
+    <h2>うちわのフォントの、よくある質問</h2>
+    <details open><summary>うちわの文字には、どんなフォントが向いていますか？</summary><p>遠くから見るので、線の太いフォントが向いています。このページの日本語フォント18種を同じ大きさで描いて、字の黒い部分の割合を比べると、太い順に、源暎きわみゴシック、源暎ぽっぷる、チェックアンド<span class='nb'>U-Fo</span>フォント、じゆうちょうフォント、ラノベPOP V2でした。細いフォントを使う時は、フチを付けて太く見せます。</p></details><details><summary>推しの名前の漢字がフォントに無い時は、どうすればいいですか？</summary><p>その字があるフォントに替えるのが確実です。このページで試せる日本語フォント18種を調べると、「﨑（たつさき）」が無いのは、Reggae One、RocknRoll One、Rampart One、チェックアンド<span class='nb'>U-Fo</span>フォント、じゆうちょうフォントの5種でした。「濵」と「彅」が無いのは、ニコモジ＋、ラノベPOP V2、オとマの漢字V2の3種です。「髙（はしごだか）」「邉」「嶌」「齋」は18種とも入っています。名前を入れて「全部の字があるフォントだけ」を押すと、使えるものだけが残ります。</p></details><details><summary>フチは何重にすればいいですか？</summary><p>暗い会場で使ううちわは、2重にすると字の形が分かりやすくなります。黒い地なら、文字の色、白、文字の色の順に重ねます。黄色い地なら、文字の色、白、黒の順です。ページの上の3つのうちわで見比べられます。推しミテ！では、フチを何重でも重ねられます。</p></details><details><summary>ここにあるフォントは無料ですか？商用でも使えますか？</summary><p>フォントごとに決まりが違います。「無料・商用OK」と書いたものは、作者の規約か、フォントに入っているライセンスで確かめたものです。それ以外は、各カードの「入手する」から配布元の決まりを見てください。</p></details><details><summary>スマホでこのフォントを使って、うちわを作れますか？</summary><p>作れます。推しミテ！（iPhone・iPad・Android）で文字を選び、「フォント」→「フォント設定」を開いて、「おすすめフォント」で「インストール」を押します。「入手する」と出るフォントは、配布元でダウンロードしたTTF・OTF・ZIPを「フォントを追加」から入れます。</p></details><details><summary>韓国語や中国語の名前にも使えますか？</summary><p>使えます。ハングルはDo Hyeon、Bagel Fat One、Gugi、Single Day、KCC Ganpan、BM Kiranghaerangで、中国語の簡体字はZCOOL QingKe HuangYouとMa Shan Zhengで試せます。日本語の漢字とは形が違う字があるので、名前を入れて確かめてください。</p></details><details><summary>入れた名前は、どこかに送られますか？</summary><p>送りません。保存もしません。入れた文字は、お使いのスマホやパソコンの中だけで使います。文字を描くために、フォントのデータをこのサイトから読み込みます。</p></details>
   </section>
 
+  <p class="note">使える範囲はフォントごとに違います。使う前に、各配布元の決まりを確かめてください。字の有無は、このページで見せているフォントのファイルを2027年1月に調べたものです。<a href="wf/LICENSES.txt">試せるフォントのライセンス</a></p>
   <footer>© 白瀬ラボ / 推しミテ！ ・ フォント名・見本は各制作者の著作物です。</footer>
 </div>
 <script type="application/ld+json">
@@ -344,6 +494,176 @@
  "duration":"PT3M6S",
  "embedUrl":"https://www.youtube.com/embed/r1z9l91DGLc",
  "publisher":{"@type":"Organization","name":"白瀬ラボ"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "うちわの文字には、どんなフォントが向いていますか？", "acceptedAnswer": {"@type": "Answer", "text": "遠くから見るので、線の太いフォントが向いています。このページの日本語フォント18種を同じ大きさで描いて、字の黒い部分の割合を比べると、太い順に、源暎きわみゴシック、源暎ぽっぷる、チェックアンドU-Foフォント、じゆうちょうフォント、ラノベPOP V2でした。細いフォントを使う時は、フチを付けて太く見せます。"}}, {"@type": "Question", "name": "推しの名前の漢字がフォントに無い時は、どうすればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "その字があるフォントに替えるのが確実です。このページで試せる日本語フォント18種を調べると、「﨑（たつさき）」が無いのは、Reggae One、RocknRoll One、Rampart One、チェックアンドU-Foフォント、じゆうちょうフォントの5種でした。「濵」と「彅」が無いのは、ニコモジ＋、ラノベPOP V2、オとマの漢字V2の3種です。「髙（はしごだか）」「邉」「嶌」「齋」は18種とも入っています。名前を入れて「全部の字があるフォントだけ」を押すと、使えるものだけが残ります。"}}, {"@type": "Question", "name": "フチは何重にすればいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "暗い会場で使ううちわは、2重にすると字の形が分かりやすくなります。黒い地なら、文字の色、白、文字の色の順に重ねます。黄色い地なら、文字の色、白、黒の順です。ページの上の3つのうちわで見比べられます。推しミテ！では、フチを何重でも重ねられます。"}}, {"@type": "Question", "name": "ここにあるフォントは無料ですか？商用でも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "フォントごとに決まりが違います。「無料・商用OK」と書いたものは、作者の規約か、フォントに入っているライセンスで確かめたものです。それ以外は、各カードの「入手する」から配布元の決まりを見てください。"}}, {"@type": "Question", "name": "スマホでこのフォントを使って、うちわを作れますか？", "acceptedAnswer": {"@type": "Answer", "text": "作れます。推しミテ！（iPhone・iPad・Android）で文字を選び、「フォント」→「フォント設定」を開いて、「おすすめフォント」で「インストール」を押します。「入手する」と出るフォントは、配布元でダウンロードしたTTF・OTF・ZIPを「フォントを追加」から入れます。"}}, {"@type": "Question", "name": "韓国語や中国語の名前にも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "使えます。ハングルはDo Hyeon、Bagel Fat One、Gugi、Single Day、KCC Ganpan、BM Kiranghaerangで、中国語の簡体字はZCOOL QingKe HuangYouとMa Shan Zhengで試せます。日本語の漢字とは形が違う字があるので、名前を入れて確かめてください。"}}, {"@type": "Question", "name": "入れた名前は、どこかに送られますか？", "acceptedAnswer": {"@type": "Answer", "text": "送りません。保存もしません。入れた文字は、お使いのスマホやパソコンの中だけで使います。文字を描くために、フォントのデータをこのサイトから読み込みます。"}}]}
+</script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const NS='http://www.w3.org/2000/svg';
+// 色。k=黒地 y=黄色地
+const COLORS=[['ピンク','#ff3d8b'],['赤','#e8112d'],['オレンジ','#ff8a00'],['黄','#ffe600'],['緑','#12b24a'],['青','#1a6dff'],['紫','#9b3df2'],['白','#ffffff'],['黒','#111111']];
+const BG={k:'#111111',y:'#ffe600'};
+const QUICK=['大好き','指さして','こっち\n見て','手をふって','ピースして','ハート\nして','ウィンク\nして','投げチュー\nして'];
+const st={bg:'k',col:'#ff3d8b',edge:2,text:'',hero:'mochiy_pop'};
+let data=null,dataP=null;            // 字の一覧（文字を入れようとした時に初めて読む）
+const pos=new Map(),faces=new Map(),whole={};
+
+// ---- 字があるか ----
+const loadData=()=>dataP||=fetch('wf/data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  let i=0;d.start=[];
+  d.chunks.forEach((c,n)=>{for(const ch of c)pos.set(ch,[i++,n])});
+  for(const k in d.fonts){const f=d.fonts[k];f.bits=Uint8Array.from(atob(f.b),c=>c.charCodeAt(0));f.ex=new Set(f.ex||'')}
+  data=d;
+}).catch(e=>{dataP=null;throw e});
+const has=(f,ch)=>{const p=pos.get(ch),F=data.fonts[f];return p?!!(F.bits[p[0]>>3]>>(p[0]&7)&1):F.ex.has(ch)};
+// 全角と半角の違いと、絵文字のハートだけは、ある方で描く。それ以外は別の字に替えない
+const alt=ch=>{const c=ch.codePointAt(0);
+  return c>=0xff01&&c<=0xff5e?String.fromCodePoint(c-0xfee0):c>=0x21&&c<=0x7e?String.fromCodePoint(c+0xfee0):ch==='〜'?'～':ch==='～'?'〜':ch==='❤'?'♥':''};
+const pick=(f,ch)=>{if(!data)return ch;if(has(f,ch))return ch;const a=alt(ch);return a&&has(f,a)?a:null};
+const clean=s=>s.normalize('NFC').replace(/[\ufe00-\ufe0f\u200d\u{e0100}-\u{e01ef}]/gu,'').replace(/[ \t\u3000]/g,'');
+const linesOf=s=>clean(s).split('\n').filter(Boolean).slice(0,3);
+
+// ---- フォントを読む（要る字のかたまりだけ） ----
+const face=(f,url,u)=>{const k=url;if(!faces.has(k)){
+  const a=new FontFace('wf_'+f,`url(${url})`,u?{unicodeRange:u}:{});
+  faces.set(k,a.load().then(x=>{document.fonts.add(x)}).catch(e=>{faces.delete(k);throw e}))}
+  return faces.get(k)};
+const part=(f,n,s)=>face(f,`wf/${f}/${n}.woff2`,uni(s));
+const uni=s=>[...s].map(c=>'U+'+c.codePointAt(0).toString(16)).join(',');
+const HEAD='推しミテ！!OSHIMTE오시미테应援大好き指さして見手ふっピースハトウィクバンちゃこ向い笑撮♥♡★☆';
+const ensure=(f,chars)=>{
+  if(whole[f])return face(f,`wf/${f}.woff2`);
+  const need=new Map();
+  for(const c of chars){if(c==null)continue;if(HEAD.includes(c)&&!data){need.set(0,HEAD);continue}
+    const p=pos.get(c);if(p)need.set(p[1],data.chunks[p[1]])}
+  return Promise.all([...need].map(([n,s])=>part(f,n,s)));
+};
+
+// ---- うちわを描く ----
+const ctx=document.createElement('canvas').getContext('2d');
+const el=(n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);return e};
+const CJK=/[\u3000-\u9fff\uac00-\ud7a3\uf900-\ufaff\uff00-\uffef]/;
+const P=2.5; // うちわの面の丸み
+function measure(f,line){
+  ctx.font=`100px "wf_${f}"`;let x=0,l=0,r=0,up=0,dn=0,g=[];
+  for(const ch of line){const c=pick(f,ch);
+    if(c==null){g.push({x:x+.05,miss:1});up=Math.max(up,.82);dn=Math.max(dn,.06);r=Math.max(r,x+.95);if(!x)l=.05;x+=1;continue}
+    const m=ctx.measureText(c),w=m.width/100;
+    if(!g.length)l=x-m.actualBoundingBoxLeft/100;
+    g.push({x,c});r=Math.max(r,x+m.actualBoundingBoxRight/100);up=Math.max(up,m.actualBoundingBoxAscent/100);dn=Math.max(dn,m.actualBoundingBoxDescent/100);x+=w}
+  if(CJK.test(line)){up=Math.max(up,.74);dn=Math.max(dn,.03)}
+  return{g,l,w:Math.max(r-l,.2),up,h:Math.max(up+dn,.3)};
+}
+function shape(W,H,cx,cy,a,b,label){
+  const s=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':label});
+  // 持ち手と面
+  s.append(el('path',{d:`M${cx-W*.045} ${cy+b*.9}h${W*.09}l${W*.012} ${H-cy-b*.9+9}h${-W*.114}z`,fill:'#f3e3ea',stroke:'#dcc3cf','stroke-width':1}));
+  let d='';for(let i=0;i<72;i++){const t=i/72*2*Math.PI,c=Math.cos(t),q=Math.sin(t);
+    d+=(i?'L':'M')+(cx+a*Math.sign(c)*Math.abs(c)**(2/P)).toFixed(1)+' '+(cy+b*Math.sign(q)*Math.abs(q)**(2/P)).toFixed(1)}
+  s.append(el('path',{d:d+'z',fill:BG[st.bg],stroke:st.bg==='y'?'#e3c900':'#111','stroke-width':1.5,'stroke-linejoin':'round'}));
+  return s;
+}
+// 字をまだ描かないカード。うちわの面に、今ある見本の画像か、読み込むボタンを置く
+function plain(o,btn){
+  const W=Math.round(o.pv.clientWidth),H=Math.round(W*1.12),b=W*.455;if(!W)return;
+  const s=shape(W,H,W/2,b+W*.01,W*.485,b,'');s.setAttribute('aria-hidden','true');
+  o.pv.innerHTML=btn?'':o.img;o.pv.prepend(s);if(btn)o.pv.append(btn);
+  o.pv.classList.toggle('k',st.bg==='k');o.pv.classList.toggle('dim',!!o.all);
+}
+function draw(box,f,lines,edge){
+  const W=Math.round(box.clientWidth),H=Math.round(W*1.12);if(!W)return;
+  const cx=W/2,a=W*.485,b=W*.455,cy=b+W*.01;
+  const s=shape(W,H,cx,cy,a,b,lines.join('')+'のうちわ');
+  const e1=W*.026,e2=W*.05,out=edge===2?e2:edge===1?e1:0;
+  const A=a-out-W*.025,B=b-out-W*.025,gap=out*1.1+W*.012;
+  const ms=lines.map(t=>measure(f,t));
+  // 面に収まる中で、いちばん大きくなる置き方を探す（たてに1.5倍まで伸ばす）
+  let best=null;
+  for(let i=6;i<=19;i++){const hw=A*i/20,hh=B*(1-(hw/A)**P)**(1/P),tw=hw*2,th=hh*2-gap*(ms.length-1);if(th<=0)continue;
+    let xs=ms.map(m=>tw/m.w);const mn=Math.min(...xs);xs=xs.map(x=>Math.min(x,mn*1.35));
+    let r=th/ms.reduce((q,m,k)=>q+m.h*xs[k],0);if(r<1){xs=xs.map(x=>x*r);r=1}r=Math.min(r,1.5);
+    const ar=ms.reduce((q,m,k)=>q+m.w*xs[k]*m.h*xs[k]*r,0);if(!best||ar>best.ar)best={ar,xs,r}}
+  const{xs,r}=best,tot=ms.reduce((q,m,k)=>q+m.h*xs[k]*r,0)+gap*(ms.length-1);let y=cy-tot/2;
+  const light=st.col==='#ffffff',dark=st.col==='#111111';
+  const c1=light?(st.bg==='k'?'#ff3d8b':'#111111'):'#ffffff';
+  const c2=st.bg==='y'?(light?'#ffffff':'#111111'):light?'#ffffff':dark?'#ff3d8b':st.col;
+  const layers=[];if(edge===2)layers.push([c2,e2]);if(edge)layers.push([c1,e1]);layers.push([st.col,0]);
+  const place=ms.map((m,k)=>{const o={m,sx:xs[k],sy:xs[k]*r,x:cx-m.w*xs[k]/2-m.l*xs[k],y:y+m.up*xs[k]*r};y+=m.h*xs[k]*r+gap;return o});
+  for(const[c,w]of layers)for(const o of place)for(const q of o.m.g){
+    if(q.miss)continue;
+    const t=el('text',{transform:`translate(${(o.x+q.x*o.sx).toFixed(2)} ${o.y.toFixed(2)}) scale(${(o.sx/100).toFixed(4)} ${(o.sy/100).toFixed(4)})`,'font-size':100,'font-family':`wf_${f}`,fill:c});
+    if(w){t.setAttribute('stroke',c);t.setAttribute('stroke-width',w*2);t.setAttribute('stroke-linejoin','round');t.setAttribute('vector-effect','non-scaling-stroke')}
+    t.textContent=q.c;s.append(t)}
+  for(const o of place)for(const q of o.m.g)if(q.miss)
+    s.append(el('rect',{x:o.x+(q.x+.02)*o.sx,y:o.y-.8*o.sy,width:.84*o.sx,height:.84*o.sy,rx:4,fill:'none',stroke:st.bg==='k'?'#d0d0d0':'#6b5d00','stroke-width':2,'stroke-dasharray':'5 4'}));
+  box.replaceChildren(s);
+}
+
+// ---- カード ----
+const cards=$$('.fcard').map(c=>{const sec=c.closest('.grp'),o={c,sec,f:c.dataset.f,tap:c.dataset.tap,pv:c.querySelector('.pv'),ms:c.querySelector('.ms'),name:c.querySelector('h3').textContent,def:sec.dataset.s.split('\n'),seen:false,job:0};
+  o.img=o.pv.innerHTML.replace('<img','<img class="on"');if(o.tap||['titan_one','lilita_one','creepster','nosifer'].includes(o.f))whole[o.f]=1;return o});
+const live=cards.filter(o=>o.f),byF=Object.fromEntries(live.map(o=>[o.f,o]));
+const cur=o=>{const t=linesOf(st.text);return t.length?t:o.def};
+const button=(t,fn)=>{const b=document.createElement('button');b.type='button';b.className='load';b.textContent=t;b.onclick=fn;return b};
+async function paint(o){
+  if(!o.seen)return;const job=++o.job,lines=cur(o),typed=!!linesOf(st.text).length;
+  if(!o.f||o.all||(o.tap&&!o.open&&!typed))return plain(o);
+  if(o.tap&&!o.open)return plain(o,button(`この字で見る（${o.tap}MB）`,e=>{o.open=1;e.target.disabled=true;e.target.textContent='読み込み中…';paint(o)}));
+  try{await ensure(o.f,[...lines.join('')].map(c=>pick(o.f,c)));if(job===o.job)draw(o.pv,o.f,lines,st.edge)}
+  catch{if(job===o.job)plain(o,button('読み込めませんでした。もう一度',()=>paint(o)))}
+}
+let hjob=0;
+async function hero(){
+  const o=byF[st.hero],lines=cur(o),j=++hjob;
+  $('#hname').textContent=o.name+(o.miss?.length?`（${o.miss.map(c=>`「${c}」`).join('')}がありません）`:'');
+  try{await ensure(o.f,[...lines.join('')].map(c=>pick(o.f,c)))}catch{return}
+  if(j!==hjob)return;$$('.uc').forEach((u,i)=>draw(u,o.f,lines,i));
+}
+function check(){
+  const lines=linesOf(st.text),chars=[...new Set(lines.join(''))],typed=chars.length>0,only=$('#only').checked;let ok=0;
+  for(const o of live){
+    o.miss=typed&&data?chars.filter(c=>pick(o.f,c)==null):[];o.all=typed&&o.miss.length===chars.length&&chars.length>0;
+    if(!o.miss.length)ok++;
+    o.ms.hidden=!o.miss.length;
+    if(o.miss.length)o.ms.textContent=o.all&&chars.length>2?'この言葉の字が、ひとつもありません':`${o.miss.map(c=>`「${c}」`).join('')}の字が、このフォントにはありません`;
+    o.c.style.order=(o.miss.length?(o.all?4:2):0)+(o.tap?1:0)}
+  for(const o of cards)if(!o.f)o.c.style.order=6;
+  for(const o of cards)o.c.hidden=typed&&only&&(!o.f||o.miss.length>0);
+  for(const s of $$('.grp[data-s]')){const L=live.filter(o=>o.sec===s),none=typed&&L.every(o=>o.all),p=s.querySelector('.none');
+    const zero=typed&&only&&L.every(o=>o.miss.length);p.hidden=!(none||zero);s.querySelector('.fgrid').hidden=none;
+    p.textContent=none?'この言葉の字が入ったフォントは、ここにはありません。':'全部の字があるフォントは、ここにはありません。'}
+  $('#onlyw').hidden=!typed;$('#clr').hidden=!st.text;
+  $('#sum').textContent=typed?(data?`試せる${live.length}種のうち、${ok}種に全部の字があります。`:'字があるか調べています…'):'改行すると2行になります。';
+}
+function all(){check();hero();cards.forEach(paint)}
+let tm=0;
+function type(){
+  const t=$('#t');st.text=t.value;t.style.height='52px';t.style.height=Math.min(t.scrollHeight+6,110)+'px';
+  clearTimeout(tm);tm=setTimeout(async()=>{
+    if(st.text.trim()&&!data){check();try{await loadData()}catch{$('#sum').textContent='字の一覧を読み込めませんでした。電波のよい所で、もう一度入れてください。';return}}
+    all()},180);
+}
+// ---- 操作 ----
+$('#t').addEventListener('input',e=>{if(!e.isComposing)type()});
+$('#t').addEventListener('compositionend',type);
+$('#t').addEventListener('focus',()=>loadData().catch(()=>{}),{once:true});
+$('#clr').onclick=()=>{$('#t').value='';$('#only').checked=false;type();$('#t').focus()};
+$('#only').onchange=()=>{check();cards.forEach(paint)};
+$('#quick').append(...QUICK.map(q=>{const b=document.createElement('button');b.type='button';b.textContent=q.replace('\n','');b.onclick=()=>{$('#t').value=q;type()};return b}));
+const swatch=()=>{$('#sw').replaceChildren(...COLORS.filter(([,c])=>c!==BG[st.bg]).map(([n,c])=>{const l=document.createElement('label'),i=document.createElement('input'),d=document.createElement('i');
+  i.type='radio';i.name='col';i.checked=c===st.col;i.setAttribute('aria-label',n);d.style.background=c;i.onchange=()=>{st.col=c;hero();cards.forEach(paint)};l.title=n;l.append(i,d);return l}))};
+$$('[name=bg]').forEach(i=>i.onchange=()=>{st.bg=i.value;if(st.col===BG[st.bg])st.col=COLORS[0][1];swatch();hero();cards.forEach(paint)});
+$$('[name=edge]').forEach(i=>i.onchange=()=>{st.edge=+i.value;cards.forEach(paint)});
+for(const o of live)o.c.querySelector('.cmp').onclick=()=>{st.hero=o.f;if(o.tap)o.open=1;hero();paint(o);$('#tester').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+// 見える所に来たカードから描く
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const o=cards.find(x=>x.c===e.target);o.seen=true;io.unobserve(e.target);paint(o)}},{rootMargin:'150px'});
+cards.forEach(o=>io.observe(o.c));
+let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==rw){rw=innerWidth;hero();cards.forEach(paint)}});
+swatch();
+if($('#t').value)type();else{check();hero()}
+}
 </script>
 </body>
 </html>
