@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2027-01-02",
+  "updatedAt": "2027-01-03",
   "note": "うちわつくーる 配信テンプレのマニフェスト。thumbUrl / fileUrl は index.json からの相対 URL。アプリは minAppVersion で非対応エントリを除外する。作者制作のみ・投稿機能なし。filters はアプリの絞り込みドロップダウン用（タグのレイヤー分け＝グループ/地域）＝各値の tags のいずれかを持つ item が該当。Web の SEO には影響しない。",
   "filters": [
     {
@@ -40,6 +40,9 @@
             "zh": "Hello! Project",
             "zh_Hant": "Hello! Project"
           }
+        },
+        {
+          "name": "K-POP"
         },
         {
           "name": "そのほか",
@@ -471,6 +474,49 @@
             "zh_Hant": "Boys be"
           },
           "section": "ジュニア"
+        },
+        {
+          "name": "TXT",
+          "tags": [
+            "TXT",
+            "TOMORROW X TOGETHER",
+            "トゥバ"
+          ],
+          "nameI18n": {
+            "en": "TXT",
+            "ko": "TXT",
+            "zh": "TXT",
+            "zh_Hant": "TXT"
+          },
+          "section": "K-POP"
+        },
+        {
+          "name": "ENHYPEN",
+          "tags": [
+            "ENHYPEN",
+            "エンハイプン",
+            "エナプ"
+          ],
+          "nameI18n": {
+            "en": "ENHYPEN",
+            "ko": "ENHYPEN",
+            "zh": "ENHYPEN",
+            "zh_Hant": "ENHYPEN"
+          },
+          "section": "K-POP"
+        },
+        {
+          "name": "K-POP共通",
+          "tags": [
+            "K-POP共通"
+          ],
+          "nameI18n": {
+            "en": "K-POP (all groups)",
+            "ko": "K-POP 공통",
+            "zh": "K-POP 通用",
+            "zh_Hant": "K-POP 通用"
+          },
+          "section": "K-POP"
         }
       ],
       "labelI18n": {
@@ -15212,6 +15258,1148 @@
         "お名前うちわ",
         "ぷくぷく",
         "ピンク"
+      ]
+    },
+    {
+      "id": "tpl-9061f80414",
+      "title": "スビン（수빈） お名前うちわ",
+      "thumbUrl": "thumb/tpl-9061f80414.webp",
+      "fileUrl": "tpl-9061f80414.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "スビン",
+        "수빈",
+        "SOOBIN",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-62072d2534",
+      "title": "スビン（수빈） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-62072d2534.webp",
+      "fileUrl": "tpl-62072d2534.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "スビン",
+        "수빈",
+        "SOOBIN",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-b110ec00a0",
+      "title": "スビン（수빈） ネームボード",
+      "thumbUrl": "thumb/tpl-b110ec00a0.webp",
+      "fileUrl": "tpl-b110ec00a0.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "スビン",
+        "수빈",
+        "SOOBIN",
+        "ハングル",
+        "名前入り",
+        "ネームボード"
+      ]
+    },
+    {
+      "id": "tpl-bc2008d249",
+      "title": "スビン（수빈） ぷくぷくネームボード",
+      "thumbUrl": "thumb/tpl-bc2008d249.webp",
+      "fileUrl": "tpl-bc2008d249.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "スビン",
+        "수빈",
+        "SOOBIN",
+        "ハングル",
+        "名前入り",
+        "ネームボード",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-06d4984ab6",
+      "title": "ヨンジュン（연준） お名前うちわ",
+      "thumbUrl": "thumb/tpl-06d4984ab6.webp",
+      "fileUrl": "tpl-06d4984ab6.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "ヨンジュン",
+        "연준",
+        "YEONJUN",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-f151b72c30",
+      "title": "ヨンジュン（연준） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f151b72c30.webp",
+      "fileUrl": "tpl-f151b72c30.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "ヨンジュン",
+        "연준",
+        "YEONJUN",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-1a5a4c2ab3",
+      "title": "ヨンジュン（연준） ネームボード",
+      "thumbUrl": "thumb/tpl-1a5a4c2ab3.webp",
+      "fileUrl": "tpl-1a5a4c2ab3.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "ヨンジュン",
+        "연준",
+        "YEONJUN",
+        "ハングル",
+        "名前入り",
+        "ネームボード"
+      ]
+    },
+    {
+      "id": "tpl-d4b907a9d3",
+      "title": "ヨンジュン（연준） ぷくぷくネームボード",
+      "thumbUrl": "thumb/tpl-d4b907a9d3.webp",
+      "fileUrl": "tpl-d4b907a9d3.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "ヨンジュン",
+        "연준",
+        "YEONJUN",
+        "ハングル",
+        "名前入り",
+        "ネームボード",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-7250172171",
+      "title": "ボムギュ（범규） お名前うちわ",
+      "thumbUrl": "thumb/tpl-7250172171.webp",
+      "fileUrl": "tpl-7250172171.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "ボムギュ",
+        "범규",
+        "BEOMGYU",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-58b0c0a790",
+      "title": "ボムギュ（범규） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-58b0c0a790.webp",
+      "fileUrl": "tpl-58b0c0a790.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "ボムギュ",
+        "범규",
+        "BEOMGYU",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-537ed2cddb",
+      "title": "ボムギュ（범규） ネームボード",
+      "thumbUrl": "thumb/tpl-537ed2cddb.webp",
+      "fileUrl": "tpl-537ed2cddb.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "ボムギュ",
+        "범규",
+        "BEOMGYU",
+        "ハングル",
+        "名前入り",
+        "ネームボード"
+      ]
+    },
+    {
+      "id": "tpl-bd20fd318c",
+      "title": "ボムギュ（범규） ぷくぷくネームボード",
+      "thumbUrl": "thumb/tpl-bd20fd318c.webp",
+      "fileUrl": "tpl-bd20fd318c.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "ボムギュ",
+        "범규",
+        "BEOMGYU",
+        "ハングル",
+        "名前入り",
+        "ネームボード",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-66ab9b22e5",
+      "title": "テヒョン（태현） お名前うちわ",
+      "thumbUrl": "thumb/tpl-66ab9b22e5.webp",
+      "fileUrl": "tpl-66ab9b22e5.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "テヒョン",
+        "태현",
+        "TAEHYUN",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-90919db166",
+      "title": "テヒョン（태현） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-90919db166.webp",
+      "fileUrl": "tpl-90919db166.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "テヒョン",
+        "태현",
+        "TAEHYUN",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-00c66af90d",
+      "title": "テヒョン（태현） ネームボード",
+      "thumbUrl": "thumb/tpl-00c66af90d.webp",
+      "fileUrl": "tpl-00c66af90d.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "テヒョン",
+        "태현",
+        "TAEHYUN",
+        "ハングル",
+        "名前入り",
+        "ネームボード"
+      ]
+    },
+    {
+      "id": "tpl-8ca908fa9a",
+      "title": "テヒョン（태현） ぷくぷくネームボード",
+      "thumbUrl": "thumb/tpl-8ca908fa9a.webp",
+      "fileUrl": "tpl-8ca908fa9a.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "テヒョン",
+        "태현",
+        "TAEHYUN",
+        "ハングル",
+        "名前入り",
+        "ネームボード",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-62f23fb250",
+      "title": "ヒュニンカイ（휴닝카이） お名前うちわ",
+      "thumbUrl": "thumb/tpl-62f23fb250.webp",
+      "fileUrl": "tpl-62f23fb250.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "ヒュニンカイ",
+        "휴닝카이",
+        "HUENINGKAI",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-363e90a84d",
+      "title": "ヒュニンカイ（휴닝카이） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-363e90a84d.webp",
+      "fileUrl": "tpl-363e90a84d.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "ヒュニンカイ",
+        "휴닝카이",
+        "HUENINGKAI",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-466af7955d",
+      "title": "ヒュニンカイ（휴닝카이） ネームボード",
+      "thumbUrl": "thumb/tpl-466af7955d.webp",
+      "fileUrl": "tpl-466af7955d.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "ヒュニンカイ",
+        "휴닝카이",
+        "HUENINGKAI",
+        "ハングル",
+        "名前入り",
+        "ネームボード"
+      ]
+    },
+    {
+      "id": "tpl-20e33b3b5b",
+      "title": "ヒュニンカイ（휴닝카이） ぷくぷくネームボード",
+      "thumbUrl": "thumb/tpl-20e33b3b5b.webp",
+      "fileUrl": "tpl-20e33b3b5b.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "TXT",
+        "TOMORROW X TOGETHER",
+        "トゥバ",
+        "K-POP",
+        "ヒュニンカイ",
+        "휴닝카이",
+        "HUENINGKAI",
+        "ハングル",
+        "名前入り",
+        "ネームボード",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-78290b7cc3",
+      "title": "ジョンウォン（정원） お名前うちわ",
+      "thumbUrl": "thumb/tpl-78290b7cc3.webp",
+      "fileUrl": "tpl-78290b7cc3.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ジョンウォン",
+        "정원",
+        "JUNGWON",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-4f3b389773",
+      "title": "ジョンウォン（정원） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-4f3b389773.webp",
+      "fileUrl": "tpl-4f3b389773.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ジョンウォン",
+        "정원",
+        "JUNGWON",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-9951ff5e5f",
+      "title": "ジョンウォン（정원） ネームボード",
+      "thumbUrl": "thumb/tpl-9951ff5e5f.webp",
+      "fileUrl": "tpl-9951ff5e5f.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ジョンウォン",
+        "정원",
+        "JUNGWON",
+        "ハングル",
+        "名前入り",
+        "ネームボード"
+      ]
+    },
+    {
+      "id": "tpl-9bedd914e8",
+      "title": "ジョンウォン（정원） ぷくぷくネームボード",
+      "thumbUrl": "thumb/tpl-9bedd914e8.webp",
+      "fileUrl": "tpl-9bedd914e8.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ジョンウォン",
+        "정원",
+        "JUNGWON",
+        "ハングル",
+        "名前入り",
+        "ネームボード",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-7501aed3b2",
+      "title": "ジェイ（제이） お名前うちわ",
+      "thumbUrl": "thumb/tpl-7501aed3b2.webp",
+      "fileUrl": "tpl-7501aed3b2.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ジェイ",
+        "제이",
+        "JAY",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-1d6f21ff61",
+      "title": "ジェイ（제이） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-1d6f21ff61.webp",
+      "fileUrl": "tpl-1d6f21ff61.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ジェイ",
+        "제이",
+        "JAY",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-ced6ecfb20",
+      "title": "ジェイ（제이） ネームボード",
+      "thumbUrl": "thumb/tpl-ced6ecfb20.webp",
+      "fileUrl": "tpl-ced6ecfb20.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ジェイ",
+        "제이",
+        "JAY",
+        "ハングル",
+        "名前入り",
+        "ネームボード"
+      ]
+    },
+    {
+      "id": "tpl-1b2eb39e96",
+      "title": "ジェイ（제이） ぷくぷくネームボード",
+      "thumbUrl": "thumb/tpl-1b2eb39e96.webp",
+      "fileUrl": "tpl-1b2eb39e96.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ジェイ",
+        "제이",
+        "JAY",
+        "ハングル",
+        "名前入り",
+        "ネームボード",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-3bf0a41792",
+      "title": "ジェイク（제이크） お名前うちわ",
+      "thumbUrl": "thumb/tpl-3bf0a41792.webp",
+      "fileUrl": "tpl-3bf0a41792.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ジェイク",
+        "제이크",
+        "JAKE",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-7179f97fdb",
+      "title": "ジェイク（제이크） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-7179f97fdb.webp",
+      "fileUrl": "tpl-7179f97fdb.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ジェイク",
+        "제이크",
+        "JAKE",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-c24cc05a2c",
+      "title": "ジェイク（제이크） ネームボード",
+      "thumbUrl": "thumb/tpl-c24cc05a2c.webp",
+      "fileUrl": "tpl-c24cc05a2c.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ジェイク",
+        "제이크",
+        "JAKE",
+        "ハングル",
+        "名前入り",
+        "ネームボード"
+      ]
+    },
+    {
+      "id": "tpl-464b5aba68",
+      "title": "ジェイク（제이크） ぷくぷくネームボード",
+      "thumbUrl": "thumb/tpl-464b5aba68.webp",
+      "fileUrl": "tpl-464b5aba68.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ジェイク",
+        "제이크",
+        "JAKE",
+        "ハングル",
+        "名前入り",
+        "ネームボード",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-ad46f21b88",
+      "title": "ソンフン（성훈） お名前うちわ",
+      "thumbUrl": "thumb/tpl-ad46f21b88.webp",
+      "fileUrl": "tpl-ad46f21b88.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ソンフン",
+        "성훈",
+        "SUNGHOON",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-84832c05d6",
+      "title": "ソンフン（성훈） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-84832c05d6.webp",
+      "fileUrl": "tpl-84832c05d6.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ソンフン",
+        "성훈",
+        "SUNGHOON",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-500daef0f6",
+      "title": "ソンフン（성훈） ネームボード",
+      "thumbUrl": "thumb/tpl-500daef0f6.webp",
+      "fileUrl": "tpl-500daef0f6.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ソンフン",
+        "성훈",
+        "SUNGHOON",
+        "ハングル",
+        "名前入り",
+        "ネームボード"
+      ]
+    },
+    {
+      "id": "tpl-109e275040",
+      "title": "ソンフン（성훈） ぷくぷくネームボード",
+      "thumbUrl": "thumb/tpl-109e275040.webp",
+      "fileUrl": "tpl-109e275040.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ソンフン",
+        "성훈",
+        "SUNGHOON",
+        "ハングル",
+        "名前入り",
+        "ネームボード",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-da089d8aaa",
+      "title": "ソヌ（선우） お名前うちわ",
+      "thumbUrl": "thumb/tpl-da089d8aaa.webp",
+      "fileUrl": "tpl-da089d8aaa.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ソヌ",
+        "선우",
+        "SUNOO",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-3591a751c7",
+      "title": "ソヌ（선우） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-3591a751c7.webp",
+      "fileUrl": "tpl-3591a751c7.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ソヌ",
+        "선우",
+        "SUNOO",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-bbe9c5b040",
+      "title": "ソヌ（선우） ネームボード",
+      "thumbUrl": "thumb/tpl-bbe9c5b040.webp",
+      "fileUrl": "tpl-bbe9c5b040.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ソヌ",
+        "선우",
+        "SUNOO",
+        "ハングル",
+        "名前入り",
+        "ネームボード"
+      ]
+    },
+    {
+      "id": "tpl-4b29c59436",
+      "title": "ソヌ（선우） ぷくぷくネームボード",
+      "thumbUrl": "thumb/tpl-4b29c59436.webp",
+      "fileUrl": "tpl-4b29c59436.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ソヌ",
+        "선우",
+        "SUNOO",
+        "ハングル",
+        "名前入り",
+        "ネームボード",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-c3bedef3f7",
+      "title": "ニキ（니키） お名前うちわ",
+      "thumbUrl": "thumb/tpl-c3bedef3f7.webp",
+      "fileUrl": "tpl-c3bedef3f7.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ニキ",
+        "니키",
+        "NI-KI",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-f1b3497be0",
+      "title": "ニキ（니키） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f1b3497be0.webp",
+      "fileUrl": "tpl-f1b3497be0.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ニキ",
+        "니키",
+        "NI-KI",
+        "ハングル",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-3495cbd0bb",
+      "title": "ニキ（니키） ネームボード",
+      "thumbUrl": "thumb/tpl-3495cbd0bb.webp",
+      "fileUrl": "tpl-3495cbd0bb.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ニキ",
+        "니키",
+        "NI-KI",
+        "ハングル",
+        "名前入り",
+        "ネームボード"
+      ]
+    },
+    {
+      "id": "tpl-7b3fe6b432",
+      "title": "ニキ（니키） ぷくぷくネームボード",
+      "thumbUrl": "thumb/tpl-7b3fe6b432.webp",
+      "fileUrl": "tpl-7b3fe6b432.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Jua",
+      "kind": "name",
+      "tags": [
+        "ENHYPEN",
+        "エンハイプン",
+        "エナプ",
+        "K-POP",
+        "ニキ",
+        "니키",
+        "NI-KI",
+        "ハングル",
+        "名前入り",
+        "ネームボード",
+        "ぷくぷく"
+      ]
+    },
+    {
+      "id": "tpl-9fb2109fa8",
+      "title": "ハートして（하트 해줘） ハングルうちわ",
+      "thumbUrl": "thumb/tpl-9fb2109fa8.webp",
+      "fileUrl": "tpl-9fb2109fa8.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "kanpe",
+      "tags": [
+        "K-POP共通",
+        "K-POP",
+        "ハングル",
+        "カンペ",
+        "おねだり",
+        "ハート"
+      ]
+    },
+    {
+      "id": "tpl-a9b4e3741d",
+      "title": "ハートして（하트 해줘） ハングルボード",
+      "thumbUrl": "thumb/tpl-a9b4e3741d.webp",
+      "fileUrl": "tpl-a9b4e3741d.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "kanpe",
+      "tags": [
+        "K-POP共通",
+        "K-POP",
+        "ハングル",
+        "カンペ",
+        "おねだり",
+        "ハート",
+        "ボード"
+      ]
+    },
+    {
+      "id": "tpl-23a1a8f05b",
+      "title": "会いたかった（보고 싶었어） ハングルうちわ",
+      "thumbUrl": "thumb/tpl-23a1a8f05b.webp",
+      "fileUrl": "tpl-23a1a8f05b.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "kanpe",
+      "tags": [
+        "K-POP共通",
+        "K-POP",
+        "ハングル",
+        "カンペ",
+        "会いたかった",
+        "ハート"
+      ]
+    },
+    {
+      "id": "tpl-0e421cafcf",
+      "title": "会いたかった（보고 싶었어） ハングルボード",
+      "thumbUrl": "thumb/tpl-0e421cafcf.webp",
+      "fileUrl": "tpl-0e421cafcf.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "kanpe",
+      "tags": [
+        "K-POP共通",
+        "K-POP",
+        "ハングル",
+        "カンペ",
+        "会いたかった",
+        "ハート",
+        "ボード"
+      ]
+    },
+    {
+      "id": "tpl-62b55da7e6",
+      "title": "こっち見て（여기 봐줘） ハングルうちわ",
+      "thumbUrl": "thumb/tpl-62b55da7e6.webp",
+      "fileUrl": "tpl-62b55da7e6.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "kanpe",
+      "tags": [
+        "K-POP共通",
+        "K-POP",
+        "ハングル",
+        "カンペ",
+        "おねだり",
+        "こっち見て",
+        "ハート"
+      ]
+    },
+    {
+      "id": "tpl-5de93aa998",
+      "title": "こっち見て（여기 봐줘） ハングルボード",
+      "thumbUrl": "thumb/tpl-5de93aa998.webp",
+      "fileUrl": "tpl-5de93aa998.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "kanpe",
+      "tags": [
+        "K-POP共通",
+        "K-POP",
+        "ハングル",
+        "カンペ",
+        "おねだり",
+        "こっち見て",
+        "ハート",
+        "ボード"
+      ]
+    },
+    {
+      "id": "tpl-dd13481b49",
+      "title": "ウインクして（윙크 해줘） ハングルうちわ",
+      "thumbUrl": "thumb/tpl-dd13481b49.webp",
+      "fileUrl": "tpl-dd13481b49.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "kanpe",
+      "tags": [
+        "K-POP共通",
+        "K-POP",
+        "ハングル",
+        "カンペ",
+        "おねだり",
+        "ウインク",
+        "ハート"
+      ]
+    },
+    {
+      "id": "tpl-c274afcca9",
+      "title": "ウインクして（윙크 해줘） ハングルボード",
+      "thumbUrl": "thumb/tpl-c274afcca9.webp",
+      "fileUrl": "tpl-c274afcca9.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "BlackHanSans",
+      "kind": "kanpe",
+      "tags": [
+        "K-POP共通",
+        "K-POP",
+        "ハングル",
+        "カンペ",
+        "おねだり",
+        "ウインク",
+        "ハート",
+        "ボード"
       ]
     }
   ]
