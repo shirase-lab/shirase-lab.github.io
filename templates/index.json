@@ -779,6 +779,26 @@
       "kind": "name"
     },
     {
+      "id": "tpl-c422cc4948",
+      "title": "慶ちゃん（小山慶一郎） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-c422cc4948.webp",
+      "fileUrl": "tpl-c422cc4948.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "ハート",
+        "定番",
+        "メンカラ",
+        "NEWS",
+        "小山慶一郎",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-5fa236a50b",
       "title": "けいちゃん指ハートして",
       "thumbUrl": "thumb/tpl-5fa236a50b.png",
@@ -830,6 +850,26 @@
         "増田貴久"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-9e63aa3901",
+      "title": "まっすー（増田貴久） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-9e63aa3901.webp",
+      "fileUrl": "tpl-9e63aa3901.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "ハート",
+        "キラキラ",
+        "定番",
+        "NEWS",
+        "増田貴久",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-801582c0b4",
@@ -884,6 +924,26 @@
         "加藤シゲアキ"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-1abe74a501",
+      "title": "シゲ（加藤シゲアキ） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-1abe74a501.webp",
+      "fileUrl": "tpl-1abe74a501.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "メンカラ",
+        "ハート",
+        "定番",
+        "NEWS",
+        "加藤シゲアキ",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-569bbebcc6",
@@ -1212,6 +1272,25 @@
       "kind": "name"
     },
     {
+      "id": "tpl-20651883db",
+      "title": "佐藤勝利 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-20651883db.webp",
+      "fileUrl": "tpl-20651883db.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "タイムレス",
+        "timelesz",
+        "佐藤勝利",
+        "しょり",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-a93b7c4819",
       "title": "松島聡 名前うちわ",
       "thumbUrl": "thumb/tpl-a93b7c4819.png",
@@ -1228,6 +1307,25 @@
         "そう"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-2bd6cc51fb",
+      "title": "松島聡 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2bd6cc51fb.webp",
+      "fileUrl": "tpl-2bd6cc51fb.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "タイムレス",
+        "timelesz",
+        "松島聡",
+        "そう",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-c9b443138e",
@@ -1248,6 +1346,25 @@
       "kind": "name"
     },
     {
+      "id": "tpl-7f20aa592f",
+      "title": "寺西拓人 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-7f20aa592f.webp",
+      "fileUrl": "tpl-7f20aa592f.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "タイムレス",
+        "timelesz",
+        "寺西拓人",
+        "てら",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-645a425cbd",
       "title": "橋本将生 名前うちわ",
       "thumbUrl": "thumb/tpl-645a425cbd.png",
@@ -1264,6 +1381,25 @@
         "まさき"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-b9f5cb807c",
+      "title": "橋本将生 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b9f5cb807c.webp",
+      "fileUrl": "tpl-b9f5cb807c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "タイムレス",
+        "timelesz",
+        "橋本将生",
+        "まさき",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-a7678a3091",
@@ -1284,6 +1420,25 @@
       "kind": "name"
     },
     {
+      "id": "tpl-b8e739441d",
+      "title": "篠塚大輝 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b8e739441d.webp",
+      "fileUrl": "tpl-b8e739441d.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "タイムレス",
+        "timelesz",
+        "篠塚大輝",
+        "しの",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-98619584ee",
       "title": "菊池風磨 名前うちわ",
       "thumbUrl": "thumb/tpl-98619584ee.png",
@@ -1302,6 +1457,25 @@
       "kind": "name"
     },
     {
+      "id": "tpl-a20d4a058c",
+      "title": "菊池風磨 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-a20d4a058c.webp",
+      "fileUrl": "tpl-a20d4a058c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "タイムレス",
+        "timelesz",
+        "菊池風磨",
+        "ふま",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-e9ee8321ea",
       "title": "原嘉孝 名前うちわ",
       "thumbUrl": "thumb/tpl-e9ee8321ea.png",
@@ -1318,6 +1492,25 @@
         "よしくん"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-6bdb69f6d0",
+      "title": "原嘉孝 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-6bdb69f6d0.webp",
+      "fileUrl": "tpl-6bdb69f6d0.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "タイムレス",
+        "timelesz",
+        "原嘉孝",
+        "よしくん",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-f2aa58f56f",
@@ -1850,6 +2043,29 @@
       "kind": "name"
     },
     {
+      "id": "tpl-ab7f3ac7e1",
+      "title": "宮近海斗 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-ab7f3ac7e1.png",
+      "fileUrl": "tpl-ab7f3ac7e1.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "宮近海斗",
+        "ちゃか",
+        "チャカ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "赤",
+        "紫"
+      ],
+      "kind": "name"
+    },
+    {
       "id": "tpl-87ed9189bc",
       "title": "中村海人",
       "tags": [
@@ -1865,6 +2081,29 @@
       "updatedAt": "2026-08-26",
       "minAppVersion": "2.3.0",
       "fallbackFont": "Nikumaru",
+      "kind": "name"
+    },
+    {
+      "id": "tpl-3273a67f9e",
+      "title": "中村海人 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-3273a67f9e.png",
+      "fileUrl": "tpl-3273a67f9e.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "中村海人",
+        "ウミ",
+        "うみ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "緑",
+        "紫"
+      ],
       "kind": "name"
     },
     {
@@ -1886,6 +2125,29 @@
       "kind": "name"
     },
     {
+      "id": "tpl-d386b09a16",
+      "title": "松倉海斗 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-d386b09a16.png",
+      "fileUrl": "tpl-d386b09a16.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "松倉海斗",
+        "マチュ",
+        "まつく",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "オレンジ",
+        "紫"
+      ],
+      "kind": "name"
+    },
+    {
       "id": "tpl-1be219f14c",
       "title": "吉澤閑也",
       "tags": [
@@ -1903,6 +2165,28 @@
       "kind": "name"
     },
     {
+      "id": "tpl-b1894f94f5",
+      "title": "吉澤閑也 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b1894f94f5.png",
+      "fileUrl": "tpl-b1894f94f5.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "吉澤閑也",
+        "しずや",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "黄",
+        "紫"
+      ],
+      "kind": "name"
+    },
+    {
       "id": "tpl-e99cc9afd9",
       "title": "松田元太",
       "tags": [
@@ -1917,6 +2201,28 @@
       "updatedAt": "2026-08-26",
       "minAppVersion": "2.3.0",
       "fallbackFont": "Nikumaru",
+      "kind": "name"
+    },
+    {
+      "id": "tpl-793be2c740",
+      "title": "松田元太 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-793be2c740.png",
+      "fileUrl": "tpl-793be2c740.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "松田元太",
+        "げんた",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "青",
+        "紫"
+      ],
       "kind": "name"
     },
     {
@@ -1938,6 +2244,29 @@
       "kind": "name"
     },
     {
+      "id": "tpl-aac0fd7479",
+      "title": "七五三掛龍也 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-aac0fd7479.png",
+      "fileUrl": "tpl-aac0fd7479.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "七五三掛龍也",
+        "しめ",
+        "りゅうや",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "ピンク",
+        "紫"
+      ],
+      "kind": "name"
+    },
+    {
       "id": "tpl-b1c3f513c8",
       "title": "川島如恵留",
       "tags": [
@@ -1953,6 +2282,29 @@
       "updatedAt": "2026-08-26",
       "minAppVersion": "2.3.0",
       "fallbackFont": "Nikumaru",
+      "kind": "name"
+    },
+    {
+      "id": "tpl-1df754486d",
+      "title": "川島如恵留 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-1df754486d.png",
+      "fileUrl": "tpl-1df754486d.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "川島如恵留",
+        "のえる",
+        "ノエ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "白",
+        "紫"
+      ],
       "kind": "name"
     },
     {
@@ -1976,6 +2328,30 @@
       "minAppVersion": "2.3.0",
       "fallbackFont": "Nikumaru",
       "kind": "name"
+    },
+    {
+      "id": "tpl-dc10f6cb26",
+      "title": "トリプルカイト ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-dc10f6cb26.webp",
+      "fileUrl": "tpl-dc10f6cb26.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "Travis Japan",
+        "トラジャ",
+        "トリプルカイト",
+        "宮近海斗",
+        "中村海人",
+        "松倉海斗",
+        "ちゃか",
+        "ウミ",
+        "マチュ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-db90edf3e7",
@@ -2084,6 +2460,28 @@
       "kind": "name"
     },
     {
+      "id": "tpl-41e945e363",
+      "title": "中島健人 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-41e945e363.webp",
+      "fileUrl": "tpl-41e945e363.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "中島健人",
+        "けんてぃ",
+        "ケンティ",
+        "ハート",
+        "青",
+        "ブルー",
+        "定番",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-8baf00377e",
       "title": "けんてぃ（中島健人）バーンして",
       "thumbUrl": "thumb/tpl-8baf00377e.png",
@@ -2127,6 +2525,29 @@
       "kind": "name"
     },
     {
+      "id": "tpl-a4dffaf865",
+      "title": "髙橋海人 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-a4dffaf865.webp",
+      "fileUrl": "tpl-a4dffaf865.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "King & Prince",
+        "キンプリ",
+        "高橋海人",
+        "髙橋海人",
+        "かいと",
+        "青",
+        "ブルー",
+        "定番",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-a0e88cc9c8",
       "title": "れんれん（永瀬廉）お名前うちわ",
       "thumbUrl": "thumb/tpl-a0e88cc9c8.png",
@@ -2144,6 +2565,26 @@
         "定番"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-d29dcc0803",
+      "title": "永瀬廉 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-d29dcc0803.webp",
+      "fileUrl": "tpl-d29dcc0803.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "King & Prince",
+        "キンプリ",
+        "永瀬廉",
+        "れんれん",
+        "定番",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-73ec1f913c",
@@ -2247,6 +2688,24 @@
       "kind": "name"
     },
     {
+      "id": "tpl-68c6d87ce9",
+      "title": "ジェシー ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-68c6d87ce9.webp",
+      "fileUrl": "tpl-68c6d87ce9.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "SixTONES",
+        "ストーンズ",
+        "ジェシー",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-ca9917c049",
       "title": "京本大我 お名前うちわ",
       "thumbUrl": "thumb/tpl-ca9917c049.png",
@@ -2266,6 +2725,26 @@
       "kind": "name"
     },
     {
+      "id": "tpl-580775b49c",
+      "title": "京本大我 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-580775b49c.webp",
+      "fileUrl": "tpl-580775b49c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "SixTONES",
+        "ストーンズ",
+        "京本大我",
+        "きょも",
+        "たいが",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-7a66d00af1",
       "title": "松村北斗 お名前うちわ",
       "thumbUrl": "thumb/tpl-7a66d00af1.png",
@@ -2283,6 +2762,26 @@
         "お名前うちわ"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-78033bebdf",
+      "title": "松村北斗 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-78033bebdf.webp",
+      "fileUrl": "tpl-78033bebdf.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "SixTONES",
+        "ストーンズ",
+        "松村北斗",
+        "ほくと",
+        "ほっくん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-8e7571b3a0",
@@ -2305,6 +2804,27 @@
       "kind": "name"
     },
     {
+      "id": "tpl-80c6130666",
+      "title": "髙地優吾 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-80c6130666.webp",
+      "fileUrl": "tpl-80c6130666.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "SixTONES",
+        "ストーンズ",
+        "髙地優吾",
+        "高地優吾",
+        "ゆうご",
+        "こうち",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-0306d06c0b",
       "title": "森本慎太郎 お名前うちわ",
       "thumbUrl": "thumb/tpl-0306d06c0b.png",
@@ -2324,6 +2844,26 @@
       "kind": "name"
     },
     {
+      "id": "tpl-d2f17240aa",
+      "title": "森本慎太郎 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-d2f17240aa.webp",
+      "fileUrl": "tpl-d2f17240aa.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "SixTONES",
+        "ストーンズ",
+        "森本慎太郎",
+        "しんたろー",
+        "しんたろ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-462768569d",
       "title": "田中樹 お名前うちわ",
       "thumbUrl": "thumb/tpl-462768569d.png",
@@ -2340,6 +2880,25 @@
         "お名前うちわ"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-beec516d7c",
+      "title": "田中樹 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-beec516d7c.webp",
+      "fileUrl": "tpl-beec516d7c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "SixTONES",
+        "ストーンズ",
+        "田中樹",
+        "じゅり",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-29aeca31bc",
@@ -2376,6 +2935,27 @@
       "kind": "name"
     },
     {
+      "id": "tpl-fb76147ec5",
+      "title": "岩本照 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-fb76147ec5.png",
+      "fileUrl": "tpl-fb76147ec5.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "岩本照",
+        "ひかる",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "黄"
+      ],
+      "kind": "name"
+    },
+    {
       "id": "tpl-d11bf00147",
       "title": "深澤辰哉 お名前うちわ",
       "thumbUrl": "thumb/tpl-d11bf00147.png",
@@ -2395,6 +2975,28 @@
       "kind": "name"
     },
     {
+      "id": "tpl-fdc0c7237f",
+      "title": "深澤辰哉 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-fdc0c7237f.png",
+      "fileUrl": "tpl-fdc0c7237f.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "深澤辰哉",
+        "深沢辰哉",
+        "ふっか",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "紫"
+      ],
+      "kind": "name"
+    },
+    {
       "id": "tpl-952f8890c1",
       "title": "渡辺翔太 お名前うちわ",
       "thumbUrl": "thumb/tpl-952f8890c1.png",
@@ -2409,6 +3011,27 @@
         "しょっぴー",
         "名前入り",
         "お名前うちわ"
+      ],
+      "kind": "name"
+    },
+    {
+      "id": "tpl-2b227df5e5",
+      "title": "渡辺翔太 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2b227df5e5.png",
+      "fileUrl": "tpl-2b227df5e5.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "渡辺翔太",
+        "しょっぴー",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "青"
       ],
       "kind": "name"
     },
@@ -2432,6 +3055,28 @@
       "kind": "name"
     },
     {
+      "id": "tpl-bd517ef417",
+      "title": "向井康二 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-bd517ef417.png",
+      "fileUrl": "tpl-bd517ef417.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "向井康二",
+        "こうじ",
+        "こじ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "オレンジ"
+      ],
+      "kind": "name"
+    },
+    {
       "id": "tpl-64f28bece4",
       "title": "阿部亮平 お名前うちわ",
       "thumbUrl": "thumb/tpl-64f28bece4.png",
@@ -2450,6 +3095,27 @@
       "kind": "name"
     },
     {
+      "id": "tpl-2bb414df46",
+      "title": "阿部亮平 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2bb414df46.png",
+      "fileUrl": "tpl-2bb414df46.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "阿部亮平",
+        "あべちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "緑"
+      ],
+      "kind": "name"
+    },
+    {
       "id": "tpl-e81ef6488b",
       "title": "目黒蓮 お名前うちわ",
       "thumbUrl": "thumb/tpl-e81ef6488b.png",
@@ -2464,6 +3130,27 @@
         "めめ",
         "名前入り",
         "お名前うちわ"
+      ],
+      "kind": "name"
+    },
+    {
+      "id": "tpl-2b2c2dd1ac",
+      "title": "目黒蓮 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2b2c2dd1ac.png",
+      "fileUrl": "tpl-2b2c2dd1ac.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "目黒蓮",
+        "めめ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "黒"
       ],
       "kind": "name"
     },
@@ -2488,6 +3175,29 @@
       "kind": "name"
     },
     {
+      "id": "tpl-3c98ff9084",
+      "title": "宮舘涼太 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-3c98ff9084.png",
+      "fileUrl": "tpl-3c98ff9084.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "宮舘涼太",
+        "宮館涼太",
+        "だて様",
+        "だて",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "赤"
+      ],
+      "kind": "name"
+    },
+    {
       "id": "tpl-ee6e783c92",
       "title": "佐久間大介 お名前うちわ",
       "thumbUrl": "thumb/tpl-ee6e783c92.png",
@@ -2506,6 +3216,27 @@
       "kind": "name"
     },
     {
+      "id": "tpl-61446a7453",
+      "title": "佐久間大介 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-61446a7453.png",
+      "fileUrl": "tpl-61446a7453.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "佐久間大介",
+        "さっくん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "ピンク"
+      ],
+      "kind": "name"
+    },
+    {
       "id": "tpl-3d81f04465",
       "title": "ラウール お名前うちわ",
       "thumbUrl": "thumb/tpl-3d81f04465.png",
@@ -2520,6 +3251,27 @@
         "ラウ",
         "名前入り",
         "お名前うちわ"
+      ],
+      "kind": "name"
+    },
+    {
+      "id": "tpl-e944f228f0",
+      "title": "ラウール ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-e944f228f0.png",
+      "fileUrl": "tpl-e944f228f0.uchiwa",
+      "updatedAt": "2027-01-01",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "tags": [
+        "Snow Man",
+        "スノーマン",
+        "ラウール",
+        "ラウ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "白"
       ],
       "kind": "name"
     },
@@ -2558,6 +3310,27 @@
         "ちゃかくん"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-36ef54f4e4",
+      "title": "ちゃかくん（宮近海斗） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-36ef54f4e4.webp",
+      "fileUrl": "tpl-36ef54f4e4.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "Travis Japan",
+        "トラジャ",
+        "宮近海斗",
+        "ちゃか",
+        "ちゃかちゃん",
+        "ちゃかくん",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-2994d117de",
@@ -2679,6 +3452,24 @@
       "kind": "name"
     },
     {
+      "id": "tpl-943976d802",
+      "title": "中島健人（水色フチ） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-943976d802.webp",
+      "fileUrl": "tpl-943976d802.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "中島健人",
+        "けんてぃ",
+        "ケンティ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-9438919108",
       "title": "けんてぃ お名前うちわ",
       "thumbUrl": "thumb/tpl-9438919108.png",
@@ -2695,6 +3486,25 @@
         "ハート"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-e6b19e7485",
+      "title": "けんてぃ（中島健人） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-e6b19e7485.webp",
+      "fileUrl": "tpl-e6b19e7485.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "中島健人",
+        "けんてぃ",
+        "ケンティ",
+        "ハート",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-746c1dc99c",
@@ -3059,6 +3869,26 @@
       "kind": "name"
     },
     {
+      "id": "tpl-7a66d14340",
+      "title": "岩﨑大昇 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-7a66d14340.webp",
+      "fileUrl": "tpl-7a66d14340.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "KEY TO LIT",
+        "キテレツ",
+        "岩﨑大昇",
+        "岩崎大昇",
+        "たいしょう",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-b3230474a8",
       "title": "井上瑞稀 お名前うちわ",
       "thumbUrl": "thumb/tpl-b3230474a8.png",
@@ -3078,6 +3908,26 @@
       "kind": "name"
     },
     {
+      "id": "tpl-4a60688c8e",
+      "title": "井上瑞稀 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-4a60688c8e.webp",
+      "fileUrl": "tpl-4a60688c8e.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "KEY TO LIT",
+        "キテレツ",
+        "井上瑞稀",
+        "みずき",
+        "みじゅき",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-5784d3959f",
       "title": "中村嶺亜 お名前うちわ",
       "thumbUrl": "thumb/tpl-5784d3959f.png",
@@ -3095,6 +3945,26 @@
         "れあたん"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-f1b4498b3c",
+      "title": "中村嶺亜 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f1b4498b3c.webp",
+      "fileUrl": "tpl-f1b4498b3c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "KEY TO LIT",
+        "キテレツ",
+        "中村嶺亜",
+        "れいあ",
+        "れあたん",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-09033c1c50",
@@ -3117,6 +3987,27 @@
       "kind": "name"
     },
     {
+      "id": "tpl-8b2131f7bd",
+      "title": "猪狩蒼弥 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-8b2131f7bd.webp",
+      "fileUrl": "tpl-8b2131f7bd.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "KEY TO LIT",
+        "キテレツ",
+        "猪狩蒼弥",
+        "いがり",
+        "ガリさん",
+        "そうや",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-eb1b02ba9b",
       "title": "佐々木大光 お名前うちわ",
       "thumbUrl": "thumb/tpl-eb1b02ba9b.png",
@@ -3133,6 +4024,25 @@
         "たいこう"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-b202720ba4",
+      "title": "佐々木大光 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b202720ba4.webp",
+      "fileUrl": "tpl-b202720ba4.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "KEY TO LIT",
+        "キテレツ",
+        "佐々木大光",
+        "たいこう",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-0a864ffc1b",
@@ -3256,6 +4166,25 @@
       "kind": "name"
     },
     {
+      "id": "tpl-eff4aa7511",
+      "title": "西畑大吾 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-eff4aa7511.webp",
+      "fileUrl": "tpl-eff4aa7511.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "なにわ男子",
+        "西畑大吾",
+        "だいちゃん",
+        "だいご",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-a93008e86e",
       "title": "大西流星 お名前うちわ",
       "thumbUrl": "thumb/tpl-a93008e86e.png",
@@ -3274,6 +4203,25 @@
       "kind": "name"
     },
     {
+      "id": "tpl-b23152049b",
+      "title": "大西流星 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b23152049b.webp",
+      "fileUrl": "tpl-b23152049b.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "なにわ男子",
+        "大西流星",
+        "りゅちぇ",
+        "りゅうちぇ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-a03c6706c6",
       "title": "道枝駿佑 お名前うちわ",
       "thumbUrl": "thumb/tpl-a03c6706c6.png",
@@ -3289,6 +4237,24 @@
         "みっちー"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-b2b12c3c67",
+      "title": "道枝駿佑 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b2b12c3c67.webp",
+      "fileUrl": "tpl-b2b12c3c67.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "なにわ男子",
+        "道枝駿佑",
+        "みっちー",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-aee7f36f5b",
@@ -3309,6 +4275,25 @@
       "kind": "name"
     },
     {
+      "id": "tpl-26117b2275",
+      "title": "高橋恭平 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-26117b2275.webp",
+      "fileUrl": "tpl-26117b2275.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "なにわ男子",
+        "高橋恭平",
+        "きょうへい",
+        "きょへ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-23da88a30c",
       "title": "長尾謙杜 お名前うちわ",
       "thumbUrl": "thumb/tpl-23da88a30c.png",
@@ -3325,6 +4310,25 @@
         "ながお"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-cd6d8e056b",
+      "title": "長尾謙杜 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-cd6d8e056b.webp",
+      "fileUrl": "tpl-cd6d8e056b.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "なにわ男子",
+        "長尾謙杜",
+        "けんと",
+        "ながお",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-b54d488437",
@@ -3345,6 +4349,25 @@
       "kind": "name"
     },
     {
+      "id": "tpl-76ce675296",
+      "title": "藤原丈一郎 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-76ce675296.webp",
+      "fileUrl": "tpl-76ce675296.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "なにわ男子",
+        "藤原丈一郎",
+        "じょー",
+        "じょーくん",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-9a20ad4d10",
       "title": "大橋和也 お名前うちわ",
       "thumbUrl": "thumb/tpl-9a20ad4d10.png",
@@ -3361,6 +4384,25 @@
         "かずや"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-2a1435c18b",
+      "title": "大橋和也 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2a1435c18b.webp",
+      "fileUrl": "tpl-2a1435c18b.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "なにわ男子",
+        "大橋和也",
+        "はっすん",
+        "かずや",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-24e4138b6d",
@@ -3398,6 +4440,25 @@
       "kind": "name"
     },
     {
+      "id": "tpl-f896ed23dc",
+      "title": "山田涼介 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f896ed23dc.webp",
+      "fileUrl": "tpl-f896ed23dc.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "ハート",
+        "メンカラ",
+        "Hey! Say! JUMP",
+        "山田涼介",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-c6fbc0ebad",
       "title": "知念侑李 お名前うちわ",
       "thumbUrl": "thumb/tpl-c6fbc0ebad.png",
@@ -3416,6 +4477,25 @@
       "kind": "name"
     },
     {
+      "id": "tpl-0ff4be8913",
+      "title": "知念侑李 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-0ff4be8913.webp",
+      "fileUrl": "tpl-0ff4be8913.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "Hey! Say! JUMP",
+        "知念侑李",
+        "ちねん",
+        "ちーちゃん",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-7b26aff656",
       "title": "有岡大貴 お名前うちわ",
       "thumbUrl": "thumb/tpl-7b26aff656.png",
@@ -3432,6 +4512,25 @@
         "だいちゃん"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-ed4023e462",
+      "title": "有岡大貴 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-ed4023e462.webp",
+      "fileUrl": "tpl-ed4023e462.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "Hey! Say! JUMP",
+        "有岡大貴",
+        "ありおか",
+        "だいちゃん",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-ab5f9014ac",
@@ -3453,6 +4552,26 @@
       "kind": "name"
     },
     {
+      "id": "tpl-2944d9ee1e",
+      "title": "髙木雄也 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2944d9ee1e.webp",
+      "fileUrl": "tpl-2944d9ee1e.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "Hey! Say! JUMP",
+        "髙木雄也",
+        "高木雄也",
+        "たかき",
+        "ゆうや",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-bdfebf486c",
       "title": "伊野尾慧 お名前うちわ",
       "thumbUrl": "thumb/tpl-bdfebf486c.png",
@@ -3469,6 +4588,25 @@
         "いのちゃん"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-f6896c1df6",
+      "title": "伊野尾慧 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f6896c1df6.webp",
+      "fileUrl": "tpl-f6896c1df6.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "Hey! Say! JUMP",
+        "伊野尾慧",
+        "いのお",
+        "いのちゃん",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-de01d2db1c",
@@ -3489,6 +4627,25 @@
       "kind": "name"
     },
     {
+      "id": "tpl-cbbd24df7e",
+      "title": "八乙女光 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-cbbd24df7e.webp",
+      "fileUrl": "tpl-cbbd24df7e.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "Hey! Say! JUMP",
+        "八乙女光",
+        "やおとめ",
+        "ひかる",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-b8a6878bc8",
       "title": "薮宏太 お名前うちわ",
       "thumbUrl": "thumb/tpl-b8a6878bc8.png",
@@ -3506,6 +4663,26 @@
         "やぶちゃん"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-af050dc4c1",
+      "title": "薮宏太 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-af050dc4c1.webp",
+      "fileUrl": "tpl-af050dc4c1.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "Hey! Say! JUMP",
+        "薮宏太",
+        "藪宏太",
+        "やぶ",
+        "やぶちゃん",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-29b82d02de",
@@ -3577,6 +4754,30 @@
       "kind": "name"
     },
     {
+      "id": "tpl-cf418304c8",
+      "title": "ROIROM ぷくぷくグループ名うちわ",
+      "thumbUrl": "thumb/tpl-cf418304c8.webp",
+      "fileUrl": "tpl-cf418304c8.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "グループ名",
+        "ROIROM",
+        "ロイロム",
+        "キラキラ",
+        "ゴールド",
+        "本多大夢",
+        "ひろむ",
+        "浜川路己",
+        "ろい",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-f719acafbd",
       "title": "橋本良亮 お名前うちわ（ひらがな名字）",
       "thumbUrl": "thumb/tpl-f719acafbd.png",
@@ -3595,6 +4796,27 @@
         "はっしー"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-a6e1ee42e9",
+      "title": "橋本良亮 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-a6e1ee42e9.webp",
+      "fileUrl": "tpl-a6e1ee42e9.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "A.B.C-Z",
+        "ABC-Z",
+        "橋本良亮",
+        "はしもと",
+        "りょうすけ",
+        "はっしー",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-ed961faf7e",
@@ -3617,6 +4839,27 @@
       "kind": "name"
     },
     {
+      "id": "tpl-76668376ce",
+      "title": "戸塚祥太 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-76668376ce.webp",
+      "fileUrl": "tpl-76668376ce.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "A.B.C-Z",
+        "ABC-Z",
+        "戸塚祥太",
+        "とつか",
+        "しょうた",
+        "とっつー",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-bd03757bec",
       "title": "五関晃一 お名前うちわ（ひらがな名字）",
       "thumbUrl": "thumb/tpl-bd03757bec.png",
@@ -3637,6 +4880,27 @@
       "kind": "name"
     },
     {
+      "id": "tpl-9d61ae418c",
+      "title": "五関晃一 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-9d61ae418c.webp",
+      "fileUrl": "tpl-9d61ae418c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "A.B.C-Z",
+        "ABC-Z",
+        "五関晃一",
+        "ごせき",
+        "こういち",
+        "ごっち",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-11c1dad042",
       "title": "塚田僚一 お名前うちわ（ひらがな名字）",
       "thumbUrl": "thumb/tpl-11c1dad042.png",
@@ -3655,6 +4919,27 @@
         "つかちゃん"
       ],
       "kind": "name"
+    },
+    {
+      "id": "tpl-8d458f3782",
+      "title": "塚田僚一 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-8d458f3782.webp",
+      "fileUrl": "tpl-8d458f3782.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "名前入り",
+        "お名前うちわ",
+        "A.B.C-Z",
+        "ABC-Z",
+        "塚田僚一",
+        "つかだ",
+        "りょういち",
+        "つかちゃん",
+        "ぷくぷく"
+      ]
     },
     {
       "id": "tpl-bff6246031",
@@ -3889,358 +5174,6 @@
       "kind": "kanpe"
     },
     {
-      "id": "tpl-fb76147ec5",
-      "title": "岩本照 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-fb76147ec5.png",
-      "fileUrl": "tpl-fb76147ec5.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Snow Man",
-        "スノーマン",
-        "岩本照",
-        "ひかる",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "黄"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-fdc0c7237f",
-      "title": "深澤辰哉 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-fdc0c7237f.png",
-      "fileUrl": "tpl-fdc0c7237f.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Snow Man",
-        "スノーマン",
-        "深澤辰哉",
-        "深沢辰哉",
-        "ふっか",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "紫"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-e944f228f0",
-      "title": "ラウール ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-e944f228f0.png",
-      "fileUrl": "tpl-e944f228f0.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Snow Man",
-        "スノーマン",
-        "ラウール",
-        "ラウ",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "白"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-2b227df5e5",
-      "title": "渡辺翔太 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-2b227df5e5.png",
-      "fileUrl": "tpl-2b227df5e5.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Snow Man",
-        "スノーマン",
-        "渡辺翔太",
-        "しょっぴー",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "青"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-bd517ef417",
-      "title": "向井康二 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-bd517ef417.png",
-      "fileUrl": "tpl-bd517ef417.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Snow Man",
-        "スノーマン",
-        "向井康二",
-        "こうじ",
-        "こじ",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "オレンジ"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-2bb414df46",
-      "title": "阿部亮平 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-2bb414df46.png",
-      "fileUrl": "tpl-2bb414df46.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Snow Man",
-        "スノーマン",
-        "阿部亮平",
-        "あべちゃん",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "緑"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-2b2c2dd1ac",
-      "title": "目黒蓮 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-2b2c2dd1ac.png",
-      "fileUrl": "tpl-2b2c2dd1ac.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Snow Man",
-        "スノーマン",
-        "目黒蓮",
-        "めめ",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "黒"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-3c98ff9084",
-      "title": "宮舘涼太 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-3c98ff9084.png",
-      "fileUrl": "tpl-3c98ff9084.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Snow Man",
-        "スノーマン",
-        "宮舘涼太",
-        "宮館涼太",
-        "だて様",
-        "だて",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "赤"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-61446a7453",
-      "title": "佐久間大介 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-61446a7453.png",
-      "fileUrl": "tpl-61446a7453.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Snow Man",
-        "スノーマン",
-        "佐久間大介",
-        "さっくん",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "ピンク"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-1df754486d",
-      "title": "川島如恵留 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-1df754486d.png",
-      "fileUrl": "tpl-1df754486d.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Travis Japan",
-        "トラジャ",
-        "川島如恵留",
-        "のえる",
-        "ノエ",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "白",
-        "紫"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-aac0fd7479",
-      "title": "七五三掛龍也 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-aac0fd7479.png",
-      "fileUrl": "tpl-aac0fd7479.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Travis Japan",
-        "トラジャ",
-        "七五三掛龍也",
-        "しめ",
-        "りゅうや",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "ピンク",
-        "紫"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-b1894f94f5",
-      "title": "吉澤閑也 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-b1894f94f5.png",
-      "fileUrl": "tpl-b1894f94f5.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Travis Japan",
-        "トラジャ",
-        "吉澤閑也",
-        "しずや",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "黄",
-        "紫"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-3273a67f9e",
-      "title": "中村海人 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-3273a67f9e.png",
-      "fileUrl": "tpl-3273a67f9e.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Travis Japan",
-        "トラジャ",
-        "中村海人",
-        "ウミ",
-        "うみ",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "緑",
-        "紫"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-ab7f3ac7e1",
-      "title": "宮近海斗 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-ab7f3ac7e1.png",
-      "fileUrl": "tpl-ab7f3ac7e1.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Travis Japan",
-        "トラジャ",
-        "宮近海斗",
-        "ちゃか",
-        "チャカ",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "赤",
-        "紫"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-d386b09a16",
-      "title": "松倉海斗 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-d386b09a16.png",
-      "fileUrl": "tpl-d386b09a16.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Travis Japan",
-        "トラジャ",
-        "松倉海斗",
-        "マチュ",
-        "まつく",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "オレンジ",
-        "紫"
-      ],
-      "kind": "name"
-    },
-    {
-      "id": "tpl-793be2c740",
-      "title": "松田元太 ぷくぷくお名前うちわ",
-      "thumbUrl": "thumb/tpl-793be2c740.png",
-      "fileUrl": "tpl-793be2c740.uchiwa",
-      "updatedAt": "2027-01-01",
-      "minAppVersion": "2.14.0",
-      "fallbackFont": "Nikumaru",
-      "tags": [
-        "Travis Japan",
-        "トラジャ",
-        "松田元太",
-        "げんた",
-        "名前入り",
-        "お名前うちわ",
-        "ぷくぷく",
-        "メンカラ",
-        "青",
-        "紫"
-      ],
-      "kind": "name"
-    },
-    {
       "id": "tpl-cf54f00176",
       "title": "金村美玖（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-cf54f00176.png",
@@ -4264,6 +5197,30 @@
       ]
     },
     {
+      "id": "tpl-fff7285366",
+      "title": "金村美玖（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-fff7285366.webp",
+      "fileUrl": "tpl-fff7285366.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "金村美玖",
+        "かねむらみく",
+        "みく",
+        "おすし",
+        "おみく",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-6e20465a48",
       "title": "小坂菜緒（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-6e20465a48.png",
@@ -4283,6 +5240,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-c2898a1e26",
+      "title": "小坂菜緒（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-c2898a1e26.webp",
+      "fileUrl": "tpl-c2898a1e26.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "小坂菜緒",
+        "こさかなお",
+        "なお",
+        "こさかな",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4309,6 +5289,30 @@
       ]
     },
     {
+      "id": "tpl-9d6143806d",
+      "title": "上村ひなの（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-9d6143806d.webp",
+      "fileUrl": "tpl-9d6143806d.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "上村ひなの",
+        "かみむらひなの",
+        "ひなの",
+        "なのちゃん",
+        "ひなのなの",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-ba57da43af",
       "title": "髙橋未来虹（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-ba57da43af.png",
@@ -4329,6 +5333,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-538197046e",
+      "title": "髙橋未来虹（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-538197046e.webp",
+      "fileUrl": "tpl-538197046e.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "髙橋未来虹",
+        "たかはしみくに",
+        "みくに",
+        "みくにん",
+        "高橋未来虹",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4354,6 +5382,29 @@
       ]
     },
     {
+      "id": "tpl-446d2ef906",
+      "title": "石塚瑶季（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-446d2ef906.webp",
+      "fileUrl": "tpl-446d2ef906.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "石塚瑶季",
+        "いしづかたまき",
+        "たまき",
+        "たまちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-a26a8365b8",
       "title": "小西夏菜実（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-a26a8365b8.png",
@@ -4373,6 +5424,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-d5beefb047",
+      "title": "小西夏菜実（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-d5beefb047.webp",
+      "fileUrl": "tpl-d5beefb047.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "小西夏菜実",
+        "こにしななみ",
+        "ななみ",
+        "こにしん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4399,6 +5473,30 @@
       ]
     },
     {
+      "id": "tpl-db65c734f5",
+      "title": "清水理央（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-db65c734f5.webp",
+      "fileUrl": "tpl-db65c734f5.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "清水理央",
+        "しみずりお",
+        "りお",
+        "りおたむ",
+        "りーお",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-083dee132e",
       "title": "正源司陽子（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-083dee132e.png",
@@ -4419,6 +5517,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-d0fc1d796d",
+      "title": "正源司陽子（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-d0fc1d796d.webp",
+      "fileUrl": "tpl-d0fc1d796d.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "正源司陽子",
+        "しょうげんじようこ",
+        "ようこ",
+        "しょげこ",
+        "よーこ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4445,6 +5567,30 @@
       ]
     },
     {
+      "id": "tpl-c4fe520f4c",
+      "title": "竹内希来里（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-c4fe520f4c.webp",
+      "fileUrl": "tpl-c4fe520f4c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "竹内希来里",
+        "たけうちきらり",
+        "きらり",
+        "きらりんちょ",
+        "きらりん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-63b623884a",
       "title": "平尾帆夏（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-63b623884a.png",
@@ -4464,6 +5610,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-53af24c893",
+      "title": "平尾帆夏（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-53af24c893.webp",
+      "fileUrl": "tpl-53af24c893.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "平尾帆夏",
+        "ひらおほのか",
+        "ほのか",
+        "ひらほー",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4490,6 +5659,30 @@
       ]
     },
     {
+      "id": "tpl-6ddb2eacd4",
+      "title": "平岡海月（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-6ddb2eacd4.webp",
+      "fileUrl": "tpl-6ddb2eacd4.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "平岡海月",
+        "ひらおかみつき",
+        "みつき",
+        "みっちゃん",
+        "くらげ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-b1f16b1d86",
       "title": "藤嶌果歩（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-b1f16b1d86.png",
@@ -4510,6 +5703,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-e6dff9c41c",
+      "title": "藤嶌果歩（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-e6dff9c41c.webp",
+      "fileUrl": "tpl-e6dff9c41c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "藤嶌果歩",
+        "ふじしまかほ",
+        "かほ",
+        "かほりん",
+        "藤島果歩",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4536,6 +5753,30 @@
       ]
     },
     {
+      "id": "tpl-6d56d60b1c",
+      "title": "宮地すみれ（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-6d56d60b1c.webp",
+      "fileUrl": "tpl-6d56d60b1c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "宮地すみれ",
+        "みやちすみれ",
+        "すみれ",
+        "すみこ",
+        "すみレジェンド",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-3f507f0cc3",
       "title": "山下葉留花（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-3f507f0cc3.png",
@@ -4555,6 +5796,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-c59b9c63f8",
+      "title": "山下葉留花（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-c59b9c63f8.webp",
+      "fileUrl": "tpl-c59b9c63f8.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "山下葉留花",
+        "やましたはるか",
+        "はるか",
+        "はるはる",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4581,6 +5845,30 @@
       ]
     },
     {
+      "id": "tpl-95e672aa5d",
+      "title": "渡辺莉奈（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-95e672aa5d.webp",
+      "fileUrl": "tpl-95e672aa5d.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "渡辺莉奈",
+        "わたなべりな",
+        "りな",
+        "りなし",
+        "べりな",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-4c83ced345",
       "title": "大田美月（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-4c83ced345.png",
@@ -4600,6 +5888,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-16148af5ea",
+      "title": "大田美月（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-16148af5ea.webp",
+      "fileUrl": "tpl-16148af5ea.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "大田美月",
+        "おおたみづき",
+        "みづき",
+        "みーちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4625,6 +5936,29 @@
       ]
     },
     {
+      "id": "tpl-6f05a7078f",
+      "title": "大野愛実（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-6f05a7078f.webp",
+      "fileUrl": "tpl-6f05a7078f.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "大野愛実",
+        "おおのまなみ",
+        "まなみ",
+        "まなみん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-8aa12735c0",
       "title": "片山紗希（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-8aa12735c0.png",
@@ -4647,6 +5981,29 @@
       ]
     },
     {
+      "id": "tpl-44384f2100",
+      "title": "片山紗希（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-44384f2100.webp",
+      "fileUrl": "tpl-44384f2100.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "片山紗希",
+        "かたやまさき",
+        "さき",
+        "さきてぃ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-aef9675eb3",
       "title": "蔵盛妃那乃（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-aef9675eb3.png",
@@ -4666,6 +6023,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-848f148b0b",
+      "title": "蔵盛妃那乃（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-848f148b0b.webp",
+      "fileUrl": "tpl-848f148b0b.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "蔵盛妃那乃",
+        "くらもりひなの",
+        "ひなの",
+        "ひなのん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4692,6 +6072,30 @@
       ]
     },
     {
+      "id": "tpl-f37b7e74d9",
+      "title": "坂井新奈（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f37b7e74d9.webp",
+      "fileUrl": "tpl-f37b7e74d9.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "坂井新奈",
+        "さかいにいな",
+        "にいな",
+        "にぃたん",
+        "にーな",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-c820b606b8",
       "title": "佐藤優羽（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-c820b606b8.png",
@@ -4712,6 +6116,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-d50e3f12d0",
+      "title": "佐藤優羽（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-d50e3f12d0.webp",
+      "fileUrl": "tpl-d50e3f12d0.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "佐藤優羽",
+        "さとうゆう",
+        "ゆう",
+        "ゆうちゃん",
+        "さとうゆ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4737,6 +6165,29 @@
       ]
     },
     {
+      "id": "tpl-aac09ea632",
+      "title": "下田衣珠季（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-aac09ea632.webp",
+      "fileUrl": "tpl-aac09ea632.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "下田衣珠季",
+        "しもだいずき",
+        "いずき",
+        "いずきち",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-336a0e0dc4",
       "title": "高井俐香（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-336a0e0dc4.png",
@@ -4756,6 +6207,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-831b99788d",
+      "title": "高井俐香（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-831b99788d.webp",
+      "fileUrl": "tpl-831b99788d.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "高井俐香",
+        "たかいりか",
+        "りか",
+        "りかたん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4781,6 +6255,29 @@
       ]
     },
     {
+      "id": "tpl-2c04bec165",
+      "title": "鶴崎仁香（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2c04bec165.webp",
+      "fileUrl": "tpl-2c04bec165.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "鶴崎仁香",
+        "つるさきにこ",
+        "にこ",
+        "にこちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-c52b75da26",
       "title": "松尾桜（日向坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-c52b75da26.png",
@@ -4803,6 +6300,29 @@
       ]
     },
     {
+      "id": "tpl-bdf13f934a",
+      "title": "松尾桜（日向坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-bdf13f934a.webp",
+      "fileUrl": "tpl-bdf13f934a.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "日向坂46",
+        "日向坂",
+        "坂道",
+        "松尾桜",
+        "まつおさくら",
+        "さくら",
+        "さくらぶりー",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-dc5e0d426b",
       "title": "岩本蓮加（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-dc5e0d426b.png",
@@ -4822,6 +6342,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-4d476e708d",
+      "title": "岩本蓮加（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-4d476e708d.webp",
+      "fileUrl": "tpl-4d476e708d.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "岩本蓮加",
+        "いわもとれんか",
+        "れんか",
+        "れんたん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4849,6 +6392,31 @@
       ]
     },
     {
+      "id": "tpl-05fc4edef4",
+      "title": "遠藤さくら（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-05fc4edef4.webp",
+      "fileUrl": "tpl-05fc4edef4.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "遠藤さくら",
+        "えんどうさくら",
+        "さくら",
+        "さくちゃん",
+        "えんさく",
+        "えんぴー",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-bc8c2c5823",
       "title": "賀喜遥香（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-bc8c2c5823.png",
@@ -4868,6 +6436,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-67f8aa5656",
+      "title": "賀喜遥香（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-67f8aa5656.webp",
+      "fileUrl": "tpl-67f8aa5656.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "賀喜遥香",
+        "かきはるか",
+        "はるか",
+        "かっきー",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4893,6 +6484,29 @@
       ]
     },
     {
+      "id": "tpl-d1ad839107",
+      "title": "金川紗耶（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-d1ad839107.webp",
+      "fileUrl": "tpl-d1ad839107.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "金川紗耶",
+        "かながわさや",
+        "さや",
+        "やんちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-a351dc476f",
       "title": "黒見明香（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-a351dc476f.png",
@@ -4912,6 +6526,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-c8d053e205",
+      "title": "黒見明香（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-c8d053e205.webp",
+      "fileUrl": "tpl-c8d053e205.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "黒見明香",
+        "くろみはるか",
+        "はるか",
+        "くろみん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -4938,6 +6575,30 @@
       ]
     },
     {
+      "id": "tpl-74229d192c",
+      "title": "柴田柚菜（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-74229d192c.webp",
+      "fileUrl": "tpl-74229d192c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "柴田柚菜",
+        "しばたゆな",
+        "ゆな",
+        "ゆんちゃん",
+        "ゆなちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-11e4d354a2",
       "title": "田村真佑（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-11e4d354a2.png",
@@ -4960,6 +6621,29 @@
       ]
     },
     {
+      "id": "tpl-8b0530fe1d",
+      "title": "田村真佑（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-8b0530fe1d.webp",
+      "fileUrl": "tpl-8b0530fe1d.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "田村真佑",
+        "たむらまゆ",
+        "まゆ",
+        "まゆたん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-abc1f68a7e",
       "title": "筒井あやめ（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-abc1f68a7e.png",
@@ -4979,6 +6663,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-0ba3e695a1",
+      "title": "筒井あやめ（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-0ba3e695a1.webp",
+      "fileUrl": "tpl-0ba3e695a1.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "筒井あやめ",
+        "つついあやめ",
+        "あやめ",
+        "あやめん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5005,6 +6712,30 @@
       ]
     },
     {
+      "id": "tpl-0d8bb18b35",
+      "title": "林瑠奈（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-0d8bb18b35.webp",
+      "fileUrl": "tpl-0d8bb18b35.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "林瑠奈",
+        "はやしるな",
+        "るな",
+        "るなちゃん",
+        "るなぴ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-ca82060171",
       "title": "弓木奈於（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-ca82060171.png",
@@ -5025,6 +6756,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-1c3e8a86e0",
+      "title": "弓木奈於（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-1c3e8a86e0.webp",
+      "fileUrl": "tpl-1c3e8a86e0.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "弓木奈於",
+        "ゆみきなお",
+        "なお",
+        "ゆみっきー",
+        "弓木ちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5050,6 +6805,29 @@
       ]
     },
     {
+      "id": "tpl-504a0ff344",
+      "title": "五百城茉央（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-504a0ff344.webp",
+      "fileUrl": "tpl-504a0ff344.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "五百城茉央",
+        "いおきまお",
+        "まお",
+        "いおちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-7f04dff693",
       "title": "池田瑛紗（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-7f04dff693.png",
@@ -5069,6 +6847,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-552ff9964d",
+      "title": "池田瑛紗（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-552ff9964d.webp",
+      "fileUrl": "tpl-552ff9964d.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "池田瑛紗",
+        "いけだてれさ",
+        "てれさ",
+        "てれぱん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5095,6 +6896,30 @@
       ]
     },
     {
+      "id": "tpl-66a975af3a",
+      "title": "一ノ瀬美空（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-66a975af3a.webp",
+      "fileUrl": "tpl-66a975af3a.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "一ノ瀬美空",
+        "いちのせみく",
+        "みく",
+        "くぅちゃん",
+        "みーきゅん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-a9c60903af",
       "title": "井上和（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-a9c60903af.png",
@@ -5114,6 +6939,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-bd35a24759",
+      "title": "井上和（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-bd35a24759.webp",
+      "fileUrl": "tpl-bd35a24759.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "井上和",
+        "いのうえなぎ",
+        "なぎ",
+        "にゃぎ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5139,6 +6987,29 @@
       ]
     },
     {
+      "id": "tpl-866be98a03",
+      "title": "岡本姫奈（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-866be98a03.webp",
+      "fileUrl": "tpl-866be98a03.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "岡本姫奈",
+        "おかもとひな",
+        "ひな",
+        "おかひな",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-12e59bce7f",
       "title": "小川彩（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-12e59bce7f.png",
@@ -5161,6 +7032,29 @@
       ]
     },
     {
+      "id": "tpl-15089a1ffd",
+      "title": "小川彩（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-15089a1ffd.webp",
+      "fileUrl": "tpl-15089a1ffd.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "小川彩",
+        "おがわあや",
+        "あや",
+        "あーや",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-c74a8987b7",
       "title": "奥田いろは（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-c74a8987b7.png",
@@ -5180,6 +7074,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-870bf74602",
+      "title": "奥田いろは（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-870bf74602.webp",
+      "fileUrl": "tpl-870bf74602.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "奥田いろは",
+        "おくだいろは",
+        "いろは",
+        "いろはちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5206,6 +7123,30 @@
       ]
     },
     {
+      "id": "tpl-aa5cdc6827",
+      "title": "川﨑桜（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-aa5cdc6827.webp",
+      "fileUrl": "tpl-aa5cdc6827.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "川﨑桜",
+        "かわさきさくら",
+        "さくら",
+        "さくたん",
+        "川崎桜",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-0e8f7eba8e",
       "title": "菅原咲月（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-0e8f7eba8e.png",
@@ -5225,6 +7166,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-0f40282c12",
+      "title": "菅原咲月（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-0f40282c12.webp",
+      "fileUrl": "tpl-0f40282c12.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "菅原咲月",
+        "すがわらさつき",
+        "さつき",
+        "さっちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5251,6 +7215,30 @@
       ]
     },
     {
+      "id": "tpl-a3dd9e417e",
+      "title": "冨里奈央（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-a3dd9e417e.webp",
+      "fileUrl": "tpl-a3dd9e417e.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "冨里奈央",
+        "とみさとなお",
+        "なお",
+        "なおなお",
+        "富里奈央",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-c6403fe043",
       "title": "中西アルノ（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-c6403fe043.png",
@@ -5270,6 +7258,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-d5c3d663f9",
+      "title": "中西アルノ（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-d5c3d663f9.webp",
+      "fileUrl": "tpl-d5c3d663f9.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "中西アルノ",
+        "なかにしあるの",
+        "あるの",
+        "あるさん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5295,6 +7306,29 @@
       ]
     },
     {
+      "id": "tpl-794900b258",
+      "title": "愛宕心響（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-794900b258.webp",
+      "fileUrl": "tpl-794900b258.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "愛宕心響",
+        "あたごここね",
+        "ここね",
+        "ここねん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-a7118ef007",
       "title": "大越ひなの（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-a7118ef007.png",
@@ -5314,6 +7348,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-c2a89dc472",
+      "title": "大越ひなの（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-c2a89dc472.webp",
+      "fileUrl": "tpl-c2a89dc472.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "大越ひなの",
+        "おおこしひなの",
+        "ひなの",
+        "ひなのちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5340,6 +7397,30 @@
       ]
     },
     {
+      "id": "tpl-1929a46323",
+      "title": "小津玲奈（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-1929a46323.webp",
+      "fileUrl": "tpl-1929a46323.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "小津玲奈",
+        "おづれいな",
+        "れいな",
+        "おづちゃん",
+        "おずれな",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-b515eb6f91",
       "title": "海邉朱莉（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-b515eb6f91.png",
@@ -5360,6 +7441,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-81592a5bca",
+      "title": "海邉朱莉（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-81592a5bca.webp",
+      "fileUrl": "tpl-81592a5bca.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "海邉朱莉",
+        "かいべあかり",
+        "あかり",
+        "あかりん",
+        "海辺朱莉",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5385,6 +7490,29 @@
       ]
     },
     {
+      "id": "tpl-e4c108ba76",
+      "title": "川端晃菜（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-e4c108ba76.webp",
+      "fileUrl": "tpl-e4c108ba76.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "川端晃菜",
+        "かわばたひな",
+        "ひな",
+        "ひーつん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-f91986329f",
       "title": "鈴木佑捺（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-f91986329f.png",
@@ -5404,6 +7532,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-e4fe07c5db",
+      "title": "鈴木佑捺（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-e4fe07c5db.webp",
+      "fileUrl": "tpl-e4fe07c5db.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "鈴木佑捺",
+        "すずきゆうな",
+        "ゆうな",
+        "ゆうちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5429,6 +7580,29 @@
       ]
     },
     {
+      "id": "tpl-17201108a0",
+      "title": "瀬戸口心月（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-17201108a0.webp",
+      "fileUrl": "tpl-17201108a0.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "瀬戸口心月",
+        "せとぐちみつき",
+        "みつき",
+        "みつきちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-e69ceb66cf",
       "title": "長嶋凛桜（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-e69ceb66cf.png",
@@ -5448,6 +7622,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-6bf248a619",
+      "title": "長嶋凛桜（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-6bf248a619.webp",
+      "fileUrl": "tpl-6bf248a619.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "長嶋凛桜",
+        "ながしまりお",
+        "りお",
+        "りおたん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5473,6 +7670,29 @@
       ]
     },
     {
+      "id": "tpl-f8de52215e",
+      "title": "増田三莉音（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f8de52215e.webp",
+      "fileUrl": "tpl-f8de52215e.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "増田三莉音",
+        "ますだみりね",
+        "みりね",
+        "みりねちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-e519074d21",
       "title": "森平麗心（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-e519074d21.png",
@@ -5495,6 +7715,29 @@
       ]
     },
     {
+      "id": "tpl-29a03dc0a1",
+      "title": "森平麗心（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-29a03dc0a1.webp",
+      "fileUrl": "tpl-29a03dc0a1.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "森平麗心",
+        "もりひらうるみ",
+        "うるみ",
+        "うるみん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-e14464995d",
       "title": "矢田萌華（乃木坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-e14464995d.png",
@@ -5514,6 +7757,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-e12219e0e3",
+      "title": "矢田萌華（乃木坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-e12219e0e3.webp",
+      "fileUrl": "tpl-e12219e0e3.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "乃木坂46",
+        "乃木坂",
+        "坂道",
+        "矢田萌華",
+        "やだもえか",
+        "もえか",
+        "矢田ちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5540,6 +7806,30 @@
       ]
     },
     {
+      "id": "tpl-2d1af849be",
+      "title": "遠藤光莉（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2d1af849be.webp",
+      "fileUrl": "tpl-2d1af849be.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "遠藤光莉",
+        "えんどうひかり",
+        "ひかり",
+        "ひかりん",
+        "えんぴか",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-e61a119f0c",
       "title": "大園玲（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-e61a119f0c.png",
@@ -5559,6 +7849,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-2877c5ae9e",
+      "title": "大園玲（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2877c5ae9e.webp",
+      "fileUrl": "tpl-2877c5ae9e.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "大園玲",
+        "おおぞのれい",
+        "れい",
+        "玲ちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5584,6 +7897,29 @@
       ]
     },
     {
+      "id": "tpl-61adc9bb29",
+      "title": "大沼晶保（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-61adc9bb29.webp",
+      "fileUrl": "tpl-61adc9bb29.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "大沼晶保",
+        "おおぬまあきほ",
+        "あきほ",
+        "あきぽ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-24d8e67f2e",
       "title": "幸阪茉里乃（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-24d8e67f2e.png",
@@ -5603,6 +7939,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-2592697a42",
+      "title": "幸阪茉里乃（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-2592697a42.webp",
+      "fileUrl": "tpl-2592697a42.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "幸阪茉里乃",
+        "こうさかまりの",
+        "まりの",
+        "まりのん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5628,6 +7987,29 @@
       ]
     },
     {
+      "id": "tpl-39d92936d7",
+      "title": "藤吉夏鈴（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-39d92936d7.webp",
+      "fileUrl": "tpl-39d92936d7.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "藤吉夏鈴",
+        "ふじよしかりん",
+        "かりん",
+        "かりんちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-bd5f27417b",
       "title": "森田ひかる（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-bd5f27417b.png",
@@ -5650,6 +8032,29 @@
       ]
     },
     {
+      "id": "tpl-21517c82f3",
+      "title": "森田ひかる（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-21517c82f3.webp",
+      "fileUrl": "tpl-21517c82f3.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "森田ひかる",
+        "もりたひかる",
+        "ひかる",
+        "るんちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-923281fb56",
       "title": "守屋麗奈（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-923281fb56.png",
@@ -5669,6 +8074,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-41f58cc9b4",
+      "title": "守屋麗奈（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-41f58cc9b4.webp",
+      "fileUrl": "tpl-41f58cc9b4.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "守屋麗奈",
+        "もりやれな",
+        "れな",
+        "れなぁ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5695,6 +8123,30 @@
       ]
     },
     {
+      "id": "tpl-f539ece251",
+      "title": "山﨑天（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f539ece251.webp",
+      "fileUrl": "tpl-f539ece251.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "山﨑天",
+        "やまさきてん",
+        "てん",
+        "てんちゃん",
+        "山崎天",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-6e9a1cee67",
       "title": "石森璃花（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-6e9a1cee67.png",
@@ -5715,6 +8167,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-cc0d620374",
+      "title": "石森璃花（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-cc0d620374.webp",
+      "fileUrl": "tpl-cc0d620374.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "石森璃花",
+        "いしもりりか",
+        "りか",
+        "りかちゃん",
+        "りかたん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5741,6 +8217,30 @@
       ]
     },
     {
+      "id": "tpl-068834889e",
+      "title": "遠藤理子（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-068834889e.webp",
+      "fileUrl": "tpl-068834889e.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "遠藤理子",
+        "えんどうりこ",
+        "りこ",
+        "えんりこ",
+        "りこちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-54c4bfb8fe",
       "title": "小田倉麗奈（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-54c4bfb8fe.png",
@@ -5760,6 +8260,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-3bd5e56ea8",
+      "title": "小田倉麗奈（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-3bd5e56ea8.webp",
+      "fileUrl": "tpl-3bd5e56ea8.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "小田倉麗奈",
+        "おだくられいな",
+        "れいな",
+        "れいなちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5786,6 +8309,30 @@
       ]
     },
     {
+      "id": "tpl-84c04ff0a6",
+      "title": "小島凪紗（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-84c04ff0a6.webp",
+      "fileUrl": "tpl-84c04ff0a6.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "小島凪紗",
+        "こじまなぎさ",
+        "なぎさ",
+        "こんなぎ",
+        "なぎさちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-f5f78126c8",
       "title": "谷口愛季（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-f5f78126c8.png",
@@ -5805,6 +8352,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-fef4a7addf",
+      "title": "谷口愛季（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-fef4a7addf.webp",
+      "fileUrl": "tpl-fef4a7addf.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "谷口愛季",
+        "たにぐちあいり",
+        "あいり",
+        "あいりちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5831,6 +8401,30 @@
       ]
     },
     {
+      "id": "tpl-96a1895c99",
+      "title": "中嶋優月（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-96a1895c99.webp",
+      "fileUrl": "tpl-96a1895c99.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "中嶋優月",
+        "なかしまゆづき",
+        "ゆづき",
+        "ゆーづ",
+        "ゆづ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-36ca614311",
       "title": "的野美青（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-36ca614311.png",
@@ -5853,6 +8447,29 @@
       ]
     },
     {
+      "id": "tpl-66a8831742",
+      "title": "的野美青（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-66a8831742.webp",
+      "fileUrl": "tpl-66a8831742.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "的野美青",
+        "まとのみお",
+        "みお",
+        "みおちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-355d73d38e",
       "title": "向井純葉（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-355d73d38e.png",
@@ -5872,6 +8489,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-de70385b7a",
+      "title": "向井純葉（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-de70385b7a.webp",
+      "fileUrl": "tpl-de70385b7a.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "向井純葉",
+        "むかいいとは",
+        "いとは",
+        "いとちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5898,6 +8538,30 @@
       ]
     },
     {
+      "id": "tpl-67b4db529a",
+      "title": "村井優（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-67b4db529a.webp",
+      "fileUrl": "tpl-67b4db529a.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "村井優",
+        "むらいゆう",
+        "ゆう",
+        "むらいゆ",
+        "ゆうちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-89558cf559",
       "title": "村山美羽（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-89558cf559.png",
@@ -5917,6 +8581,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-584182c986",
+      "title": "村山美羽（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-584182c986.webp",
+      "fileUrl": "tpl-584182c986.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "村山美羽",
+        "むらやまみう",
+        "みう",
+        "みうちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5942,6 +8629,29 @@
       ]
     },
     {
+      "id": "tpl-52bf7a493d",
+      "title": "山下瞳月（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-52bf7a493d.webp",
+      "fileUrl": "tpl-52bf7a493d.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "山下瞳月",
+        "やましたしづき",
+        "しづき",
+        "しーちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-9554a0bb83",
       "title": "浅井恋乃未（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-9554a0bb83.png",
@@ -5961,6 +8671,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-aefe54a6a7",
+      "title": "浅井恋乃未（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-aefe54a6a7.webp",
+      "fileUrl": "tpl-aefe54a6a7.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "浅井恋乃未",
+        "あさいこのみ",
+        "このみ",
+        "このみん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -5986,6 +8719,29 @@
       ]
     },
     {
+      "id": "tpl-8e6b563ee0",
+      "title": "稲熊ひな（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-8e6b563ee0.webp",
+      "fileUrl": "tpl-8e6b563ee0.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "稲熊ひな",
+        "いなぐまひな",
+        "ひな",
+        "ひなちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-5400262c56",
       "title": "勝又春（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-5400262c56.png",
@@ -6005,6 +8761,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-e2801f9bd1",
+      "title": "勝又春（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-e2801f9bd1.webp",
+      "fileUrl": "tpl-e2801f9bd1.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "勝又春",
+        "かつまたはる",
+        "はる",
+        "はるちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6030,6 +8809,29 @@
       ]
     },
     {
+      "id": "tpl-ea72200349",
+      "title": "佐藤愛桜（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-ea72200349.webp",
+      "fileUrl": "tpl-ea72200349.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "佐藤愛桜",
+        "さとうねお",
+        "ねお",
+        "ねおちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-3d8afe95ae",
       "title": "中川智尋（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-3d8afe95ae.png",
@@ -6049,6 +8851,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-f7e844ed45",
+      "title": "中川智尋（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f7e844ed45.webp",
+      "fileUrl": "tpl-f7e844ed45.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "中川智尋",
+        "なかがわちひろ",
+        "ちひろ",
+        "ちーたん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6074,6 +8899,29 @@
       ]
     },
     {
+      "id": "tpl-6e61db8e26",
+      "title": "松本和子（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-6e61db8e26.webp",
+      "fileUrl": "tpl-6e61db8e26.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "松本和子",
+        "まつもとわこ",
+        "わこ",
+        "わこち",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-cea3cda9df",
       "title": "目黒陽色（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-cea3cda9df.png",
@@ -6093,6 +8941,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-5cfaa45822",
+      "title": "目黒陽色（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-5cfaa45822.webp",
+      "fileUrl": "tpl-5cfaa45822.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "目黒陽色",
+        "めぐろひいろ",
+        "ひいろ",
+        "ひいちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6118,6 +8989,29 @@
       ]
     },
     {
+      "id": "tpl-44cf289fae",
+      "title": "山川宇衣（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-44cf289fae.webp",
+      "fileUrl": "tpl-44cf289fae.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "山川宇衣",
+        "やまかわうい",
+        "うい",
+        "ういちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-dfbc84950c",
       "title": "山田桃実（櫻坂46）名前うちわ",
       "thumbUrl": "thumb/tpl-dfbc84950c.png",
@@ -6137,6 +9031,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-b8f24ada3f",
+      "title": "山田桃実（櫻坂46） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b8f24ada3f.webp",
+      "fileUrl": "tpl-b8f24ada3f.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "櫻坂46",
+        "櫻坂",
+        "坂道",
+        "山田桃実",
+        "やまだももみ",
+        "ももみ",
+        "ももちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6161,6 +9078,28 @@
       ]
     },
     {
+      "id": "tpl-b4706ee83b",
+      "title": "岩城星那（LIL LEAGUE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b4706ee83b.webp",
+      "fileUrl": "tpl-b4706ee83b.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "LIL LEAGUE",
+        "リルリーグ",
+        "LDH",
+        "岩城星那",
+        "いわきせな",
+        "せな",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-cc57e8a6c5",
       "title": "中村竜大（LIL LEAGUE）名前うちわ",
       "thumbUrl": "thumb/tpl-cc57e8a6c5.png",
@@ -6179,6 +9118,28 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-33acdd5bb6",
+      "title": "中村竜大（LIL LEAGUE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-33acdd5bb6.webp",
+      "fileUrl": "tpl-33acdd5bb6.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "LIL LEAGUE",
+        "リルリーグ",
+        "LDH",
+        "中村竜大",
+        "なかむらたつひろ",
+        "たつひろ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6203,6 +9164,28 @@
       ]
     },
     {
+      "id": "tpl-ff25e366a5",
+      "title": "山田晃大（LIL LEAGUE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-ff25e366a5.webp",
+      "fileUrl": "tpl-ff25e366a5.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "LIL LEAGUE",
+        "リルリーグ",
+        "LDH",
+        "山田晃大",
+        "やまだこうだい",
+        "こうだい",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-91acce554c",
       "title": "岡尾真虎（LIL LEAGUE）名前うちわ",
       "thumbUrl": "thumb/tpl-91acce554c.png",
@@ -6221,6 +9204,28 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-7cb4f36392",
+      "title": "岡尾真虎（LIL LEAGUE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-7cb4f36392.webp",
+      "fileUrl": "tpl-7cb4f36392.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "LIL LEAGUE",
+        "リルリーグ",
+        "LDH",
+        "岡尾真虎",
+        "おかおまとら",
+        "まとら",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6245,6 +9250,28 @@
       ]
     },
     {
+      "id": "tpl-7728688aa5",
+      "title": "百田隼麻（LIL LEAGUE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-7728688aa5.webp",
+      "fileUrl": "tpl-7728688aa5.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "LIL LEAGUE",
+        "リルリーグ",
+        "LDH",
+        "百田隼麻",
+        "ももだはいま",
+        "はいま",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-5a43bf7f38",
       "title": "難波碧空（LIL LEAGUE）名前うちわ",
       "thumbUrl": "thumb/tpl-5a43bf7f38.png",
@@ -6263,6 +9290,28 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-18b5768ab4",
+      "title": "難波碧空（LIL LEAGUE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-18b5768ab4.webp",
+      "fileUrl": "tpl-18b5768ab4.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "LIL LEAGUE",
+        "リルリーグ",
+        "LDH",
+        "難波碧空",
+        "なんばそら",
+        "そら",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6289,6 +9338,30 @@
       ]
     },
     {
+      "id": "tpl-364e369acf",
+      "title": "小林直己（三代目 J SOUL BROTHERS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-364e369acf.webp",
+      "fileUrl": "tpl-364e369acf.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "三代目 J SOUL BROTHERS",
+        "三代目JSB",
+        "三代目",
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "小林直己",
+        "こばやしなおき",
+        "なおき",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-1f6cb40875",
       "title": "山下健二郎（三代目 J SOUL BROTHERS）名前うちわ",
       "thumbUrl": "thumb/tpl-1f6cb40875.png",
@@ -6307,6 +9380,28 @@
         "けんじろう",
         "名前入り",
         "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-58d43dbb03",
+      "title": "山下健二郎（三代目 J SOUL BROTHERS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-58d43dbb03.webp",
+      "fileUrl": "tpl-58d43dbb03.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "三代目 J SOUL BROTHERS",
+        "三代目JSB",
+        "三代目",
+        "LDH",
+        "山下健二郎",
+        "やましたけんじろう",
+        "けんじろう",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6331,6 +9426,28 @@
       ]
     },
     {
+      "id": "tpl-c805b58e5d",
+      "title": "岩田剛典（三代目 J SOUL BROTHERS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-c805b58e5d.webp",
+      "fileUrl": "tpl-c805b58e5d.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "三代目 J SOUL BROTHERS",
+        "三代目JSB",
+        "三代目",
+        "LDH",
+        "岩田剛典",
+        "いわたたかのり",
+        "たかのり",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-0063f2f545",
       "title": "今市隆二（三代目 J SOUL BROTHERS）名前うちわ",
       "thumbUrl": "thumb/tpl-0063f2f545.png",
@@ -6349,6 +9466,28 @@
         "りゅうじ",
         "名前入り",
         "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-34ba2623e3",
+      "title": "今市隆二（三代目 J SOUL BROTHERS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-34ba2623e3.webp",
+      "fileUrl": "tpl-34ba2623e3.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "三代目 J SOUL BROTHERS",
+        "三代目JSB",
+        "三代目",
+        "LDH",
+        "今市隆二",
+        "いまいちりゅうじ",
+        "りゅうじ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6372,6 +9511,27 @@
       ]
     },
     {
+      "id": "tpl-05882c5dc8",
+      "title": "白濱亜嵐（EXILE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-05882c5dc8.webp",
+      "fileUrl": "tpl-05882c5dc8.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "白濱亜嵐",
+        "しらはまあらん",
+        "あらん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-13f2740c90",
       "title": "佐藤大樹（EXILE）名前うちわ",
       "thumbUrl": "thumb/tpl-13f2740c90.png",
@@ -6392,6 +9552,27 @@
       ]
     },
     {
+      "id": "tpl-14f9a1bb52",
+      "title": "佐藤大樹（EXILE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-14f9a1bb52.webp",
+      "fileUrl": "tpl-14f9a1bb52.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "佐藤大樹",
+        "さとうたいき",
+        "たいき",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-9915760382",
       "title": "世界（EXILE）名前うちわ",
       "thumbUrl": "thumb/tpl-9915760382.png",
@@ -6408,6 +9589,26 @@
         "せかい",
         "名前入り",
         "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-a65cbdd2f2",
+      "title": "世界（EXILE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-a65cbdd2f2.webp",
+      "fileUrl": "tpl-a65cbdd2f2.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "世界",
+        "せかい",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6433,6 +9634,29 @@
       ]
     },
     {
+      "id": "tpl-dfc0423fbd",
+      "title": "MATSU（EXILE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-dfc0423fbd.webp",
+      "fileUrl": "tpl-dfc0423fbd.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "MATSU",
+        "まつ",
+        "松本利夫",
+        "マツ",
+        "EXILE MATSU",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-4d58e5dca6",
       "title": "ÜSA（EXILE）名前うちわ",
       "thumbUrl": "thumb/tpl-4d58e5dca6.png",
@@ -6452,6 +9676,29 @@
         "EXILE ÜSA",
         "名前入り",
         "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-a1fa42577e",
+      "title": "ÜSA（EXILE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-a1fa42577e.webp",
+      "fileUrl": "tpl-a1fa42577e.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "ÜSA",
+        "うさ",
+        "USA",
+        "ウサ",
+        "EXILE ÜSA",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6476,6 +9723,28 @@
       ]
     },
     {
+      "id": "tpl-3483e8ac30",
+      "title": "MAKIDAI（EXILE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-3483e8ac30.webp",
+      "fileUrl": "tpl-3483e8ac30.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "MAKIDAI",
+        "まきだい",
+        "マキダイ",
+        "EXILE MAKIDAI",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-1b408bd962",
       "title": "ATSUSHI（EXILE）名前うちわ",
       "thumbUrl": "thumb/tpl-1b408bd962.png",
@@ -6494,6 +9763,28 @@
         "EXILE ATSUSHI",
         "名前入り",
         "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-701fa5f8cb",
+      "title": "ATSUSHI（EXILE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-701fa5f8cb.webp",
+      "fileUrl": "tpl-701fa5f8cb.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "ATSUSHI",
+        "あつし",
+        "アツシ",
+        "EXILE ATSUSHI",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6518,6 +9809,28 @@
       ]
     },
     {
+      "id": "tpl-0fc45796a8",
+      "title": "AKIRA（EXILE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-0fc45796a8.webp",
+      "fileUrl": "tpl-0fc45796a8.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "AKIRA",
+        "あきら",
+        "アキラ",
+        "EXILE AKIRA",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-73bad46ceb",
       "title": "TAKAHIRO（EXILE）名前うちわ",
       "thumbUrl": "thumb/tpl-73bad46ceb.png",
@@ -6536,6 +9849,28 @@
         "EXILE TAKAHIRO",
         "名前入り",
         "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-ef09a34b60",
+      "title": "TAKAHIRO（EXILE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-ef09a34b60.webp",
+      "fileUrl": "tpl-ef09a34b60.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "TAKAHIRO",
+        "たかひろ",
+        "タカヒロ",
+        "EXILE TAKAHIRO",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6560,6 +9895,28 @@
       ]
     },
     {
+      "id": "tpl-213514e26f",
+      "title": "TETSUYA（EXILE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-213514e26f.webp",
+      "fileUrl": "tpl-213514e26f.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "TETSUYA",
+        "てつや",
+        "テツヤ",
+        "EXILE TETSUYA",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-9eb5abe629",
       "title": "NESMITH（EXILE）名前うちわ",
       "thumbUrl": "thumb/tpl-9eb5abe629.png",
@@ -6581,6 +9938,28 @@
       ]
     },
     {
+      "id": "tpl-fb88d3fbb3",
+      "title": "NESMITH（EXILE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-fb88d3fbb3.webp",
+      "fileUrl": "tpl-fb88d3fbb3.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "NESMITH",
+        "ねすみす",
+        "ネスミス",
+        "EXILE NESMITH",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-208f350c1e",
       "title": "SHOKICHI（EXILE）名前うちわ",
       "thumbUrl": "thumb/tpl-208f350c1e.png",
@@ -6599,6 +9978,28 @@
         "EXILE SHOKICHI",
         "名前入り",
         "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-f210e3efc6",
+      "title": "SHOKICHI（EXILE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f210e3efc6.webp",
+      "fileUrl": "tpl-f210e3efc6.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "SHOKICHI",
+        "しょうきち",
+        "ショウキチ",
+        "EXILE SHOKICHI",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6626,6 +10027,31 @@
       ]
     },
     {
+      "id": "tpl-78483c7ffb",
+      "title": "NAOTO（三代目 J SOUL BROTHERS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-78483c7ffb.webp",
+      "fileUrl": "tpl-78483c7ffb.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "三代目 J SOUL BROTHERS",
+        "三代目JSB",
+        "三代目",
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "NAOTO",
+        "なおと",
+        "ナオト",
+        "EXILE NAOTO",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-babc518cf8",
       "title": "ELLY（三代目 J SOUL BROTHERS）名前うちわ",
       "thumbUrl": "thumb/tpl-babc518cf8.png",
@@ -6647,6 +10073,28 @@
       ]
     },
     {
+      "id": "tpl-c714cdef1f",
+      "title": "ELLY（三代目 J SOUL BROTHERS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-c714cdef1f.webp",
+      "fileUrl": "tpl-c714cdef1f.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "三代目 J SOUL BROTHERS",
+        "三代目JSB",
+        "三代目",
+        "LDH",
+        "ELLY",
+        "えりー",
+        "エリー",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-548bb4ad21",
       "title": "橘ケンチ（EXILE）名前うちわ",
       "thumbUrl": "thumb/tpl-548bb4ad21.png",
@@ -6663,6 +10111,26 @@
         "たちばなけんち",
         "名前入り",
         "お名前うちわ"
+      ]
+    },
+    {
+      "id": "tpl-a464deab2c",
+      "title": "橘ケンチ（EXILE） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-a464deab2c.webp",
+      "fileUrl": "tpl-a464deab2c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "EXILE",
+        "エグザイル",
+        "LDH",
+        "橘ケンチ",
+        "たちばなけんち",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6689,6 +10157,30 @@
       ]
     },
     {
+      "id": "tpl-6d94545e8b",
+      "title": "ØMI（三代目 J SOUL BROTHERS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-6d94545e8b.webp",
+      "fileUrl": "tpl-6d94545e8b.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "Nikumaru",
+      "kind": "name",
+      "tags": [
+        "三代目 J SOUL BROTHERS",
+        "三代目JSB",
+        "三代目",
+        "LDH",
+        "ØMI",
+        "おみ",
+        "OMI",
+        "オミ",
+        "登坂広臣",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-b4f0951948",
       "title": "岡村ほまれ（モーニング娘。）名前うちわ",
       "thumbUrl": "thumb/tpl-b4f0951948.png",
@@ -6709,6 +10201,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-785680684b",
+      "title": "岡村ほまれ（モーニング娘。） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-785680684b.webp",
+      "fileUrl": "tpl-785680684b.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "モーニング娘。",
+        "モー娘。",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "岡村ほまれ",
+        "おかむらほまれ",
+        "ほまれ",
+        "ほまたん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6737,6 +10253,32 @@
       ]
     },
     {
+      "id": "tpl-a61352095a",
+      "title": "山﨑愛生（モーニング娘。） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-a61352095a.webp",
+      "fileUrl": "tpl-a61352095a.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "モーニング娘。",
+        "モー娘。",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "山﨑愛生",
+        "やまざきめい",
+        "めい",
+        "めいちゃん",
+        "めいち",
+        "山崎愛生",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-88fc20ec04",
       "title": "櫻井梨央（モーニング娘。）名前うちわ",
       "thumbUrl": "thumb/tpl-88fc20ec04.png",
@@ -6762,6 +10304,32 @@
       ]
     },
     {
+      "id": "tpl-5913d0264d",
+      "title": "櫻井梨央（モーニング娘。） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-5913d0264d.webp",
+      "fileUrl": "tpl-5913d0264d.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "モーニング娘。",
+        "モー娘。",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "櫻井梨央",
+        "さくらいりお",
+        "りお",
+        "りおちゃん",
+        "らいりー",
+        "桜井梨央",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-d407a15aa3",
       "title": "井上春華（モーニング娘。）名前うちわ",
       "thumbUrl": "thumb/tpl-d407a15aa3.png",
@@ -6782,6 +10350,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-6f4d7d3c00",
+      "title": "井上春華（モーニング娘。） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-6f4d7d3c00.webp",
+      "fileUrl": "tpl-6f4d7d3c00.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "モーニング娘。",
+        "モー娘。",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "井上春華",
+        "いのうえはるか",
+        "はるか",
+        "はるさん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6809,6 +10401,31 @@
       ]
     },
     {
+      "id": "tpl-79ac8f5244",
+      "title": "弓桁朱琴（モーニング娘。） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-79ac8f5244.webp",
+      "fileUrl": "tpl-79ac8f5244.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "モーニング娘。",
+        "モー娘。",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "弓桁朱琴",
+        "ゆみげたあこ",
+        "あこ",
+        "あこちゃん",
+        "げったー",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-c8d2a8116f",
       "title": "杉原明紗（モーニング娘。）名前うちわ",
       "thumbUrl": "thumb/tpl-c8d2a8116f.png",
@@ -6829,6 +10446,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-315646b994",
+      "title": "杉原明紗（モーニング娘。） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-315646b994.webp",
+      "fileUrl": "tpl-315646b994.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "モーニング娘。",
+        "モー娘。",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "杉原明紗",
+        "すぎはらめいさ",
+        "めいさ",
+        "めーさ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6856,6 +10497,31 @@
       ]
     },
     {
+      "id": "tpl-d92374b1bd",
+      "title": "安田美結（モーニング娘。） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-d92374b1bd.webp",
+      "fileUrl": "tpl-d92374b1bd.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "モーニング娘。",
+        "モー娘。",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "安田美結",
+        "やすだみゆ",
+        "みゆ",
+        "みゆちゃん",
+        "みゆみゆ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-ed0970963f",
       "title": "鈴木もあ（モーニング娘。）名前うちわ",
       "thumbUrl": "thumb/tpl-ed0970963f.png",
@@ -6880,6 +10546,31 @@
       ]
     },
     {
+      "id": "tpl-fac3932d29",
+      "title": "鈴木もあ（モーニング娘。） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-fac3932d29.webp",
+      "fileUrl": "tpl-fac3932d29.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "モーニング娘。",
+        "モー娘。",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "鈴木もあ",
+        "すずきもあ",
+        "もあ",
+        "もあちゃん",
+        "すーも",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-11a8478661",
       "title": "石川華望（モーニング娘。）名前うちわ",
       "thumbUrl": "thumb/tpl-11a8478661.png",
@@ -6900,6 +10591,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-8a211a03bc",
+      "title": "石川華望（モーニング娘。） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-8a211a03bc.webp",
+      "fileUrl": "tpl-8a211a03bc.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "モーニング娘。",
+        "モー娘。",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "石川華望",
+        "いしかわはなの",
+        "はなの",
+        "のんのん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6927,6 +10642,31 @@
       ]
     },
     {
+      "id": "tpl-1232d93487",
+      "title": "伊勢鈴蘭（アンジュルム） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-1232d93487.webp",
+      "fileUrl": "tpl-1232d93487.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "アンジュルム",
+        "ANGERME",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "伊勢鈴蘭",
+        "いせれいら",
+        "れいら",
+        "れらぴ",
+        "れら",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-353d7a40c7",
       "title": "為永幸音（アンジュルム）名前うちわ",
       "thumbUrl": "thumb/tpl-353d7a40c7.png",
@@ -6947,6 +10687,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-51778a5e35",
+      "title": "為永幸音（アンジュルム） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-51778a5e35.webp",
+      "fileUrl": "tpl-51778a5e35.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "アンジュルム",
+        "ANGERME",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "為永幸音",
+        "ためながしおん",
+        "しおん",
+        "しおんぬ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -6975,6 +10739,32 @@
       ]
     },
     {
+      "id": "tpl-e8ea2ccc8a",
+      "title": "川名凜（アンジュルム） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-e8ea2ccc8a.webp",
+      "fileUrl": "tpl-e8ea2ccc8a.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "アンジュルム",
+        "ANGERME",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "川名凜",
+        "かわなりん",
+        "りん",
+        "ケロちゃん",
+        "ケロ",
+        "川名凛",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-14c873fd45",
       "title": "松本わかな（アンジュルム）名前うちわ",
       "thumbUrl": "thumb/tpl-14c873fd45.png",
@@ -6996,6 +10786,31 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-a2b3921815",
+      "title": "松本わかな（アンジュルム） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-a2b3921815.webp",
+      "fileUrl": "tpl-a2b3921815.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "アンジュルム",
+        "ANGERME",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "松本わかな",
+        "まつもとわかな",
+        "わかな",
+        "わかにゃ",
+        "わーちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7023,6 +10838,31 @@
       ]
     },
     {
+      "id": "tpl-0fb41e7a01",
+      "title": "平山遊季（アンジュルム） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-0fb41e7a01.webp",
+      "fileUrl": "tpl-0fb41e7a01.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "アンジュルム",
+        "ANGERME",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "平山遊季",
+        "ひらやまゆき",
+        "ゆき",
+        "ゆきちゃん",
+        "ぺい",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-5a47bfd38d",
       "title": "下井谷幸穂（アンジュルム）名前うちわ",
       "thumbUrl": "thumb/tpl-5a47bfd38d.png",
@@ -7043,6 +10883,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-f9590ebf23",
+      "title": "下井谷幸穂（アンジュルム） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f9590ebf23.webp",
+      "fileUrl": "tpl-f9590ebf23.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "アンジュルム",
+        "ANGERME",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "下井谷幸穂",
+        "しもいたにゆきほ",
+        "ゆきほ",
+        "ゆっぴょん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7070,6 +10934,31 @@
       ]
     },
     {
+      "id": "tpl-9aa211f284",
+      "title": "後藤花（アンジュルム） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-9aa211f284.webp",
+      "fileUrl": "tpl-9aa211f284.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "アンジュルム",
+        "ANGERME",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "後藤花",
+        "ごとうはな",
+        "はな",
+        "はなな",
+        "はなちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-56bf496540",
       "title": "長野桃羽（アンジュルム）名前うちわ",
       "thumbUrl": "thumb/tpl-56bf496540.png",
@@ -7090,6 +10979,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-b92416b28b",
+      "title": "長野桃羽（アンジュルム） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b92416b28b.webp",
+      "fileUrl": "tpl-b92416b28b.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "アンジュルム",
+        "ANGERME",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "長野桃羽",
+        "ながのももは",
+        "ももは",
+        "もっち",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7117,6 +11030,31 @@
       ]
     },
     {
+      "id": "tpl-b0a026dc9c",
+      "title": "吉田光里（アンジュルム） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b0a026dc9c.webp",
+      "fileUrl": "tpl-b0a026dc9c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "アンジュルム",
+        "ANGERME",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "吉田光里",
+        "よしだひかり",
+        "ひかり",
+        "ひかちゃん",
+        "ぴっちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-991a9329b3",
       "title": "坂本葵花（アンジュルム）名前うちわ",
       "thumbUrl": "thumb/tpl-991a9329b3.png",
@@ -7138,6 +11076,31 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-e98d4d466a",
+      "title": "坂本葵花（アンジュルム） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-e98d4d466a.webp",
+      "fileUrl": "tpl-e98d4d466a.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "アンジュルム",
+        "ANGERME",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "坂本葵花",
+        "さかもとあおい",
+        "あおい",
+        "あおいちゃん",
+        "あおりんご",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7165,6 +11128,31 @@
       ]
     },
     {
+      "id": "tpl-b2c92c6b11",
+      "title": "段原瑠々（Juice=Juice） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b2c92c6b11.webp",
+      "fileUrl": "tpl-b2c92c6b11.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Juice=Juice",
+        "ジュースジュース",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "段原瑠々",
+        "だんばらるる",
+        "るる",
+        "るるちゃん",
+        "るーちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-68d15697cb",
       "title": "井上玲音（Juice=Juice）名前うちわ",
       "thumbUrl": "thumb/tpl-68d15697cb.png",
@@ -7185,6 +11173,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-b5bf614f6b",
+      "title": "井上玲音（Juice=Juice） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b5bf614f6b.webp",
+      "fileUrl": "tpl-b5bf614f6b.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Juice=Juice",
+        "ジュースジュース",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "井上玲音",
+        "いのうえれい",
+        "れい",
+        "れいれい",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7212,6 +11224,31 @@
       ]
     },
     {
+      "id": "tpl-1d696852ec",
+      "title": "工藤由愛（Juice=Juice） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-1d696852ec.webp",
+      "fileUrl": "tpl-1d696852ec.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Juice=Juice",
+        "ジュースジュース",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "工藤由愛",
+        "くどうゆめ",
+        "ゆめ",
+        "ゆめちゃん",
+        "タコちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-e78db56e26",
       "title": "松永里愛（Juice=Juice）名前うちわ",
       "thumbUrl": "thumb/tpl-e78db56e26.png",
@@ -7233,6 +11270,31 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-16ec17ec36",
+      "title": "松永里愛（Juice=Juice） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-16ec17ec36.webp",
+      "fileUrl": "tpl-16ec17ec36.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Juice=Juice",
+        "ジュースジュース",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "松永里愛",
+        "まつながりあい",
+        "りあい",
+        "りあいちゃん",
+        "やふぞう",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7261,6 +11323,32 @@
       ]
     },
     {
+      "id": "tpl-d1e83c8cbc",
+      "title": "有澤一華（Juice=Juice） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-d1e83c8cbc.webp",
+      "fileUrl": "tpl-d1e83c8cbc.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Juice=Juice",
+        "ジュースジュース",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "有澤一華",
+        "ありさわいちか",
+        "いちか",
+        "いちかちゃん",
+        "いっちゃん",
+        "有沢一華",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-f405025ef2",
       "title": "入江里咲（Juice=Juice）名前うちわ",
       "thumbUrl": "thumb/tpl-f405025ef2.png",
@@ -7281,6 +11369,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-8048e1bf8f",
+      "title": "入江里咲（Juice=Juice） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-8048e1bf8f.webp",
+      "fileUrl": "tpl-8048e1bf8f.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Juice=Juice",
+        "ジュースジュース",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "入江里咲",
+        "いりえりさ",
+        "りさ",
+        "りさち",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7307,6 +11419,30 @@
       ]
     },
     {
+      "id": "tpl-1a50268b76",
+      "title": "江端妃咲（Juice=Juice） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-1a50268b76.webp",
+      "fileUrl": "tpl-1a50268b76.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Juice=Juice",
+        "ジュースジュース",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "江端妃咲",
+        "えばたきさき",
+        "きさき",
+        "えばちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-d9050f60e0",
       "title": "石山咲良（Juice=Juice）名前うちわ",
       "thumbUrl": "thumb/tpl-d9050f60e0.png",
@@ -7327,6 +11463,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-349c7d0ecd",
+      "title": "石山咲良（Juice=Juice） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-349c7d0ecd.webp",
+      "fileUrl": "tpl-349c7d0ecd.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Juice=Juice",
+        "ジュースジュース",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "石山咲良",
+        "いしやまさくら",
+        "さくら",
+        "さくらち",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7351,6 +11511,31 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-9d846f09a5",
+      "title": "遠藤彩加里（Juice=Juice） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-9d846f09a5.webp",
+      "fileUrl": "tpl-9d846f09a5.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Juice=Juice",
+        "ジュースジュース",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "遠藤彩加里",
+        "えんどうあかり",
+        "あかり",
+        "あかりんご",
+        "あーたん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7379,6 +11564,32 @@
       ]
     },
     {
+      "id": "tpl-8a89a822b9",
+      "title": "川嶋美楓（Juice=Juice） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-8a89a822b9.webp",
+      "fileUrl": "tpl-8a89a822b9.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Juice=Juice",
+        "ジュースジュース",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "川嶋美楓",
+        "かわしまみふ",
+        "みふ",
+        "みふちゃん",
+        "みっぷる",
+        "川島美楓",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-58bd41c0e3",
       "title": "林仁愛（Juice=Juice）名前うちわ",
       "thumbUrl": "thumb/tpl-58bd41c0e3.png",
@@ -7399,6 +11610,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-0700d1bab0",
+      "title": "林仁愛（Juice=Juice） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-0700d1bab0.webp",
+      "fileUrl": "tpl-0700d1bab0.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Juice=Juice",
+        "ジュースジュース",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "林仁愛",
+        "はやしにいな",
+        "にいな",
+        "にいなちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7424,6 +11659,29 @@
       ]
     },
     {
+      "id": "tpl-93ed0b0468",
+      "title": "谷本安美（つばきファクトリー） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-93ed0b0468.webp",
+      "fileUrl": "tpl-93ed0b0468.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "つばきファクトリー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "谷本安美",
+        "たにもとあみ",
+        "あみ",
+        "あんみぃ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-d90f1ff14d",
       "title": "小野田紗栞（つばきファクトリー）名前うちわ",
       "thumbUrl": "thumb/tpl-d90f1ff14d.png",
@@ -7443,6 +11701,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-758b54e68a",
+      "title": "小野田紗栞（つばきファクトリー） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-758b54e68a.webp",
+      "fileUrl": "tpl-758b54e68a.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "つばきファクトリー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "小野田紗栞",
+        "おのださおり",
+        "さおり",
+        "さおりん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7469,6 +11750,30 @@
       ]
     },
     {
+      "id": "tpl-55fc7737a6",
+      "title": "河西結心（つばきファクトリー） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-55fc7737a6.webp",
+      "fileUrl": "tpl-55fc7737a6.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "つばきファクトリー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "河西結心",
+        "かさいゆうみ",
+        "ゆうみ",
+        "ゆうみん",
+        "ゆってぃ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-f2db214bae",
       "title": "福田真琳（つばきファクトリー）名前うちわ",
       "thumbUrl": "thumb/tpl-f2db214bae.png",
@@ -7488,6 +11793,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-834febd6c5",
+      "title": "福田真琳（つばきファクトリー） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-834febd6c5.webp",
+      "fileUrl": "tpl-834febd6c5.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "つばきファクトリー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "福田真琳",
+        "ふくだまりん",
+        "まりん",
+        "まりんちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7514,6 +11842,30 @@
       ]
     },
     {
+      "id": "tpl-e3c61ad6cd",
+      "title": "豫風瑠乃（つばきファクトリー） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-e3c61ad6cd.webp",
+      "fileUrl": "tpl-e3c61ad6cd.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "つばきファクトリー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "豫風瑠乃",
+        "よふうるの",
+        "るの",
+        "るのちゃん",
+        "予風瑠乃",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-655a2e45b2",
       "title": "石井泉羽（つばきファクトリー）名前うちわ",
       "thumbUrl": "thumb/tpl-655a2e45b2.png",
@@ -7537,6 +11889,30 @@
       ]
     },
     {
+      "id": "tpl-aa23b153b1",
+      "title": "石井泉羽（つばきファクトリー） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-aa23b153b1.webp",
+      "fileUrl": "tpl-aa23b153b1.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "つばきファクトリー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "石井泉羽",
+        "いしいみはね",
+        "みはね",
+        "みは",
+        "みはちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-f8a47458ff",
       "title": "村田結生（つばきファクトリー）名前うちわ",
       "thumbUrl": "thumb/tpl-f8a47458ff.png",
@@ -7556,6 +11932,29 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-6a303a4618",
+      "title": "村田結生（つばきファクトリー） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-6a303a4618.webp",
+      "fileUrl": "tpl-6a303a4618.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "つばきファクトリー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "村田結生",
+        "むらたゆう",
+        "ゆう",
+        "ゆうちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7582,6 +11981,30 @@
       ]
     },
     {
+      "id": "tpl-9f91d96c96",
+      "title": "土居楓奏（つばきファクトリー） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-9f91d96c96.webp",
+      "fileUrl": "tpl-9f91d96c96.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "つばきファクトリー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "土居楓奏",
+        "どいふうか",
+        "ふうか",
+        "ふうちゃん",
+        "どいぷー",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-114f86b428",
       "title": "西村乙輝（つばきファクトリー）名前うちわ",
       "thumbUrl": "thumb/tpl-114f86b428.png",
@@ -7602,6 +12025,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-36e0842ff4",
+      "title": "西村乙輝（つばきファクトリー） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-36e0842ff4.webp",
+      "fileUrl": "tpl-36e0842ff4.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "つばきファクトリー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "西村乙輝",
+        "にしむらいつき",
+        "いつき",
+        "いつきちゃん",
+        "いつきんぐ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7629,6 +12076,31 @@
       ]
     },
     {
+      "id": "tpl-7bd4cb80f6",
+      "title": "西田汐里（BEYOOOOONDS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-7bd4cb80f6.webp",
+      "fileUrl": "tpl-7bd4cb80f6.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "BEYOOOOONDS",
+        "ビヨーンズ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "西田汐里",
+        "にしだしおり",
+        "しおり",
+        "しおりん",
+        "にしちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-89136e04ba",
       "title": "江口紗耶（BEYOOOOONDS）名前うちわ",
       "thumbUrl": "thumb/tpl-89136e04ba.png",
@@ -7649,6 +12121,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-45f19ef4ee",
+      "title": "江口紗耶（BEYOOOOONDS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-45f19ef4ee.webp",
+      "fileUrl": "tpl-45f19ef4ee.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "BEYOOOOONDS",
+        "ビヨーンズ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "江口紗耶",
+        "えぐちさや",
+        "さや",
+        "さやりん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7675,6 +12171,30 @@
       ]
     },
     {
+      "id": "tpl-8d584d0be0",
+      "title": "大坪茉乃（BEYOOOOONDS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-8d584d0be0.webp",
+      "fileUrl": "tpl-8d584d0be0.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "BEYOOOOONDS",
+        "ビヨーンズ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "大坪茉乃",
+        "おおつぼまの",
+        "まの",
+        "まのちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-3fbef7f739",
       "title": "杉山結菜（BEYOOOOONDS）名前うちわ",
       "thumbUrl": "thumb/tpl-3fbef7f739.png",
@@ -7695,6 +12215,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-380ac9bce2",
+      "title": "杉山結菜（BEYOOOOONDS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-380ac9bce2.webp",
+      "fileUrl": "tpl-380ac9bce2.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "BEYOOOOONDS",
+        "ビヨーンズ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "杉山結菜",
+        "すぎやまゆな",
+        "ゆな",
+        "ゆなちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7722,6 +12266,31 @@
       ]
     },
     {
+      "id": "tpl-ed0d7b7d42",
+      "title": "前田こころ（BEYOOOOONDS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-ed0d7b7d42.webp",
+      "fileUrl": "tpl-ed0d7b7d42.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "BEYOOOOONDS",
+        "ビヨーンズ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "前田こころ",
+        "まえだこころ",
+        "こころ",
+        "ここちゃん",
+        "まえここ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-7d4f1b1a1e",
       "title": "岡村美波（BEYOOOOONDS）名前うちわ",
       "thumbUrl": "thumb/tpl-7d4f1b1a1e.png",
@@ -7742,6 +12311,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-44b81c62d5",
+      "title": "岡村美波（BEYOOOOONDS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-44b81c62d5.webp",
+      "fileUrl": "tpl-44b81c62d5.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "BEYOOOOONDS",
+        "ビヨーンズ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "岡村美波",
+        "おかむらみなみ",
+        "みなみ",
+        "みいみ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7770,6 +12363,32 @@
       ]
     },
     {
+      "id": "tpl-bf2287517d",
+      "title": "清野桃々姫（BEYOOOOONDS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-bf2287517d.webp",
+      "fileUrl": "tpl-bf2287517d.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "BEYOOOOONDS",
+        "ビヨーンズ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "清野桃々姫",
+        "きよのももひめ",
+        "ももひめ",
+        "ももひ",
+        "もひ",
+        "ひめちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-6df3d59e3c",
       "title": "小島はな（BEYOOOOONDS）名前うちわ",
       "thumbUrl": "thumb/tpl-6df3d59e3c.png",
@@ -7790,6 +12409,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-3daaf6afed",
+      "title": "小島はな（BEYOOOOONDS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-3daaf6afed.webp",
+      "fileUrl": "tpl-3daaf6afed.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "BEYOOOOONDS",
+        "ビヨーンズ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "小島はな",
+        "こじまはな",
+        "はな",
+        "はなちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7816,6 +12459,30 @@
       ]
     },
     {
+      "id": "tpl-1278efdfcd",
+      "title": "平井美葉（BEYOOOOONDS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-1278efdfcd.webp",
+      "fileUrl": "tpl-1278efdfcd.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "BEYOOOOONDS",
+        "ビヨーンズ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "平井美葉",
+        "ひらいみよ",
+        "みよ",
+        "みよちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-936b6367c4",
       "title": "小林萌花（BEYOOOOONDS）名前うちわ",
       "thumbUrl": "thumb/tpl-936b6367c4.png",
@@ -7836,6 +12503,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-50f15049e6",
+      "title": "小林萌花（BEYOOOOONDS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-50f15049e6.webp",
+      "fileUrl": "tpl-50f15049e6.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "BEYOOOOONDS",
+        "ビヨーンズ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "小林萌花",
+        "こばやしほのか",
+        "ほのか",
+        "ほのぴ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7862,6 +12553,30 @@
       ]
     },
     {
+      "id": "tpl-7ae5a797dd",
+      "title": "里吉うたの（BEYOOOOONDS） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-7ae5a797dd.webp",
+      "fileUrl": "tpl-7ae5a797dd.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "BEYOOOOONDS",
+        "ビヨーンズ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "里吉うたの",
+        "さとよしうたの",
+        "うたの",
+        "うーたん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-bd2237556d",
       "title": "斉藤円香（OCHA NORMA）名前うちわ",
       "thumbUrl": "thumb/tpl-bd2237556d.png",
@@ -7882,6 +12597,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-1a256b02be",
+      "title": "斉藤円香（OCHA NORMA） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-1a256b02be.webp",
+      "fileUrl": "tpl-1a256b02be.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "OCHA NORMA",
+        "オチャノーマ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "斉藤円香",
+        "さいとうまどか",
+        "まどか",
+        "まどぴ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7908,6 +12647,30 @@
       ]
     },
     {
+      "id": "tpl-501f91d5cb",
+      "title": "広本瑠璃（OCHA NORMA） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-501f91d5cb.webp",
+      "fileUrl": "tpl-501f91d5cb.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "OCHA NORMA",
+        "オチャノーマ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "広本瑠璃",
+        "ひろもとるり",
+        "るり",
+        "るりるり",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-9a85c7cd0c",
       "title": "米村姫良々（OCHA NORMA）名前うちわ",
       "thumbUrl": "thumb/tpl-9a85c7cd0c.png",
@@ -7928,6 +12691,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-1ed291cfc2",
+      "title": "米村姫良々（OCHA NORMA） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-1ed291cfc2.webp",
+      "fileUrl": "tpl-1ed291cfc2.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "OCHA NORMA",
+        "オチャノーマ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "米村姫良々",
+        "よねむらきらら",
+        "きらら",
+        "きららちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -7954,6 +12741,30 @@
       ]
     },
     {
+      "id": "tpl-fbb019ae93",
+      "title": "窪田七海（OCHA NORMA） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-fbb019ae93.webp",
+      "fileUrl": "tpl-fbb019ae93.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "OCHA NORMA",
+        "オチャノーマ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "窪田七海",
+        "くぼたななみ",
+        "ななみ",
+        "ななみん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-82ef8cd12e",
       "title": "中山夏月姫（OCHA NORMA）名前うちわ",
       "thumbUrl": "thumb/tpl-82ef8cd12e.png",
@@ -7975,6 +12786,31 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-dc3cc6d56d",
+      "title": "中山夏月姫（OCHA NORMA） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-dc3cc6d56d.webp",
+      "fileUrl": "tpl-dc3cc6d56d.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "OCHA NORMA",
+        "オチャノーマ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "中山夏月姫",
+        "なかやまなつめ",
+        "なつめ",
+        "なちゅめ",
+        "なちゅ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -8003,6 +12839,32 @@
       ]
     },
     {
+      "id": "tpl-f8b0c2df3c",
+      "title": "西﨑美空（OCHA NORMA） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f8b0c2df3c.webp",
+      "fileUrl": "tpl-f8b0c2df3c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "OCHA NORMA",
+        "オチャノーマ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "西﨑美空",
+        "にしざきみく",
+        "みく",
+        "みくちゃん",
+        "みくみく",
+        "西崎美空",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-91cf70c96f",
       "title": "北原もも（OCHA NORMA）名前うちわ",
       "thumbUrl": "thumb/tpl-91cf70c96f.png",
@@ -8024,6 +12886,31 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-ce2f63d6f3",
+      "title": "北原もも（OCHA NORMA） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-ce2f63d6f3.webp",
+      "fileUrl": "tpl-ce2f63d6f3.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "OCHA NORMA",
+        "オチャノーマ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "北原もも",
+        "きたはらもも",
+        "もも",
+        "ももちゃん",
+        "ももも",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -8050,6 +12937,30 @@
       ]
     },
     {
+      "id": "tpl-4cb231e92c",
+      "title": "筒井澪心（OCHA NORMA） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-4cb231e92c.webp",
+      "fileUrl": "tpl-4cb231e92c.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "OCHA NORMA",
+        "オチャノーマ",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "筒井澪心",
+        "つついろこ",
+        "ろこ",
+        "ろこちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-f2859082d6",
       "title": "橋田歩果（ロージークロニクル）名前うちわ",
       "thumbUrl": "thumb/tpl-f2859082d6.png",
@@ -8073,6 +12984,30 @@
       ]
     },
     {
+      "id": "tpl-a0a34db8d8",
+      "title": "橋田歩果（ロージークロニクル） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-a0a34db8d8.webp",
+      "fileUrl": "tpl-a0a34db8d8.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ロージークロニクル",
+        "ロージー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "橋田歩果",
+        "はしだほのか",
+        "ほのか",
+        "ほのほの",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-646b964ba0",
       "title": "吉田姫杷（ロージークロニクル）名前うちわ",
       "thumbUrl": "thumb/tpl-646b964ba0.png",
@@ -8093,6 +13028,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-5226a5856f",
+      "title": "吉田姫杷（ロージークロニクル） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-5226a5856f.webp",
+      "fileUrl": "tpl-5226a5856f.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ロージークロニクル",
+        "ロージー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "吉田姫杷",
+        "よしだひのは",
+        "ひのは",
+        "ぴのぱ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -8120,6 +13079,31 @@
       ]
     },
     {
+      "id": "tpl-6c974df855",
+      "title": "小野田華凜（ロージークロニクル） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-6c974df855.webp",
+      "fileUrl": "tpl-6c974df855.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ロージークロニクル",
+        "ロージー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "小野田華凜",
+        "おのだかりん",
+        "かりん",
+        "かりんちゃん",
+        "小野田華凛",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-6cafa15ed8",
       "title": "村越彩菜（ロージークロニクル）名前うちわ",
       "thumbUrl": "thumb/tpl-6cafa15ed8.png",
@@ -8140,6 +13124,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-f9429ed9b9",
+      "title": "村越彩菜（ロージークロニクル） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f9429ed9b9.webp",
+      "fileUrl": "tpl-f9429ed9b9.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ロージークロニクル",
+        "ロージー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "村越彩菜",
+        "むらこしあやな",
+        "あやな",
+        "あやちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -8166,6 +13174,30 @@
       ]
     },
     {
+      "id": "tpl-548c7ea4d1",
+      "title": "植村葉純（ロージークロニクル） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-548c7ea4d1.webp",
+      "fileUrl": "tpl-548c7ea4d1.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ロージークロニクル",
+        "ロージー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "植村葉純",
+        "うえむらはすみ",
+        "はすみ",
+        "はっすー",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-280a0b7c3c",
       "title": "松原ユリヤ（ロージークロニクル）名前うちわ",
       "thumbUrl": "thumb/tpl-280a0b7c3c.png",
@@ -8189,6 +13221,30 @@
       ]
     },
     {
+      "id": "tpl-8ca9384fe6",
+      "title": "松原ユリヤ（ロージークロニクル） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-8ca9384fe6.webp",
+      "fileUrl": "tpl-8ca9384fe6.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ロージークロニクル",
+        "ロージー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "松原ユリヤ",
+        "まつばらゆりや",
+        "ゆりや",
+        "ユリちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-173eeb6908",
       "title": "島川波菜（ロージークロニクル）名前うちわ",
       "thumbUrl": "thumb/tpl-173eeb6908.png",
@@ -8209,6 +13265,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-f672c18f12",
+      "title": "島川波菜（ロージークロニクル） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f672c18f12.webp",
+      "fileUrl": "tpl-f672c18f12.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ロージークロニクル",
+        "ロージー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "島川波菜",
+        "しまかわはな",
+        "はな",
+        "はなちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
@@ -8236,6 +13316,31 @@
       ]
     },
     {
+      "id": "tpl-a13eb1b614",
+      "title": "上村麗菜（ロージークロニクル） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-a13eb1b614.webp",
+      "fileUrl": "tpl-a13eb1b614.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ロージークロニクル",
+        "ロージー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "上村麗菜",
+        "かみむられな",
+        "れな",
+        "かみれな",
+        "れなちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
+      ]
+    },
+    {
       "id": "tpl-2e3c0d7066",
       "title": "相馬優芽（ロージークロニクル）名前うちわ",
       "thumbUrl": "thumb/tpl-2e3c0d7066.png",
@@ -8256,6 +13361,30 @@
         "名前入り",
         "お名前うちわ",
         "メンカラ"
+      ]
+    },
+    {
+      "id": "tpl-9a7484b7d2",
+      "title": "相馬優芽（ロージークロニクル） ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-9a7484b7d2.webp",
+      "fileUrl": "tpl-9a7484b7d2.uchiwa",
+      "updatedAt": "2027-01-02",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ロージークロニクル",
+        "ロージー",
+        "ハロプロ",
+        "ハロー！プロジェクト",
+        "相馬優芽",
+        "そうまゆめ",
+        "ゆめ",
+        "ゆめちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ぷくぷく"
       ]
     },
     {
