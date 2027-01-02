@@ -208,6 +208,186 @@
           "url": "https://www.ac-font.com/",
           "license": "無料（商用可・再配布不可・要フォントAC登録）",
           "preview": "preview/makimaru_hand.png"
+        },
+        {
+          "id": "oshimite_marufude",
+          "name": "推しミテ丸筆",
+          "category": "高視認・毛筆",
+          "url": "https://oshimite.jp/fonts/files/oshimite_marufude.ttf",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/oshimite_marufude.png",
+          "download": "files/oshimite_marufude.ttf",
+          "licenseFile": "files/oshimite_marufude.LICENSE.txt"
+        },
+        {
+          "id": "zen_maru_gothic",
+          "name": "Zen Maru Gothic",
+          "category": "高視認・丸ゴ",
+          "url": "https://fonts.google.com/specimen/Zen+Maru+Gothic",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/zen_maru_gothic.png",
+          "download": "files/zen_maru_gothic.ttf",
+          "licenseFile": "files/zen_maru_gothic.LICENSE.txt"
+        },
+        {
+          "id": "potta_one",
+          "name": "Potta One",
+          "category": "毛筆（髙・﨑の字なし）",
+          "url": "https://fonts.google.com/specimen/Potta+One",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/potta_one.png",
+          "download": "files/potta_one.ttf",
+          "licenseFile": "files/potta_one.LICENSE.txt"
+        },
+        {
+          "id": "line_seed_jp",
+          "name": "LINE Seed JP",
+          "category": "高視認",
+          "url": "https://fonts.google.com/specimen/LINE+Seed+JP",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/line_seed_jp.png",
+          "download": "files/line_seed_jp.ttf",
+          "licenseFile": "files/line_seed_jp.LICENSE.txt"
+        },
+        {
+          "id": "zen_kaku_gothic_new",
+          "name": "Zen Kaku Gothic New",
+          "category": "高視認",
+          "url": "https://fonts.google.com/specimen/Zen+Kaku+Gothic+New",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/zen_kaku_gothic_new.png",
+          "download": "files/zen_kaku_gothic_new.ttf",
+          "licenseFile": "files/zen_kaku_gothic_new.LICENSE.txt"
+        },
+        {
+          "id": "yuji_boku",
+          "name": "Yuji Boku（佑字 朴）",
+          "category": "毛筆",
+          "url": "https://fonts.google.com/specimen/Yuji+Boku",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/yuji_boku.png",
+          "download": "files/yuji_boku.ttf",
+          "licenseFile": "files/yuji_boku.LICENSE.txt"
+        },
+        {
+          "id": "yuji_syuku",
+          "name": "Yuji Syuku（佑字 肅）",
+          "category": "毛筆",
+          "url": "https://fonts.google.com/specimen/Yuji+Syuku",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/yuji_syuku.png",
+          "download": "files/yuji_syuku.ttf",
+          "licenseFile": "files/yuji_syuku.LICENSE.txt"
+        },
+        {
+          "id": "yuji_mai",
+          "name": "Yuji Mai（佑字 舞）",
+          "category": "毛筆",
+          "url": "https://fonts.google.com/specimen/Yuji+Mai",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/yuji_mai.png",
+          "download": "files/yuji_mai.ttf",
+          "licenseFile": "files/yuji_mai.LICENSE.txt"
+        },
+        {
+          "id": "kaisei_tokumin",
+          "name": "Kaisei Tokumin（特ミン）",
+          "category": "明朝",
+          "url": "https://fonts.google.com/specimen/Kaisei+Tokumin",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/kaisei_tokumin.png",
+          "download": "files/kaisei_tokumin.ttf",
+          "licenseFile": "files/kaisei_tokumin.LICENSE.txt"
+        },
+        {
+          "id": "kaisei_decol",
+          "name": "Kaisei Decol（デコール）",
+          "category": "明朝",
+          "url": "https://fonts.google.com/specimen/Kaisei+Decol",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/kaisei_decol.png",
+          "download": "files/kaisei_decol.ttf",
+          "licenseFile": "files/kaisei_decol.LICENSE.txt"
+        },
+        {
+          "id": "zen_antique_soft",
+          "name": "Zen Antique Soft",
+          "category": "明朝",
+          "url": "https://fonts.google.com/specimen/Zen+Antique+Soft",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/zen_antique_soft.png",
+          "download": "files/zen_antique_soft.ttf",
+          "licenseFile": "files/zen_antique_soft.LICENSE.txt"
+        },
+        {
+          "id": "noto_serif_jp",
+          "name": "Noto Serif JP Black",
+          "category": "明朝",
+          "url": "https://fonts.google.com/specimen/Noto+Serif+JP",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/noto_serif_jp.png",
+          "download": "files/noto_serif_jp.ttf",
+          "licenseFile": "files/noto_serif_jp.LICENSE.txt"
+        },
+        {
+          "id": "kiwi_maru",
+          "name": "Kiwi Maru",
+          "category": "丸ゴ",
+          "url": "https://fonts.google.com/specimen/Kiwi+Maru",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/kiwi_maru.png",
+          "download": "files/kiwi_maru.ttf",
+          "licenseFile": "files/kiwi_maru.LICENSE.txt"
+        },
+        {
+          "id": "hachi_maru_pop",
+          "name": "はちまるポップ",
+          "category": "手書き",
+          "url": "https://fonts.google.com/specimen/Hachi+Maru+Pop",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/hachi_maru_pop.png",
+          "download": "files/hachi_maru_pop.ttf",
+          "licenseFile": "files/hachi_maru_pop.LICENSE.txt"
+        },
+        {
+          "id": "new_tegomin",
+          "name": "New Tegomin",
+          "category": "手書き（髙・﨑の字なし）",
+          "url": "https://fonts.google.com/specimen/New+Tegomin",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/new_tegomin.png",
+          "download": "files/new_tegomin.ttf",
+          "licenseFile": "files/new_tegomin.LICENSE.txt"
+        },
+        {
+          "id": "stick",
+          "name": "Stick",
+          "category": "変わり種",
+          "url": "https://fonts.google.com/specimen/Stick",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/stick.png",
+          "download": "files/stick.ttf",
+          "licenseFile": "files/stick.LICENSE.txt"
+        },
+        {
+          "id": "wdxl_lubrifont",
+          "name": "WDXL Lubrifont JP N",
+          "category": "変わり種",
+          "url": "https://fonts.google.com/specimen/WDXL+Lubrifont+JP+N",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/wdxl_lubrifont.png",
+          "download": "files/wdxl_lubrifont.ttf",
+          "licenseFile": "files/wdxl_lubrifont.LICENSE.txt"
+        },
+        {
+          "id": "dotgothic16",
+          "name": "DotGothic16",
+          "category": "変わり種",
+          "url": "https://fonts.google.com/specimen/DotGothic16",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/dotgothic16.png",
+          "download": "files/dotgothic16.ttf",
+          "licenseFile": "files/dotgothic16.LICENSE.txt"
         }
       ],
       "labelI18n": {
@@ -216,6 +396,108 @@
         "zh": "日语",
         "zh_Hant": "日文"
       }
+    },
+    {
+      "lang": "ja_kana",
+      "label": "日本語（かなだけ・漢字なし）",
+      "labelI18n": {
+        "en": "Japanese (kana only, no kanji)",
+        "ko": "일본어 (가나 전용・한자 없음)",
+        "zh": "日语（仅假名・无汉字）",
+        "zh_Hant": "日語（僅假名・無漢字）"
+      },
+      "fonts": [
+        {
+          "id": "darumadrop_one",
+          "name": "Darumadrop One",
+          "category": "漢字なし",
+          "url": "https://fonts.google.com/specimen/Darumadrop+One",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/darumadrop_one.png",
+          "download": "files/darumadrop_one.ttf",
+          "licenseFile": "files/darumadrop_one.LICENSE.txt"
+        },
+        {
+          "id": "otomanopee_one",
+          "name": "Otomanopee One",
+          "category": "漢字は240字だけ",
+          "url": "https://fonts.google.com/specimen/Otomanopee+One",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/otomanopee_one.png",
+          "download": "files/otomanopee_one.ttf",
+          "licenseFile": "files/otomanopee_one.LICENSE.txt"
+        },
+        {
+          "id": "tsukimi_rounded",
+          "name": "Tsukimi Rounded（つきみ丸ゴ）",
+          "category": "漢字なし",
+          "url": "https://fonts.google.com/specimen/Tsukimi+Rounded",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/tsukimi_rounded.png",
+          "download": "files/tsukimi_rounded.ttf",
+          "licenseFile": "files/tsukimi_rounded.LICENSE.txt"
+        },
+        {
+          "id": "monomaniac_one",
+          "name": "Monomaniac One",
+          "category": "漢字なし",
+          "url": "https://fonts.google.com/specimen/Monomaniac+One",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/monomaniac_one.png",
+          "download": "files/monomaniac_one.ttf",
+          "licenseFile": "files/monomaniac_one.LICENSE.txt"
+        },
+        {
+          "id": "nikukyu",
+          "name": "Nikukyu（ニクキュウ）",
+          "category": "漢字なし",
+          "url": "https://fonts.google.com/specimen/Nikukyu",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/nikukyu.png",
+          "download": "files/nikukyu.ttf",
+          "licenseFile": "files/nikukyu.LICENSE.txt"
+        },
+        {
+          "id": "palette_mosaic",
+          "name": "Palette Mosaic",
+          "category": "漢字なし",
+          "url": "https://fonts.google.com/specimen/Palette+Mosaic",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/palette_mosaic.png",
+          "download": "files/palette_mosaic.ttf",
+          "licenseFile": "files/palette_mosaic.LICENSE.txt"
+        },
+        {
+          "id": "slackside_one",
+          "name": "Slackside One",
+          "category": "漢字なし",
+          "url": "https://fonts.google.com/specimen/Slackside+One",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/slackside_one.png",
+          "download": "files/slackside_one.ttf",
+          "licenseFile": "files/slackside_one.LICENSE.txt"
+        },
+        {
+          "id": "chokokutai",
+          "name": "Chokokutai（彫刻体）",
+          "category": "漢字なし",
+          "url": "https://fonts.google.com/specimen/Chokokutai",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/chokokutai.png",
+          "download": "files/chokokutai.ttf",
+          "licenseFile": "files/chokokutai.LICENSE.txt"
+        },
+        {
+          "id": "aoboshi_one",
+          "name": "Aoboshi One（あおぼし）",
+          "category": "漢字なし",
+          "url": "https://fonts.google.com/specimen/Aoboshi+One",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/aoboshi_one.png",
+          "download": "files/aoboshi_one.ttf",
+          "licenseFile": "files/aoboshi_one.LICENSE.txt"
+        }
+      ]
     },
     {
       "lang": "en",
@@ -290,6 +572,146 @@
           "preview": "preview/nosifer.png",
           "download": "files/nosifer.ttf",
           "licenseFile": "files/nosifer.LICENSE.txt"
+        },
+        {
+          "id": "modak",
+          "name": "Modak",
+          "category": "高視認・丸文字",
+          "url": "https://fonts.google.com/specimen/Modak",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/modak.png",
+          "download": "files/modak.ttf",
+          "licenseFile": "files/modak.LICENSE.txt"
+        },
+        {
+          "id": "sniglet",
+          "name": "Sniglet",
+          "category": "高視認・丸文字",
+          "url": "https://fonts.google.com/specimen/Sniglet",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/sniglet.png",
+          "download": "files/sniglet.ttf",
+          "licenseFile": "files/sniglet.LICENSE.txt"
+        },
+        {
+          "id": "chango",
+          "name": "Chango",
+          "category": "高視認",
+          "url": "https://fonts.google.com/specimen/Chango",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/chango.png",
+          "download": "files/chango.ttf",
+          "licenseFile": "files/chango.LICENSE.txt"
+        },
+        {
+          "id": "coiny",
+          "name": "Coiny",
+          "category": "高視認・丸文字",
+          "url": "https://fonts.google.com/specimen/Coiny",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/coiny.png",
+          "download": "files/coiny.ttf",
+          "licenseFile": "files/coiny.LICENSE.txt"
+        },
+        {
+          "id": "fredoka",
+          "name": "Fredoka",
+          "category": "高視認・丸文字",
+          "url": "https://fonts.google.com/specimen/Fredoka",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/fredoka.png",
+          "download": "files/fredoka.ttf",
+          "licenseFile": "files/fredoka.LICENSE.txt"
+        },
+        {
+          "id": "bowlby_one",
+          "name": "Bowlby One",
+          "category": "高視認",
+          "url": "https://fonts.google.com/specimen/Bowlby+One",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/bowlby_one.png",
+          "download": "files/bowlby_one.ttf",
+          "licenseFile": "files/bowlby_one.LICENSE.txt"
+        },
+        {
+          "id": "rammetto_one",
+          "name": "Rammetto One",
+          "category": "高視認",
+          "url": "https://fonts.google.com/specimen/Rammetto+One",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/rammetto_one.png",
+          "download": "files/rammetto_one.ttf",
+          "licenseFile": "files/rammetto_one.LICENSE.txt"
+        },
+        {
+          "id": "paytone_one",
+          "name": "Paytone One",
+          "category": "高視認",
+          "url": "https://fonts.google.com/specimen/Paytone+One",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/paytone_one.png",
+          "download": "files/paytone_one.ttf",
+          "licenseFile": "files/paytone_one.LICENSE.txt"
+        },
+        {
+          "id": "bevan",
+          "name": "Bevan",
+          "category": "高視認",
+          "url": "https://fonts.google.com/specimen/Bevan",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/bevan.png",
+          "download": "files/bevan.ttf",
+          "licenseFile": "files/bevan.LICENSE.txt"
+        },
+        {
+          "id": "shrikhand",
+          "name": "Shrikhand",
+          "category": "変わり種",
+          "url": "https://fonts.google.com/specimen/Shrikhand",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/shrikhand.png",
+          "download": "files/shrikhand.ttf",
+          "licenseFile": "files/shrikhand.LICENSE.txt"
+        },
+        {
+          "id": "knewave",
+          "name": "Knewave",
+          "category": "手書き",
+          "url": "https://fonts.google.com/specimen/Knewave",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/knewave.png",
+          "download": "files/knewave.ttf",
+          "licenseFile": "files/knewave.LICENSE.txt"
+        },
+        {
+          "id": "lobster",
+          "name": "Lobster",
+          "category": "手書き",
+          "url": "https://fonts.google.com/specimen/Lobster",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/lobster.png",
+          "download": "files/lobster.ttf",
+          "licenseFile": "files/lobster.LICENSE.txt"
+        },
+        {
+          "id": "pacifico",
+          "name": "Pacifico",
+          "category": "手書き",
+          "url": "https://fonts.google.com/specimen/Pacifico",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/pacifico.png",
+          "download": "files/pacifico.ttf",
+          "licenseFile": "files/pacifico.LICENSE.txt"
+        },
+        {
+          "id": "rubik_bubbles",
+          "name": "Rubik Bubbles",
+          "category": "変わり種",
+          "url": "https://fonts.google.com/specimen/Rubik+Bubbles",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/rubik_bubbles.png",
+          "download": "files/rubik_bubbles.ttf",
+          "licenseFile": "files/rubik_bubbles.LICENSE.txt"
         }
       ],
       "labelI18n": {
@@ -376,6 +798,36 @@
           "category": "手書き・キャラ",
           "url": "https://www.andong.go.kr/portal/contents.do?mId=0301030500",
           "license": "KOGL Type1（公共ヌリ第1類型・出典表示）"
+        },
+        {
+          "id": "gasoek_one",
+          "name": "Gasoek One",
+          "category": "高視認",
+          "url": "https://fonts.google.com/specimen/Gasoek+One",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/gasoek_one.png",
+          "download": "files/gasoek_one.ttf",
+          "licenseFile": "files/gasoek_one.LICENSE.txt"
+        },
+        {
+          "id": "yeon_sung",
+          "name": "Yeon Sung",
+          "category": "毛筆",
+          "url": "https://fonts.google.com/specimen/Yeon+Sung",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/yeon_sung.png",
+          "download": "files/yeon_sung.ttf",
+          "licenseFile": "files/yeon_sung.LICENSE.txt"
+        },
+        {
+          "id": "dokdo",
+          "name": "Dokdo",
+          "category": "毛筆",
+          "url": "https://fonts.google.com/specimen/Dokdo",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/dokdo.png",
+          "download": "files/dokdo.ttf",
+          "licenseFile": "files/dokdo.LICENSE.txt"
         }
       ],
       "labelI18n": {
@@ -408,6 +860,26 @@
           "preview": "preview/ma_shan_zheng.png",
           "download": "files/ma_shan_zheng.ttf",
           "licenseFile": "files/ma_shan_zheng.LICENSE.txt"
+        },
+        {
+          "id": "zhi_mang_xing",
+          "name": "Zhi Mang Xing",
+          "category": "毛筆",
+          "url": "https://fonts.google.com/specimen/Zhi+Mang+Xing",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/zhi_mang_xing.png",
+          "download": "files/zhi_mang_xing.ttf",
+          "licenseFile": "files/zhi_mang_xing.LICENSE.txt"
+        },
+        {
+          "id": "kn_bobohei",
+          "name": "KN Bobohei",
+          "category": "ポップ",
+          "url": "https://github.com/maoken-fonts/KNBobohei",
+          "license": "SIL OFL 1.1",
+          "preview": "preview/kn_bobohei.png",
+          "download": "files/kn_bobohei.ttf",
+          "licenseFile": "files/kn_bobohei.LICENSE.txt"
         }
       ],
       "labelI18n": {
@@ -502,6 +974,54 @@
       "ko": "높은 가독성・간판체",
       "zh": "高辨识・招牌体",
       "zh_Hant": "高辨識・招牌體"
+    },
+    "毛筆（髙・﨑の字なし）": {
+      "en": "Brush (no 髙, 﨑)",
+      "ko": "붓글씨 (髙・﨑 없음)",
+      "zh": "毛笔（无髙・﨑）",
+      "zh_Hant": "毛筆（無髙・﨑）"
+    },
+    "手書き（髙・﨑の字なし）": {
+      "en": "Handwritten (no 髙, 﨑)",
+      "ko": "손글씨 (髙・﨑 없음)",
+      "zh": "手写（无髙・﨑）",
+      "zh_Hant": "手寫（無髙・﨑）"
+    },
+    "漢字は240字だけ": {
+      "en": "Only 240 kanji",
+      "ko": "한자 240자만",
+      "zh": "仅240个汉字",
+      "zh_Hant": "僅240個漢字"
+    },
+    "漢字なし": {
+      "en": "No kanji",
+      "ko": "한자 없음",
+      "zh": "无汉字",
+      "zh_Hant": "無漢字"
+    },
+    "毛筆": {
+      "en": "Brush",
+      "ko": "붓글씨",
+      "zh": "毛笔",
+      "zh_Hant": "毛筆"
+    },
+    "明朝": {
+      "en": "Serif (Mincho)",
+      "ko": "명조",
+      "zh": "宋体（明朝）",
+      "zh_Hant": "明體"
+    },
+    "丸ゴ": {
+      "en": "Rounded",
+      "ko": "둥근고딕",
+      "zh": "圆体",
+      "zh_Hant": "圓體"
+    },
+    "高視認・毛筆": {
+      "en": "High legibility · brush",
+      "ko": "높은 가독성・붓글씨",
+      "zh": "高辨识・毛笔",
+      "zh_Hant": "高辨識・毛筆"
     }
   }
 }
