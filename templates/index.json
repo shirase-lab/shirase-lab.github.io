@@ -63,6 +63,21 @@
           "section": "STARTO"
         },
         {
+          "name": "SUPER EIGHT",
+          "tags": [
+            "SUPER EIGHT",
+            "スーパーエイト",
+            "関ジャニ∞"
+          ],
+          "nameI18n": {
+            "en": "SUPER EIGHT",
+            "ko": "SUPER EIGHT",
+            "zh": "SUPER EIGHT",
+            "zh_Hant": "SUPER EIGHT"
+          },
+          "section": "STARTO"
+        },
+        {
           "name": "Kis-My-Ft2",
           "tags": [
             "Kis-My-Ft2",
@@ -105,13 +120,13 @@
           "section": "坂道"
         },
         {
-          "name": "タイムレス",
+          "name": "timelesz",
           "tags": [
-            "タイムレス",
-            "timelesz"
+            "timelesz",
+            "タイムレス"
           ],
           "nameI18n": {
-            "en": "TIMELESZ",
+            "en": "timelesz",
             "ko": "타임리스",
             "zh": "timelesz",
             "zh_Hant": "timelesz"
@@ -132,6 +147,38 @@
             "Travis Japan",
             "トラジャ"
           ],
+          "section": "STARTO"
+        },
+        {
+          "name": "Aぇ! group",
+          "tags": [
+            "Aぇ! group",
+            "Aぇgroup",
+            "えぇグループ",
+            "ええグループ"
+          ],
+          "nameI18n": {
+            "en": "Ae! group",
+            "ko": "Aぇ! group",
+            "zh": "Aぇ! group",
+            "zh_Hant": "Aぇ! group"
+          },
+          "section": "STARTO"
+        },
+        {
+          "name": "ふぉ〜ゆ〜",
+          "tags": [
+            "ふぉ〜ゆ〜",
+            "ふぉ～ゆ～",
+            "ふぉーゆー",
+            "4U"
+          ],
+          "nameI18n": {
+            "en": "4U",
+            "ko": "ふぉ〜ゆ〜",
+            "zh": "ふぉ〜ゆ〜",
+            "zh_Hant": "ふぉ〜ゆ〜"
+          },
           "section": "STARTO"
         },
         {
@@ -16400,6 +16447,879 @@
         "ウインク",
         "ハート",
         "ボード"
+      ]
+    },
+    {
+      "id": "tpl-ce8d9ad822",
+      "title": "横山裕 お名前うちわ",
+      "thumbUrl": "thumb/tpl-ce8d9ad822.webp",
+      "fileUrl": "tpl-ce8d9ad822.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "SUPER EIGHT",
+        "スーパーエイト",
+        "関ジャニ∞",
+        "横山裕",
+        "よこやまゆう",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "黒"
+      ]
+    },
+    {
+      "id": "tpl-769be39d31",
+      "title": "横山裕 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-769be39d31.webp",
+      "fileUrl": "tpl-769be39d31.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "SUPER EIGHT",
+        "スーパーエイト",
+        "関ジャニ∞",
+        "横山裕",
+        "よこやまゆう",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "黒"
+      ]
+    },
+    {
+      "id": "tpl-4afd934b18",
+      "title": "村上信五 お名前うちわ",
+      "thumbUrl": "thumb/tpl-4afd934b18.webp",
+      "fileUrl": "tpl-4afd934b18.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "SUPER EIGHT",
+        "スーパーエイト",
+        "関ジャニ∞",
+        "村上信五",
+        "むらかみしんご",
+        "ヒナ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-af80ad86d5",
+      "title": "村上信五 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-af80ad86d5.webp",
+      "fileUrl": "tpl-af80ad86d5.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "SUPER EIGHT",
+        "スーパーエイト",
+        "関ジャニ∞",
+        "村上信五",
+        "むらかみしんご",
+        "ヒナ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-619d9f4a42",
+      "title": "丸山隆平 お名前うちわ",
+      "thumbUrl": "thumb/tpl-619d9f4a42.webp",
+      "fileUrl": "tpl-619d9f4a42.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "SUPER EIGHT",
+        "スーパーエイト",
+        "関ジャニ∞",
+        "丸山隆平",
+        "まるやまりゅうへい",
+        "丸ちゃん",
+        "まるちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "オレンジ"
+      ]
+    },
+    {
+      "id": "tpl-7aa7c8c84d",
+      "title": "丸山隆平 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-7aa7c8c84d.webp",
+      "fileUrl": "tpl-7aa7c8c84d.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "SUPER EIGHT",
+        "スーパーエイト",
+        "関ジャニ∞",
+        "丸山隆平",
+        "まるやまりゅうへい",
+        "丸ちゃん",
+        "まるちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "オレンジ"
+      ]
+    },
+    {
+      "id": "tpl-c02ca0bf10",
+      "title": "安田章大 お名前うちわ",
+      "thumbUrl": "thumb/tpl-c02ca0bf10.webp",
+      "fileUrl": "tpl-c02ca0bf10.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "SUPER EIGHT",
+        "スーパーエイト",
+        "関ジャニ∞",
+        "安田章大",
+        "やすだしょうた",
+        "章ちゃん",
+        "ヤス",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "青"
+      ]
+    },
+    {
+      "id": "tpl-ef42e4d7b6",
+      "title": "安田章大 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-ef42e4d7b6.webp",
+      "fileUrl": "tpl-ef42e4d7b6.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "SUPER EIGHT",
+        "スーパーエイト",
+        "関ジャニ∞",
+        "安田章大",
+        "やすだしょうた",
+        "章ちゃん",
+        "ヤス",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "青"
+      ]
+    },
+    {
+      "id": "tpl-9558b5b731",
+      "title": "大倉忠義 お名前うちわ",
+      "thumbUrl": "thumb/tpl-9558b5b731.webp",
+      "fileUrl": "tpl-9558b5b731.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "SUPER EIGHT",
+        "スーパーエイト",
+        "関ジャニ∞",
+        "大倉忠義",
+        "おおくらただよし",
+        "たっちょん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "緑"
+      ]
+    },
+    {
+      "id": "tpl-9282ce1941",
+      "title": "大倉忠義 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-9282ce1941.webp",
+      "fileUrl": "tpl-9282ce1941.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "SUPER EIGHT",
+        "スーパーエイト",
+        "関ジャニ∞",
+        "大倉忠義",
+        "おおくらただよし",
+        "たっちょん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "緑"
+      ]
+    },
+    {
+      "id": "tpl-a69371719a",
+      "title": "末澤誠也 お名前うちわ",
+      "thumbUrl": "thumb/tpl-a69371719a.webp",
+      "fileUrl": "tpl-a69371719a.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Aぇ! group",
+        "Aぇgroup",
+        "えぇグループ",
+        "ええグループ",
+        "末澤誠也",
+        "すえざわせいや",
+        "末沢誠也",
+        "スエ",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "赤"
+      ]
+    },
+    {
+      "id": "tpl-413903efa8",
+      "title": "末澤誠也 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-413903efa8.webp",
+      "fileUrl": "tpl-413903efa8.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Aぇ! group",
+        "Aぇgroup",
+        "えぇグループ",
+        "ええグループ",
+        "末澤誠也",
+        "すえざわせいや",
+        "末沢誠也",
+        "スエ",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "赤"
+      ]
+    },
+    {
+      "id": "tpl-d73b3cf4bc",
+      "title": "正門良規 お名前うちわ",
+      "thumbUrl": "thumb/tpl-d73b3cf4bc.webp",
+      "fileUrl": "tpl-d73b3cf4bc.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Aぇ! group",
+        "Aぇgroup",
+        "えぇグループ",
+        "ええグループ",
+        "正門良規",
+        "まさかどよしのり",
+        "まっさん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "青"
+      ]
+    },
+    {
+      "id": "tpl-12388bb8a3",
+      "title": "正門良規 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-12388bb8a3.webp",
+      "fileUrl": "tpl-12388bb8a3.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Aぇ! group",
+        "Aぇgroup",
+        "えぇグループ",
+        "ええグループ",
+        "正門良規",
+        "まさかどよしのり",
+        "まっさん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "青"
+      ]
+    },
+    {
+      "id": "tpl-12e5084817",
+      "title": "小島健 お名前うちわ",
+      "thumbUrl": "thumb/tpl-12e5084817.webp",
+      "fileUrl": "tpl-12e5084817.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Aぇ! group",
+        "Aぇgroup",
+        "えぇグループ",
+        "ええグループ",
+        "小島健",
+        "こじまけん",
+        "こじけん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-484096b47f",
+      "title": "小島健 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-484096b47f.webp",
+      "fileUrl": "tpl-484096b47f.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Aぇ! group",
+        "Aぇgroup",
+        "えぇグループ",
+        "ええグループ",
+        "小島健",
+        "こじまけん",
+        "こじけん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-4475a45f90",
+      "title": "佐野晶哉 お名前うちわ",
+      "thumbUrl": "thumb/tpl-4475a45f90.webp",
+      "fileUrl": "tpl-4475a45f90.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Aぇ! group",
+        "Aぇgroup",
+        "えぇグループ",
+        "ええグループ",
+        "佐野晶哉",
+        "さのまさや",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "緑"
+      ]
+    },
+    {
+      "id": "tpl-912c52a096",
+      "title": "佐野晶哉 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-912c52a096.webp",
+      "fileUrl": "tpl-912c52a096.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Aぇ! group",
+        "Aぇgroup",
+        "えぇグループ",
+        "ええグループ",
+        "佐野晶哉",
+        "さのまさや",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "緑"
+      ]
+    },
+    {
+      "id": "tpl-9b4d46bc66",
+      "title": "福田悠太 お名前うちわ",
+      "thumbUrl": "thumb/tpl-9b4d46bc66.webp",
+      "fileUrl": "tpl-9b4d46bc66.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ふぉ〜ゆ〜",
+        "ふぉ～ゆ～",
+        "ふぉーゆー",
+        "4U",
+        "福田悠太",
+        "ふくだゆうた",
+        "福ちゃん",
+        "ふくちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "緑"
+      ]
+    },
+    {
+      "id": "tpl-5c940710d6",
+      "title": "福田悠太 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-5c940710d6.webp",
+      "fileUrl": "tpl-5c940710d6.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ふぉ〜ゆ〜",
+        "ふぉ～ゆ～",
+        "ふぉーゆー",
+        "4U",
+        "福田悠太",
+        "ふくだゆうた",
+        "福ちゃん",
+        "ふくちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "緑"
+      ]
+    },
+    {
+      "id": "tpl-8a3867ce7f",
+      "title": "辰巳雄大 お名前うちわ",
+      "thumbUrl": "thumb/tpl-8a3867ce7f.webp",
+      "fileUrl": "tpl-8a3867ce7f.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ふぉ〜ゆ〜",
+        "ふぉ～ゆ～",
+        "ふぉーゆー",
+        "4U",
+        "辰巳雄大",
+        "たつみゆうだい",
+        "たっちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "黄"
+      ]
+    },
+    {
+      "id": "tpl-f8698b953f",
+      "title": "辰巳雄大 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-f8698b953f.webp",
+      "fileUrl": "tpl-f8698b953f.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ふぉ〜ゆ〜",
+        "ふぉ～ゆ～",
+        "ふぉーゆー",
+        "4U",
+        "辰巳雄大",
+        "たつみゆうだい",
+        "たっちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "黄"
+      ]
+    },
+    {
+      "id": "tpl-611d3fa25d",
+      "title": "越岡裕貴 お名前うちわ",
+      "thumbUrl": "thumb/tpl-611d3fa25d.webp",
+      "fileUrl": "tpl-611d3fa25d.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ふぉ〜ゆ〜",
+        "ふぉ～ゆ～",
+        "ふぉーゆー",
+        "4U",
+        "越岡裕貴",
+        "こしおかゆうき",
+        "こっしー",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "赤"
+      ]
+    },
+    {
+      "id": "tpl-135e8944eb",
+      "title": "越岡裕貴 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-135e8944eb.webp",
+      "fileUrl": "tpl-135e8944eb.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ふぉ〜ゆ〜",
+        "ふぉ～ゆ～",
+        "ふぉーゆー",
+        "4U",
+        "越岡裕貴",
+        "こしおかゆうき",
+        "こっしー",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "赤"
+      ]
+    },
+    {
+      "id": "tpl-a51ff4d958",
+      "title": "松崎祐介 お名前うちわ",
+      "thumbUrl": "thumb/tpl-a51ff4d958.webp",
+      "fileUrl": "tpl-a51ff4d958.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ふぉ〜ゆ〜",
+        "ふぉ～ゆ～",
+        "ふぉーゆー",
+        "4U",
+        "松崎祐介",
+        "まつざきゆうすけ",
+        "ザキさん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-a802460b87",
+      "title": "松崎祐介 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-a802460b87.webp",
+      "fileUrl": "tpl-a802460b87.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "ふぉ〜ゆ〜",
+        "ふぉ～ゆ～",
+        "ふぉーゆー",
+        "4U",
+        "松崎祐介",
+        "まつざきゆうすけ",
+        "ザキさん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-93348d4843",
+      "title": "千賀健永 お名前うちわ",
+      "thumbUrl": "thumb/tpl-93348d4843.webp",
+      "fileUrl": "tpl-93348d4843.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Kis-My-Ft2",
+        "キスマイ",
+        "千賀健永",
+        "せんがけんと",
+        "千ちゃん",
+        "がっちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "水色"
+      ]
+    },
+    {
+      "id": "tpl-b9758ceb53",
+      "title": "千賀健永 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b9758ceb53.webp",
+      "fileUrl": "tpl-b9758ceb53.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Kis-My-Ft2",
+        "キスマイ",
+        "千賀健永",
+        "せんがけんと",
+        "千ちゃん",
+        "がっちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "水色"
+      ]
+    },
+    {
+      "id": "tpl-d8fba4d1e0",
+      "title": "宮田俊哉 お名前うちわ",
+      "thumbUrl": "thumb/tpl-d8fba4d1e0.webp",
+      "fileUrl": "tpl-d8fba4d1e0.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Kis-My-Ft2",
+        "キスマイ",
+        "宮田俊哉",
+        "みやたとしや",
+        "宮っち",
+        "みやっち",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-c7bd6e6035",
+      "title": "宮田俊哉 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-c7bd6e6035.webp",
+      "fileUrl": "tpl-c7bd6e6035.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Kis-My-Ft2",
+        "キスマイ",
+        "宮田俊哉",
+        "みやたとしや",
+        "宮っち",
+        "みやっち",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "紫"
+      ]
+    },
+    {
+      "id": "tpl-62f823a83a",
+      "title": "横尾渉 お名前うちわ",
+      "thumbUrl": "thumb/tpl-62f823a83a.webp",
+      "fileUrl": "tpl-62f823a83a.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Kis-My-Ft2",
+        "キスマイ",
+        "横尾渉",
+        "よこおわたる",
+        "ワッター",
+        "横尾さん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "オレンジ"
+      ]
+    },
+    {
+      "id": "tpl-6c4a2ef69a",
+      "title": "横尾渉 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-6c4a2ef69a.webp",
+      "fileUrl": "tpl-6c4a2ef69a.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Kis-My-Ft2",
+        "キスマイ",
+        "横尾渉",
+        "よこおわたる",
+        "ワッター",
+        "横尾さん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "オレンジ"
+      ]
+    },
+    {
+      "id": "tpl-44ad0dd39b",
+      "title": "藤ヶ谷太輔 お名前うちわ",
+      "thumbUrl": "thumb/tpl-44ad0dd39b.webp",
+      "fileUrl": "tpl-44ad0dd39b.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Kis-My-Ft2",
+        "キスマイ",
+        "藤ヶ谷太輔",
+        "ふじがやたいすけ",
+        "藤ケ谷太輔",
+        "ガヤさん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "ピンク"
+      ]
+    },
+    {
+      "id": "tpl-b2e86d0310",
+      "title": "藤ヶ谷太輔 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-b2e86d0310.webp",
+      "fileUrl": "tpl-b2e86d0310.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Kis-My-Ft2",
+        "キスマイ",
+        "藤ヶ谷太輔",
+        "ふじがやたいすけ",
+        "藤ケ谷太輔",
+        "ガヤさん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "ピンク"
+      ]
+    },
+    {
+      "id": "tpl-b6ada2198a",
+      "title": "玉森裕太 お名前うちわ",
+      "thumbUrl": "thumb/tpl-b6ada2198a.webp",
+      "fileUrl": "tpl-b6ada2198a.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Kis-My-Ft2",
+        "キスマイ",
+        "玉森裕太",
+        "たまもりゆうた",
+        "玉ちゃん",
+        "たまちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "黄"
+      ]
+    },
+    {
+      "id": "tpl-9dd333cb7a",
+      "title": "玉森裕太 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-9dd333cb7a.webp",
+      "fileUrl": "tpl-9dd333cb7a.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Kis-My-Ft2",
+        "キスマイ",
+        "玉森裕太",
+        "たまもりゆうた",
+        "玉ちゃん",
+        "たまちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "黄"
+      ]
+    },
+    {
+      "id": "tpl-7389dd46ae",
+      "title": "二階堂高嗣 お名前うちわ",
+      "thumbUrl": "thumb/tpl-7389dd46ae.webp",
+      "fileUrl": "tpl-7389dd46ae.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.3.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Kis-My-Ft2",
+        "キスマイ",
+        "二階堂高嗣",
+        "にかいどうたかし",
+        "ニカちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "メンカラ",
+        "緑"
+      ]
+    },
+    {
+      "id": "tpl-7f4f58656a",
+      "title": "二階堂高嗣 ぷくぷくお名前うちわ",
+      "thumbUrl": "thumb/tpl-7f4f58656a.webp",
+      "fileUrl": "tpl-7f4f58656a.uchiwa",
+      "updatedAt": "2027-01-03",
+      "minAppVersion": "2.14.0",
+      "fallbackFont": "MochiyPopOne",
+      "kind": "name",
+      "tags": [
+        "Kis-My-Ft2",
+        "キスマイ",
+        "二階堂高嗣",
+        "にかいどうたかし",
+        "ニカちゃん",
+        "名前入り",
+        "お名前うちわ",
+        "ぷくぷく",
+        "メンカラ",
+        "緑"
       ]
     }
   ]
