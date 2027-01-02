@@ -3541,6 +3541,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://oshimite.jp/templates/tag/%E5%B2%A9%EF%A8%91%E5%A4%A7%E6%98%87.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://oshimite.jp/templates/tag/%E5%B2%A9%E5%B4%8E%E5%A4%A7%E6%98%87.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -3554,6 +3560,12 @@
   </url>
   <url>
     <loc>https://oshimite.jp/templates/tag/%E7%8C%AA%E7%8B%A9%E8%92%BC%E5%BC%A5.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://oshimite.jp/templates/tag/%E3%81%84%E3%81%8C%E3%82%8A.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
